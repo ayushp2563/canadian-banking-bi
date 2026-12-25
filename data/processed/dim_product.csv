@@ -1,0 +1,7 @@
+product_key,product_id,product_name,category,fee_rate
+1,PR001,Everyday Chequing,Deposits,0.0035
+2,PR002,High-Interest Savings,Deposits,0.002
+3,PR003,Cashback Credit Card,Cards,0.0185
+4,PR004,Residential Mortgage,Lending,0.0065
+5,PR005,Guaranteed Investment Certificate (GIC),Investments,0.005
+6,PR006,Personal Line of Credit,Lending,0.011

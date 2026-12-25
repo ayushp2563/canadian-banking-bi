@@ -1,0 +1,32 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# SQLite journals
+data/warehouse/*.db-journal
+data/warehouse/*.db-wal
+data/warehouse/*.db-shm
+
+# Excel lock files
+~$*.xlsx
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+build/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Env and OS
+.env*
+.DS_Store
+*.pem
+.vercel

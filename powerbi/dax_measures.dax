@@ -1,0 +1,89 @@
+// ============================================================================
+// Power BI DAX Measures Library — Canadian Retail Banking Analytics
+// Create a dedicated "_Measures" table in Power BI Desktop (Enter Data -> _Measures)
+// and add each measure below.
+// ============================================================================
+
+// 1. Core Volume & Revenue Measures (Completed transactions only)
+// CALCULATE modifies filter context so Pending/Reversed rows never inflate revenue.
+Total Volume CAD =
+CALCULATE(
+    SUM(fact_transactions[amount_cad]),
+    fact_transactions[status] = "Completed"
+)
+
+Total Fee Revenue =
+CALCULATE(
+    SUM(fact_transactions[fee_revenue_cad]),
+    fact_transactions[status] = "Completed"
+)
+
+Transaction Count =
+CALCULATE(
+    COUNTROWS(fact_transactions),
+    fact_transactions[status] = "Completed"
+)
+
+Active Customers =
+CALCULATE(
+    DISTINCTCOUNT(fact_transactions[customer_key]),
+    fact_transactions[status] = "Completed"
+)
+
+// DIVIDE safely handles divide-by-zero without needing IFERROR.
+Avg Transaction Value =
+DIVIDE([Total Volume CAD], [Transaction Count], 0)
+
+
+// 2. Time Intelligence Measures (Requires dim_date marked as Date Table on full_date)
+// DATEADD shifts the active date filter context back by 1 month or 1 year.
+Revenue Prior Month =
+CALCULATE(
+    [Total Fee Revenue],
+    DATEADD(dim_date[full_date], -1, MONTH)
+)
+
+Revenue MoM % =
+DIVIDE([Total Fee Revenue] - [Revenue Prior Month], [Revenue Prior Month], BLANK())
+
+Revenue Prior Year =
+CALCULATE(
+    [Total Fee Revenue],
+    DATEADD(dim_date[full_date], -1, YEAR)
+)
+
+Revenue YoY % =
+DIVIDE([Total Fee Revenue] - [Revenue Prior Year], [Revenue Prior Year], BLANK())
+
+// DATESINPERIOD creates a rolling 3-month window ending on the latest date in context.
+Rolling 3M Revenue =
+CALCULATE(
+    [Total Fee Revenue],
+    DATESINPERIOD(
+        dim_date[full_date],
+        MAX(dim_date[full_date]),
+        -3,
+        MONTH
+    )
+)
+
+
+// 3. Channel Mix & Ranking Measures
+Digital Channel Share % =
+VAR DigitalTxns =
+    CALCULATE(
+        [Transaction Count],
+        fact_transactions[channel] IN { "Mobile App", "Online Banking" }
+    )
+RETURN
+    DIVIDE(DigitalTxns, [Transaction Count], 0)
+
+// ALLSELECTED preserves slicer filters (e.g., Year or Region) while ranking visible branches.
+Branch Revenue Rank =
+RANKX(
+    ALLSELECTED(dim_branch[branch_name]),
+    [Total Fee Revenue],
+    ,
+    DESC,
+    DENSE
+)

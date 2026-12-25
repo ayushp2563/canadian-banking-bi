@@ -1,0 +1,2526 @@
+customer_id,full_name,city,province,segment,signup_date,age_band
+CUST00001,  amir roy ,Toronto,ON,Mass Market,2019-12-23,26-35
+CUST00002,Ananya Stewart,Toronto,ON,MASS MARKET,2021-03-25,26-35
+CUST00003,Sophie Lavoie,  mississauga ,ON,  mass market ,2020-10-15,26-35
+CUST00004,Mathieu Stewart,North York,ON,Mass Market,2025-04-05,65+
+CUST00005,Gabriel Martin,North York,ON,Mass Market,"Apr 16, 2026",26-35
+CUST00006,Emily Roy,Montreal,QC,MASS MARKET,2023-01-21,36-50
+CUST00007,Kevin Lee,VANCOUVER,BC,Mass Market,2025-03-23,26-35
+CUST00008,Maya Martin,Mississauga,ON, Mass Market  ,2025-12-30,51-65
+CUST00009,Rohan Bouchard,Vancouver,BC,Affluent,2021-09-29,18-25
+CUST00010,Ethan Murray,  mississauga ,ON,Student / Newcomer,2022-08-21,36-50
+CUST00011,Emma Campbell,Calgary,AB,Premier,04/08/2026,26-35
+CUST00012,Sophie White,Toronto,ON,Mass Market,"Aug 08, 2020",51-65
+CUST00013,Daniel Wilson,North York,ON,Affluent,2023-06-24,26-35
+CUST00014,Aria Campbell,Montreal,QC,Mass Market,2020-03-25,36-50
+CUST00015,Mia MacDonald,Vancouver,BC,Mass Market,2024-04-01,18-25
+CUST00016,Claire Taylor,Montreal,QC,Student / Newcomer,2021-12-28,18-25
+CUST00017, Fatima Nguyen  ,Toronto,ON,Mass Market,2021-12-14,36-50
+CUST00018,Sarah Gagnon,Sudbury,ON,Mass Market,2024-09-10,36-50
+CUST00019,Vikram Lee,Toronto,ON,Premier,"Jan 03, 2019",36-50
+CUST00020,Vikram White,Mississauga,ON,Mass Market,2022-06-13,26-35
+CUST00021,Chloe Singh,North York,ON,Affluent,2019-10-11,18-25
+CUST00022,Emily Wilson,Toronto,ON,Mass Market,2026-09-14,36-50
+CUST00023,Ella Kim,Montreal,QC,Affluent,2023-06-23,36-50
+CUST00024,Jean Khan,Mississauga,ON,Mass Market,2025-12-13,18-25
+CUST00025,Noah Robinson,  sudbury ,ON,Affluent,2019-08-30,18-25
+CUST00026,  maya chen ,MONTREAL,QC,Premier,2026-05-13,18-25
+CUST00027,Rohan Lavoie,Toronto,ON,  student / newcomer ,2024-04-21,36-50
+CUST00028,Nora Lee,Toronto,ON,  affluent ,2019-08-10,26-35
+CUST00029,Camille Martin,Toronto,ON, Affluent  ,2025-07-16,51-65
+CUST00030,Priya Lavoie,Mississauga,ON,Mass Market,2025-03-19,26-35
+CUST00031,Owen Pelletier,Toronto,ON,Affluent,2025-04-06,36-50
+CUST00032,Chloe MacDonald,Mississauga,ON,Mass Market,2020-11-05,51-65
+CUST00033,Gabriel Smith,Montreal,QC,Mass Market,2023/09/29,51-65
+CUST00034,Mathieu Pelletier,Ottawa,ON,Mass Market,01/03/2025,26-35
+CUST00035,Ananya Lavoie,Toronto,ON,Mass Market,2020-10-06,18-25
+CUST00036, Emma Morin  ,Toronto,ON,Mass Market,2021-08-21,36-50
+CUST00037,Leo Roy,Montreal,QC,Affluent,2025-03-25,36-50
+CUST00038,  nora robinson ,  sudbury ,ON,MASS MARKET,2022-07-10,26-35
+CUST00039,Chloe Taylor, Mississauga  ,ON,Affluent,2025-03-16,26-35
+CUST00040,Liam Murray,Ottawa,ON,Affluent,03/09/2024,18-25
+CUST00041,Daniel Wilson,Montreal,QC,Student / Newcomer,2020-10-08,51-65
+CUST00042,Owen Lavoie,Vancouver,BC,Affluent,2019-02-02,65+
+CUST00043,Jean Pelletier,North York,ON,Affluent,2025-04-29,65+
+CUST00044,Lucas Pelletier,Toronto,ON,Mass Market,2026-10-12,26-35
+CUST00045, Daniel Morin  ,Mississauga,ON,Student / Newcomer,2026-03-10,51-65
+CUST00046,MATTHEW PATEL, Toronto  ,ON,Premier,2026-03-29,36-50
+CUST00047,Ryan Stewart,SUDBURY,ON,Mass Market,2020-09-02,65+
+CUST00048, Emily Patel  ,Calgary,AB,Affluent,2025-11-12,18-25
+CUST00049,Aria Patel,Calgary,AB,Mass Market,2026-07-28,26-35
+CUST00050,Nora Young,Vancouver,BC,Student / Newcomer,2025-07-01,26-35
+CUST00051,Nora Tremblay,Toronto,ON,Student / Newcomer,2021-10-13,51-65
+CUST00052,MATTHEW MACDONALD,VANCOUVER,BC,MASS MARKET,30/06/2021,51-65
+CUST00053,Priya Murray,North York,ON,Premier,2025-07-17,51-65
+CUST00054,Leo Nguyen,  north york ,ON,Mass Market,2024-09-17,51-65
+CUST00055,Leo Lavoie,North York,ON, Mass Market  ,2026/08/18,51-65
+CUST00056,Daniel Patel,Toronto,ON,Mass Market,2026/09/13,51-65
+CUST00057,SARAH ROY,Mississauga,ON,Affluent,07/01/2019,26-35
+CUST00058, Claire Lavoie  ,VANCOUVER,BC,STUDENT / NEWCOMER,2026-03-18,51-65
+CUST00059,Charlotte Nguyen,Ottawa,ON,Affluent,"Sep 08, 2024",18-25
+CUST00060,Grace Scott,North York,ON,AFFLUENT,2026-01-24,36-50
+CUST00061,Camille Gagnon,Ottawa,ON,Mass Market,2025-10-21,36-50
+CUST00062,Rohan Stewart,Vancouver,BC,Affluent,2021-05-25,26-35
+CUST00063,Sarah Fraser,Vancouver,BC,Student / Newcomer,08/03/2022,51-65
+CUST00064,  sarah young ,North York,ON,Premier,2021-07-09,51-65
+CUST00065,Priya Brown,Toronto,ON,Mass Market,2019-10-26,36-50
+CUST00066,CALEB SCOTT,Calgary,AB,Affluent,25/06/2023,51-65
+CUST00067,Chloe Brown,Ottawa,ON,MASS MARKET,2020-03-12,51-65
+CUST00068,Ella Campbell,Toronto,ON,STUDENT / NEWCOMER,2025-09-13,36-50
+CUST00069,  benjamin murray ,Toronto,ON,Mass Market,2022-07-23,36-50
+CUST00070,Owen Young,Calgary,AB,Student / Newcomer,01/01/2024,26-35
+CUST00071,Ethan Fraser,Mississauga,ON,Affluent,2026-06-18,51-65
+CUST00072,DAVID ANDERSON,North York,ON,Mass Market,2025-11-24,26-35
+CUST00073,EMILY WANG,Toronto,ON,Mass Market,2019-09-21,36-50
+CUST00074,Nora Scott,North York,ON,MASS MARKET,2023-05-15,18-25
+CUST00075,  ananya tremblay ,Calgary,AB,Premier,2025-12-27,26-35
+CUST00076,Grace Sharma,  calgary ,AB,STUDENT / NEWCOMER,2021-06-22,26-35
+CUST00077,David Campbell,North York,ON,Mass Market,2023-07-15,26-35
+CUST00078,Marc MacDonald,Calgary,AB,Student / Newcomer,2023-06-02,65+
+CUST00079,Ananya Clark,Ottawa,ON,Mass Market,2021-01-14,26-35
+CUST00080,Emma Taylor,Mississauga,ON, Mass Market  ,2023-04-02,26-35
+CUST00081,Matthew Scott,  north york ,ON,Mass Market,2022-12-04,18-25
+CUST00082,Maya Chen,Vancouver,BC,Affluent,27/03/2021,51-65
+CUST00083,Noah Young,Toronto,ON,Mass Market,2021-06-11,36-50
+CUST00084,Caleb Taylor,  vancouver ,BC,Mass Market,2020-04-14,36-50
+CUST00085,Ethan Thompson, Toronto  ,ON,Mass Market,2023-03-18,26-35
+CUST00086,Leo Lee,Toronto,ON,Affluent,2025-11-05,36-50
+CUST00087,Camille Walker,Calgary,AB,  premier ,2026-06-30,36-50
+CUST00088,Ella Khan,Toronto,ON,Affluent,2024-06-30,18-25
+CUST00089,Lucas Stewart,Montreal,QC, Affluent  ,"Nov 19, 2023",51-65
+CUST00090,Aarav Cote,Montreal,QC,Mass Market,2024-06-03,51-65
+CUST00091,CALEB STEWART,Calgary,AB, Affluent  ,2025-03-30,26-35
+CUST00092,Matthew Ross,North York,ON,Mass Market,2019-04-28,36-50
+CUST00093,  david white ,Toronto,ON,Mass Market,"Sep 03, 2026",51-65
+CUST00094,Mathieu Bouchard,Sudbury,ON,Mass Market,2026-02-21,26-35
+CUST00095,David Pelletier,Vancouver,BC,Affluent,2019-03-12,36-50
+CUST00096,Amelia Leblanc,North York,ON,Affluent,2024-04-22,26-35
+CUST00097,Ryan Cote,North York,ON,Student / Newcomer,"Feb 02, 2024",36-50
+CUST00098,Matthew Thompson,North York,ON,Mass Market,2026-07-03,26-35
+CUST00099,Mathieu Gagnon,Toronto,ON,Affluent,2024-11-18,26-35
+CUST00100, Vikram Leblanc  ,Montreal,QC,  premier ,2022-05-23,26-35
+CUST00101,Liam Lavoie,Toronto,ON,Mass Market,2025-05-10,18-25
+CUST00102,Amir Reid, Toronto  ,ON,Mass Market,27/10/2022,26-35
+CUST00103,Aarav Singh,NORTH YORK,ON,Student / Newcomer,2026/05/19,18-25
+CUST00104,Charlotte Clark,Ottawa,ON,Mass Market,29/05/2022,18-25
+CUST00105,Amelia Anderson, Toronto  ,ON,Premier,2021-07-13,36-50
+CUST00106,Claire Sharma,MISSISSAUGA,ON,Mass Market,2022-06-04,51-65
+CUST00107,KEVIN YOUNG,Toronto,ON,Student / Newcomer,2021-05-14,18-25
+CUST00108,Daniel Wang,Toronto,ON,Mass Market,2026-04-07,18-25
+CUST00109,Mathieu Walker,Mississauga,ON,Mass Market,2026-04-10,26-35
+CUST00110,Charlotte Campbell,Montreal,QC,Premier,2021-03-21,36-50
+CUST00111,Ella Roy,Sudbury,ON,Affluent,2019-10-20,65+
+CUST00112,Emma MacDonald,Vancouver,BC,  affluent ,2023-12-04,51-65
+CUST00113,Benjamin Murray,Vancouver,BC,Affluent,2024-07-15,65+
+CUST00114,Owen Wang,Ottawa,ON,Student / Newcomer,2019-04-16,51-65
+CUST00115,Amelia Campbell,Montreal,QC,Premier,2022-01-08,36-50
+CUST00116,Kevin Patel,Vancouver,BC,Mass Market,2022-02-13,36-50
+CUST00117,Aarav Robinson,Mississauga,ON,Premier,2023-07-31,65+
+CUST00118,Nathan White,Ottawa,ON,Premier,26/03/2022,26-35
+CUST00119,Jean Kaur,Calgary,AB,Affluent,2025-11-28,36-50
+CUST00120,Benjamin Kaur,Calgary,AB,Premier,2024-03-07,18-25
+CUST00121,Nora Singh,Toronto,ON,Mass Market,2019-07-31,51-65
+CUST00122,Rohan Bouchard,Sudbury,ON,Student / Newcomer,"May 12, 2020",36-50
+CUST00123,Noah Walker,Vancouver,BC,Affluent,2026-02-22,26-35
+CUST00124,Amelia Campbell,Montreal,QC,Student / Newcomer,2025-06-07,36-50
+CUST00125,David Leblanc,  sudbury ,ON,Mass Market,25/09/2021,51-65
+CUST00126,  caleb pelletier ,Toronto,ON,  mass market ,2020-07-13,36-50
+CUST00127,Charlotte Bouchard,Vancouver,BC,Premier,2021-12-30,26-35
+CUST00128,Liam Leblanc,Vancouver,BC,Premier,2020-08-31,36-50
+CUST00129,Owen Lavoie,Mississauga,ON,Mass Market,2022-08-11,51-65
+CUST00130,Priya Anderson,Ottawa,ON, Mass Market  ,30/04/2026,51-65
+CUST00131,Sophie Sharma,  mississauga ,ON,Affluent,2024-07-21,51-65
+CUST00132,Olivia Wilson,Sudbury,ON,Affluent,2023-12-09,51-65
+CUST00133,Lucas Cote,Montreal,QC,Mass Market,2020-09-24,18-25
+CUST00134,Charlotte Fraser, Vancouver  ,BC,Mass Market,2019/11/25,36-50
+CUST00135,Nathan Lavoie,Mississauga,ON,Mass Market,2019-05-28,51-65
+CUST00136,Jaspreet Chen, North York  ,ON,Affluent,2025-04-03,26-35
+CUST00137,Ella Martin,Vancouver,BC,Affluent,2025/11/03,18-25
+CUST00138,Noah Patel,  north york ,ON,Mass Market,2021-09-27,26-35
+CUST00139,CLAIRE SCOTT,Sudbury,ON,Premier,2026-01-27,26-35
+CUST00140,Jaspreet Anderson,Sudbury,ON, Affluent  ,2024-02-26,26-35
+CUST00141,Daniel Smith,Calgary,AB,Mass Market,2019-10-30,26-35
+CUST00142,Owen Ali,MONTREAL,QC,Mass Market,2024-02-15,65+
+CUST00143,Grace Lee,Montreal,QC,Premier,2023-01-10,18-25
+CUST00144,Kevin Leblanc,Montreal,QC,Mass Market,2022-01-29,65+
+CUST00145,Liam Clark,Calgary,AB, Premier  ,2024-07-27,65+
+CUST00146,Hannah Campbell,Ottawa,ON,Mass Market,2020-07-14,36-50
+CUST00147,Amir Martin,Montreal,QC,Affluent,2023-02-03,26-35
+CUST00148,  marc wilson ,Toronto,ON,Mass Market,2025/05/16,51-65
+CUST00149,Emily Khan,Sudbury,ON,Student / Newcomer,2026-05-09,51-65
+CUST00150,Hannah Nguyen,Calgary,AB,Mass Market,2021-07-13,18-25
+CUST00151,Camille Kaur,  montreal ,QC,Premier,2019/02/27,26-35
+CUST00152,Daniel Lavoie,Toronto,ON,Mass Market,2026-01-26,51-65
+CUST00153,Amir Khan,Toronto,ON, Mass Market  ,2022-09-05,18-25
+CUST00154,Jaspreet Campbell,Ottawa,ON,Affluent,2023-07-31,36-50
+CUST00155,Benjamin Wilson,Toronto,ON,Mass Market,2025-08-29,65+
+CUST00156,Emily Wilson,Mississauga,ON,Mass Market,2023-09-13,65+
+CUST00157,  ananya brown ,Calgary,AB,Affluent,2022-02-19,51-65
+CUST00158,Olivia Khan,Toronto,ON,Mass Market,2023-02-13,26-35
+CUST00159,Emily Ali,  toronto ,ON,Mass Market,2024-02-06,65+
+CUST00160,Amelia Kim,Ottawa,ON,Affluent,2021-09-24,18-25
+CUST00161,Sophia Clark,Toronto,ON,Premier,2021-08-12,36-50
+CUST00162,Nathan Brown,Vancouver,BC,Affluent,2020-06-16,26-35
+CUST00163,Emily Taylor,  vancouver ,BC,  mass market ,2026-01-02,51-65
+CUST00164,  chloe robinson ,  north york ,ON,Mass Market,2024-11-24,18-25
+CUST00165,Benjamin Chen,Mississauga,ON,Premier,2026-05-31,36-50
+CUST00166,Maya Young,TORONTO,ON,  premier ,2024-02-20,51-65
+CUST00167,Fatima Tremblay,Toronto,ON,MASS MARKET,2024/07/01,26-35
+CUST00168,Sophie Ross,Toronto,ON,  mass market ,2025-10-09,36-50
+CUST00169,Jaspreet Robinson,Sudbury,ON,Mass Market,2024-02-02,65+
+CUST00170,Sarah Walker,Mississauga,ON,Premier,2021-05-30,18-25
+CUST00171,Ella Ross,Calgary,AB,Mass Market,2020-01-25,51-65
+CUST00172,Zoe Stewart,North York,ON,Mass Market,2024-04-26,65+
+CUST00173,Charlotte Wang,Calgary,AB,  mass market ,2020-06-16,18-25
+CUST00174,Ryan Singh,Ottawa,ON,Affluent,2025-12-29,26-35
+CUST00175,Jean Stewart,Calgary,AB,  affluent ,2022-12-11,65+
+CUST00176,Lucas Clark, Sudbury  ,ON,Mass Market,2022-12-05,36-50
+CUST00177,Ryan Khan,Toronto,ON,Mass Market,2019-04-18,26-35
+CUST00178,Vikram Bouchard,Toronto,ON,Mass Market,2022-12-08,51-65
+CUST00179,Liam Gagnon,Calgary,AB,Affluent,2026-10-11,26-35
+CUST00180,Noah Wang,Vancouver,BC,MASS MARKET,14/01/2026,26-35
+CUST00181,Grace White,Vancouver,BC,Affluent,2025-06-11,18-25
+CUST00182,Jaspreet Singh,Ottawa,ON, Mass Market  ,2023/12/16,36-50
+CUST00183,Nora Bouchard,Toronto,ON,Mass Market,31/08/2026,26-35
+CUST00184,DAVID COTE,Ottawa,ON, Mass Market  ,2019-02-01,26-35
+CUST00185,Rohan Thompson,Montreal,QC,Premier,"May 03, 2025",51-65
+CUST00186,Liam Reid,Vancouver,BC,Mass Market,2024-08-11,26-35
+CUST00187,Ryan Ali,  toronto ,ON,Student / Newcomer,2025-03-21,18-25
+CUST00188,Zoe Clark,Mississauga,ON,Mass Market,"Feb 19, 2026",36-50
+CUST00189,Noah White,Toronto,ON,Student / Newcomer,2023-01-22,36-50
+CUST00190,Amelia Stewart,Calgary,AB,Mass Market,2023-06-10,36-50
+CUST00191,Grace Nguyen,North York,ON,Premier,19/09/2024,18-25
+CUST00192,Priya Ali,NORTH YORK,ON,Student / Newcomer,2025-04-16,36-50
+CUST00193,MIA TAYLOR,Toronto,ON,Affluent,2020-12-26,51-65
+CUST00194,Amir Reid,Mississauga,ON,Affluent,2022-08-16,36-50
+CUST00195,Amir White,  toronto ,ON,Mass Market,2025-10-09,36-50
+CUST00196,Ananya Singh,  north york ,ON,Mass Market,13/01/2026,36-50
+CUST00197,Hannah Chen,Ottawa,ON,Student / Newcomer,2023-04-24,18-25
+CUST00198,Caleb Robinson,  sudbury ,ON,Premier,2021-02-10,51-65
+CUST00199,Zoe Walker,Mississauga,ON,MASS MARKET,2025/12/18,18-25
+CUST00200,Sophie Wang,Sudbury,ON,Mass Market,2023-12-05,26-35
+CUST00201,Claire Cote,Ottawa,ON, Mass Market  ,2022-10-17,65+
+CUST00202,Camille Walker,Toronto,ON,Affluent,2026-07-26,26-35
+CUST00203,CAMILLE SHARMA,North York,ON,Affluent,2020-09-07,36-50
+CUST00204,  nathan wang , Ottawa  ,ON,Mass Market,2023-05-25,26-35
+CUST00205,Sophia Walker,Vancouver,BC,Mass Market,2022-09-07,36-50
+CUST00206,SOPHIA COTE,Toronto,ON,Affluent,2025-11-13,36-50
+CUST00207,Aarav Kim,North York,ON,Premier,2020-09-26,26-35
+CUST00208,Charlotte Leblanc,Calgary,AB,Mass Market,2024-11-26,51-65
+CUST00209,Olivia Nguyen,Calgary,AB,Affluent,2025-07-05,36-50
+CUST00210,Mathieu Young,Calgary,AB,Mass Market,2021-08-30,36-50
+CUST00211,Owen Young,North York,ON,Affluent,2022-06-21,36-50
+CUST00212,Sienna Lee,Mississauga,ON,Student / Newcomer,28/02/2022,65+
+CUST00213,Gabriel Morin,Sudbury,ON,Student / Newcomer,2020-07-20,51-65
+CUST00214,Daniel Singh,  ottawa ,ON,Student / Newcomer,"Jun 13, 2026",36-50
+CUST00215,Benjamin Leblanc,Toronto,ON,Mass Market,2023/11/27,36-50
+CUST00216,Amelia Campbell,  calgary ,AB,Student / Newcomer,2023-06-12,65+
+CUST00217,  sarah khan ,North York,ON,Student / Newcomer,12/04/2025,26-35
+CUST00218,Sophie Nguyen,Vancouver,BC, Mass Market  ,2020-07-22,26-35
+CUST00219,Sophie Fraser,MISSISSAUGA,ON,MASS MARKET,2025-06-03,18-25
+CUST00220,Ryan Walker,Sudbury,ON,Mass Market,2025-02-18,26-35
+CUST00221,Chloe Scott, Ottawa  ,ON,Affluent,2024-08-09,18-25
+CUST00222,Vikram Lavoie,Toronto,ON,Mass Market,2026-03-16,26-35
+CUST00223,Liam Young,North York,ON,Affluent,2024-11-14,26-35
+CUST00224,  aria chen ,Montreal,QC,Affluent,2019-03-25,51-65
+CUST00225,Gabriel Fraser,TORONTO,ON,Mass Market,2023-01-02,26-35
+CUST00226,Charlotte Ali,NORTH YORK,ON,Affluent,2022-09-23,18-25
+CUST00227,Sophia Patel,North York,ON,  mass market ,"Mar 18, 2024",36-50
+CUST00228,Mathieu Fraser,Ottawa,ON,Premier,2024-02-18,18-25
+CUST00229,  olivia leblanc ,Toronto,ON,Premier,2025-11-14,51-65
+CUST00230,  sarah kaur ,Montreal,QC,Affluent,2021-02-21,26-35
+CUST00231,  hannah ali ,Calgary,AB,  mass market ,2026-01-12,36-50
+CUST00232,  ella kaur ,Vancouver,BC,Student / Newcomer,2024-07-25,26-35
+CUST00233,Mathieu Reid,Mississauga,ON,PREMIER,"Mar 11, 2026",26-35
+CUST00234,Amelia Stewart, Ottawa  ,ON,Premier,2025-03-23,36-50
+CUST00235,Zoe Leblanc,  north york ,ON,Affluent,2022-12-10,26-35
+CUST00236,Owen Patel,Vancouver,BC,Student / Newcomer,2019-08-23,36-50
+CUST00237,Charlotte Kaur,Mississauga,ON,Premier,2020-08-07,36-50
+CUST00238,VIKRAM ROSS,Toronto,ON,Mass Market,2023-04-18,51-65
+CUST00239,Kevin Patel,Ottawa,ON,Affluent,2019-11-11,65+
+CUST00240,Kevin Wilson,SUDBURY,ON,MASS MARKET,27/04/2025,36-50
+CUST00241,Noah Gagnon,Sudbury,ON,Mass Market,2025-09-24,36-50
+CUST00242,Sophie Ross,Toronto,ON,AFFLUENT,2021-03-30,36-50
+CUST00243,Benjamin Wilson, Calgary  ,AB,Mass Market,26/12/2019,51-65
+CUST00244,  camille white ,Ottawa,ON,Affluent,2025-11-04,36-50
+CUST00245,Ethan Gagnon,Vancouver,BC,  mass market ,2025-05-23,18-25
+CUST00246,Chloe Reid,Toronto,ON,Affluent,2020-06-15,26-35
+CUST00247,Jaspreet Wang,Toronto,ON,Mass Market,2023-08-10,51-65
+CUST00248,Nora Clark,Toronto,ON,Student / Newcomer,2024/10/20,36-50
+CUST00249,Samuel Wilson,Calgary,AB, Premier  ,2025-05-13,36-50
+CUST00250,Ella Morin,Montreal,QC,Mass Market,2025-06-18,18-25
+CUST00251,Ethan White,Montreal,QC,Mass Market,2022-03-09,65+
+CUST00252,Amelia Taylor,Toronto,ON,Student / Newcomer,18/01/2020,26-35
+CUST00253,Sarah MacDonald,Ottawa,ON,Affluent,2022/10/14,26-35
+CUST00254,Kevin Patel,Calgary,AB,Mass Market,2021/12/20,18-25
+CUST00255,Fatima Kim,Vancouver,BC,Mass Market,2022-04-01,36-50
+CUST00256,Fatima Thompson,Mississauga,ON,Premier,"Mar 16, 2025",36-50
+CUST00257,Mathieu Singh,Toronto,ON,Mass Market,2025-05-28,36-50
+CUST00258,Zoe White,Vancouver,BC,Student / Newcomer,2026-01-15,65+
+CUST00259,Sarah Pelletier,Toronto,ON,Mass Market,2020/07/31,18-25
+CUST00260,Lucas Singh,North York,ON,Mass Market,2025-06-13,36-50
+CUST00261,  zoe clark ,Vancouver,BC,  mass market ,2024-03-27,18-25
+CUST00262,David Thompson,Sudbury,ON,Mass Market,2021-09-13,26-35
+CUST00263,Rohan Robinson,North York,ON,Mass Market,2024-04-11,36-50
+CUST00264, Hannah Lavoie  , Toronto  ,ON,MASS MARKET,"Jan 10, 2026",18-25
+CUST00265,Leo Khan,Toronto,ON, Mass Market  ,2022-03-28,36-50
+CUST00266,Charlotte Sharma,SUDBURY,ON,Premier,2020-05-01,26-35
+CUST00267,  sophia martin ,Mississauga,ON,Premier,2020-08-13,26-35
+CUST00268,Priya Walker,Sudbury,ON,Mass Market,2025-12-08,18-25
+CUST00269,Sienna Cote,Mississauga,ON,Affluent,2026-09-20,36-50
+CUST00270,Zoe MacDonald,Mississauga,ON,Affluent,2024-09-08,51-65
+CUST00271,  sarah lavoie ,Mississauga,ON,Affluent,2025-12-06,36-50
+CUST00272,Camille Roy,Montreal,QC,Affluent,2019-04-20,51-65
+CUST00273,Vikram Fraser,North York,ON,Affluent,"Jul 21, 2021",65+
+CUST00274,Marc Singh,Ottawa,ON,Mass Market,2023-04-07,36-50
+CUST00275,MIA ANDERSON,Toronto,ON, Student / Newcomer  ,2025-11-18,18-25
+CUST00276,Nora Brown,Mississauga,ON,MASS MARKET,2024-04-15,36-50
+CUST00277,Isabelle Singh,Vancouver,BC,Mass Market,2024-05-13,36-50
+CUST00278,Claire Sharma,North York,ON,Mass Market,29/12/2025,65+
+CUST00279,CAMILLE TAYLOR,Ottawa,ON,Mass Market,2021-07-10,26-35
+CUST00280,Grace Leblanc,Vancouver,BC,Affluent,2022-01-25,36-50
+CUST00281,Hannah Roy,Ottawa,ON,Affluent,"Nov 14, 2022",51-65
+CUST00282,Mia Leblanc,Toronto,ON,Student / Newcomer,16/11/2021,18-25
+CUST00283,ISABELLE FRASER,Toronto,ON,Premier,2022-01-17,26-35
+CUST00284,Sophia Martin,Ottawa,ON,  affluent ,2021/07/13,26-35
+CUST00285,Amir Campbell,Toronto,ON,Mass Market,2025-05-21,51-65
+CUST00286,Liam Pelletier,Montreal,QC,Mass Market,2024/05/02,36-50
+CUST00287,Sienna Lee,Vancouver,BC,Mass Market,02/04/2025,26-35
+CUST00288,Fatima Clark,North York,ON,AFFLUENT,2025-06-29,51-65
+CUST00289,Nora Gagnon,Montreal,QC,Mass Market,2021-02-02,51-65
+CUST00290,Isabelle Leblanc,Calgary,AB,Mass Market,2025-12-10,36-50
+CUST00291, Hannah Murray  ,Montreal,QC, Affluent  ,2024-08-27,36-50
+CUST00292,Caleb Bouchard,Toronto,ON,Mass Market,2021-11-19,26-35
+CUST00293,Sophie Gagnon,TORONTO,ON,  mass market ,2021-03-02,26-35
+CUST00294,Aarav Young,Calgary,AB,Student / Newcomer,2019-12-22,51-65
+CUST00295,Leo Martin,Toronto,ON,MASS MARKET,2025/09/25,26-35
+CUST00296, Gabriel Anderson  ,Mississauga,ON,Mass Market,"Feb 16, 2019",26-35
+CUST00297, Daniel Khan  ,Vancouver,BC,Mass Market,2026-02-20,18-25
+CUST00298,Camille Morin,Montreal,QC,Student / Newcomer,2022-04-23,51-65
+CUST00299,Aria Young,North York,ON, Student / Newcomer  ,2023-03-11,36-50
+CUST00300,Nora Pelletier,Montreal,QC,Affluent,2021-10-10,51-65
+CUST00301,CAMILLE WALKER,  calgary ,AB,Mass Market,2019-11-16,36-50
+CUST00302,Kevin Roy,Toronto,ON,Affluent,2020-09-05,36-50
+CUST00303,Ethan White,Calgary,AB,Mass Market,2024-06-25,36-50
+CUST00304,Amelia Morin, Mississauga  ,ON,Mass Market,2019-08-25,18-25
+CUST00305,Ryan Murray,Ottawa,ON, Mass Market  ,2025-01-04,18-25
+CUST00306,Isabelle Kim,Ottawa,ON,Mass Market,2025-03-03,26-35
+CUST00307,  charlotte fraser ,Toronto,ON,Mass Market,2023-09-18,51-65
+CUST00308,Aria Sharma,  mississauga ,ON,Student / Newcomer,2026-07-07,26-35
+CUST00309,Sophia Ali,Toronto,ON,STUDENT / NEWCOMER,2025-08-17,26-35
+CUST00310,Liam Tremblay,Montreal,QC,Mass Market,2023-04-03,51-65
+CUST00311,Maya Anderson,MISSISSAUGA,ON,Mass Market,2020-04-07,26-35
+CUST00312,Olivia Scott,Ottawa,ON,  student / newcomer ,2025-03-10,51-65
+CUST00313,Lucas Walker,Toronto,ON,Affluent,"Feb 15, 2025",36-50
+CUST00314,Leo Ross,North York,ON,Mass Market,2026-05-31,51-65
+CUST00315,Hannah Campbell,Calgary,AB,AFFLUENT,2022-08-06,26-35
+CUST00316,Chloe Thompson,Calgary,AB,STUDENT / NEWCOMER,2022-02-01,36-50
+CUST00317,Emma Pelletier,Montreal,QC,Student / Newcomer,"Oct 16, 2023",65+
+CUST00318,Ryan Reid,Toronto,ON, Mass Market  ,"Nov 18, 2024",36-50
+CUST00319,Zoe Scott,Mississauga,ON, Mass Market  ,2021-09-14,26-35
+CUST00320, Maya Thompson  ,Calgary,AB,  mass market ,27/02/2026,36-50
+CUST00321,Nora Pelletier,Sudbury,ON,Mass Market,2025-03-22,26-35
+CUST00322,Owen Khan,Toronto,ON, Affluent  ,2026-09-12,26-35
+CUST00323,Vikram Patel,  calgary ,AB,Mass Market,"Jun 07, 2021",51-65
+CUST00324,Sienna Kim,Calgary,AB,Mass Market,2025-07-14,65+
+CUST00325,Isabelle Roy,Vancouver,BC,Affluent,2021-04-17,65+
+CUST00326,Leo Anderson,Sudbury,ON,Premier,2023-01-11,26-35
+CUST00327,Grace Taylor,North York,ON,Student / Newcomer,2024-04-07,36-50
+CUST00328,Zoe Kim, Mississauga  ,ON,Mass Market,30/05/2025,36-50
+CUST00329,Noah Taylor,Sudbury,ON,Affluent,"Jul 20, 2025",51-65
+CUST00330,Nathan Campbell,Mississauga,ON,PREMIER,2022-10-14,36-50
+CUST00331,Daniel Reid,Montreal,QC,Affluent,2025-12-27,36-50
+CUST00332,Ethan Wilson,Vancouver,BC,Mass Market,2019-08-29,65+
+CUST00333,Claire Patel,Calgary,AB,Mass Market,2025-01-07,51-65
+CUST00334,Nora Wilson,Calgary,AB,Mass Market,2026-06-02,36-50
+CUST00335,Caleb Khan,Toronto,ON,Affluent,2024/06/21,65+
+CUST00336,Noah Smith,Sudbury,ON,Mass Market,20/03/2022,18-25
+CUST00337,Noah Morin,Calgary,AB,Affluent,2020-03-14,51-65
+CUST00338,LUCAS COTE,Toronto,ON,Mass Market,"Dec 30, 2021",36-50
+CUST00339,Leo Wang,Mississauga,ON, Mass Market  ,2021-07-14,36-50
+CUST00340,Grace Wang,Ottawa,ON,Premier,2026-01-24,51-65
+CUST00341,Gabriel Pelletier,Mississauga,ON,Affluent,2026-03-21,36-50
+CUST00342,Fatima Nguyen,Sudbury,ON,Premier,24/06/2019,18-25
+CUST00343,Maya Kim,Montreal,QC,Affluent,2025-03-18,36-50
+CUST00344,Camille Bouchard,Calgary,AB,Affluent,2022-07-12,18-25
+CUST00345,Noah Kim,Ottawa,ON,Affluent,2019-11-12,51-65
+CUST00346,Grace MacDonald, Sudbury  ,ON,Affluent,2022-09-20,51-65
+CUST00347,Gabriel Wilson,Vancouver,BC,Affluent,2022-11-17,18-25
+CUST00348,Emma Martin,Mississauga,ON,Premier,2023-06-13,26-35
+CUST00349,ZOE TREMBLAY,Ottawa,ON,Premier,2026-07-21,36-50
+CUST00350,Gabriel Stewart,Toronto,ON,  affluent ,2022-04-24,26-35
+CUST00351,  chloe chen ,Toronto,ON,Mass Market,2023-05-15,51-65
+CUST00352,Zoe Khan,Toronto,ON,Mass Market,2022-01-09,26-35
+CUST00353,Lucas Wilson,Toronto,ON,Mass Market,2020-02-28,36-50
+CUST00354,  noah wang ,North York,ON,Mass Market,2026-01-30,36-50
+CUST00355,  liam leblanc ,Mississauga,ON,Premier,"Sep 21, 2021",51-65
+CUST00356,Kevin Cote,Toronto,ON,Mass Market,2026-05-20,18-25
+CUST00357,Mia Chen,Toronto,ON,Mass Market,2023-01-19,26-35
+CUST00358,  daniel anderson ,Vancouver,BC,Mass Market,2020-07-08,36-50
+CUST00359,Grace Smith,Montreal,QC,  mass market ,2022-09-11,36-50
+CUST00360,Owen Nguyen,Mississauga,ON,Premier,15/05/2022,36-50
+CUST00361,Zoe Walker,  montreal ,QC,Mass Market,31/07/2022,26-35
+CUST00362,Hannah Reid,Montreal,QC,Premier,2026-02-07,26-35
+CUST00363,Aria Roy,Montreal,QC,Mass Market,2026-07-18,65+
+CUST00364,Noah Murray,Montreal,QC,Mass Market,2019-10-11,51-65
+CUST00365,  nora reid ,  toronto ,ON,MASS MARKET,2026-03-10,26-35
+CUST00366,Gabriel Chen,MISSISSAUGA,ON,Affluent,2023-09-10,36-50
+CUST00367,EMILY PATEL,Vancouver,BC,Mass Market,2019-12-15,51-65
+CUST00368,Lucas Anderson,Ottawa,ON,Mass Market,2026-10-23,36-50
+CUST00369,Camille Kaur,Montreal,QC,Mass Market,2025-04-11,51-65
+CUST00370, Daniel Campbell  ,Sudbury,ON,Mass Market,2023-12-31,36-50
+CUST00371,Aria Kaur,Mississauga,ON,Affluent,2025-01-26,36-50
+CUST00372,Sienna Martin,North York,ON,Student / Newcomer,2020-08-03,18-25
+CUST00373,Samuel Thompson,  north york ,ON,Premier,2025-04-10,36-50
+CUST00374,Owen Ross,North York,ON,Mass Market,2025-12-18,51-65
+CUST00375,  fatima martin ,Ottawa,ON,Mass Market,2025-06-28,65+
+CUST00376,Ryan MacDonald,North York,ON,Mass Market,25/01/2021,36-50
+CUST00377,Aarav Stewart, Mississauga  ,ON,Affluent,2023-10-26,51-65
+CUST00378, Gabriel Smith  , Vancouver  ,BC,Mass Market,2019-09-14,51-65
+CUST00379,KEVIN MARTIN,Vancouver,BC,Affluent,2025-04-27,26-35
+CUST00380,  daniel reid ,Sudbury,ON,Affluent,2020-04-12,36-50
+CUST00381,Samuel Ali,Calgary,AB,Affluent,2022-05-03,51-65
+CUST00382,Jaspreet Robinson, Toronto  ,ON, Mass Market  ,2025/07/07,18-25
+CUST00383, Aria Brown  ,Sudbury,ON,Mass Market,2021-01-30,18-25
+CUST00384,David Lavoie,Vancouver,BC,Affluent,2024-06-28,65+
+CUST00385,Hannah Wilson,Toronto,ON,Premier,2019-02-09,36-50
+CUST00386,  david wilson ,  toronto ,ON,Mass Market,2023-08-03,36-50
+CUST00387,Camille Reid,Mississauga,ON,Premier,2025-02-01,36-50
+CUST00388,Maya Leblanc,TORONTO,ON,Mass Market,2024-07-21,26-35
+CUST00389,Ryan Morin,Toronto,ON,Mass Market,"Feb 11, 2023",51-65
+CUST00390,Emily Patel,Vancouver,BC,Mass Market,"Oct 10, 2021",26-35
+CUST00391,Grace Patel,MISSISSAUGA,ON,Mass Market,2020-04-25,51-65
+CUST00392,Chloe Kim,Calgary,AB,  affluent ,2023-10-20,26-35
+CUST00393,ETHAN YOUNG,Toronto,ON,Mass Market,2025/12/26,26-35
+CUST00394,Emily Bouchard,Ottawa,ON,Mass Market,2026-08-10,65+
+CUST00395,Matthew Morin,Montreal,QC,Affluent,"Aug 13, 2023",18-25
+CUST00396,Emma Bouchard,CALGARY,AB,MASS MARKET,"Nov 26, 2025",51-65
+CUST00397,Chloe Kaur,Mississauga,ON,Affluent,2024-01-26,26-35
+CUST00398,Charlotte Wang,Mississauga,ON,AFFLUENT,2024-02-06,36-50
+CUST00399,David White,  ottawa ,ON,Student / Newcomer,15/04/2026,51-65
+CUST00400,Amir Ali,Calgary,AB, Premier  ,2021-05-17,26-35
+CUST00401,David Bouchard,North York,ON, Mass Market  ,2026-05-12,36-50
+CUST00402,Nathan Singh,TORONTO,ON,Affluent,2025/06/11,51-65
+CUST00403, Owen Murray  ,Toronto,ON,Student / Newcomer,2020-06-24,26-35
+CUST00404,FATIMA THOMPSON,TORONTO,ON,Student / Newcomer,2021-10-22,26-35
+CUST00405,Amelia Khan,Ottawa,ON,Affluent,2021-08-17,18-25
+CUST00406,Ella Wang,Vancouver,BC,Mass Market,2025-08-20,36-50
+CUST00407, Claire Ross  ,Toronto,ON,Affluent,2023-09-26,51-65
+CUST00408,Mathieu Wilson,Mississauga,ON,MASS MARKET,27/02/2020,18-25
+CUST00409,ZOE KHAN,Calgary,AB,Mass Market,2020-06-29,51-65
+CUST00410,Fatima Brown,Toronto,ON,AFFLUENT,2025-12-26,36-50
+CUST00411,Marc Kim,Ottawa,ON, Mass Market  ,2021-06-08,26-35
+CUST00412,AMELIA MARTIN,Toronto,ON,MASS MARKET,25/10/2023,51-65
+CUST00413,Zoe Wilson,  north york ,ON,Affluent,2022-03-13,26-35
+CUST00414,Mathieu Tremblay,Calgary,AB,Affluent,2024-09-18,26-35
+CUST00415,Priya Kaur,North York,ON,Mass Market,2024-07-20,51-65
+CUST00416,Gabriel Roy,  north york ,ON,  affluent ,2019-02-19,18-25
+CUST00417,Aria White,Toronto,ON,Student / Newcomer,2020-12-08,36-50
+CUST00418,Sienna Chen,Toronto,ON,Mass Market,2025-03-03,26-35
+CUST00419,LEO MORIN,North York,ON,Affluent,2023-07-06,51-65
+CUST00420,Amelia Lavoie,Sudbury,ON,Mass Market,"Jul 28, 2025",18-25
+CUST00421,Mia Lavoie,NORTH YORK,ON,Affluent,2019-09-28,51-65
+CUST00422,Grace Stewart,Vancouver,BC,Premier,2026-03-21,18-25
+CUST00423,  benjamin murray ,Ottawa,ON,Mass Market,2020-12-20,36-50
+CUST00424,Benjamin Smith,Vancouver,BC,AFFLUENT,2024-11-12,26-35
+CUST00425,Claire Taylor,Toronto,ON, Mass Market  ,2025-05-01,51-65
+CUST00426,Noah Nguyen,CALGARY,AB,Mass Market,2019-11-12,18-25
+CUST00427,David Murray,Sudbury,ON, Mass Market  ,"Jun 11, 2025",51-65
+CUST00428,Daniel Martin,Calgary,AB,Affluent,2019-01-11,18-25
+CUST00429,Olivia Smith,North York,ON,Mass Market,2025-02-06,26-35
+CUST00430,Ryan Scott,North York,ON,Mass Market,21/03/2025,65+
+CUST00431,Kevin Khan,Toronto,ON,Affluent,2026/06/13,18-25
+CUST00432,Olivia Kaur,TORONTO,ON,Mass Market,2022-09-02,26-35
+CUST00433,Amelia Pelletier,Mississauga,ON,Mass Market,2021-09-20,26-35
+CUST00434,Caleb Khan,Ottawa,ON,Mass Market,2026-07-14,51-65
+CUST00435,Chloe Brown,Toronto,ON,Mass Market,2025-01-10,26-35
+CUST00436,Nathan Smith,VANCOUVER,BC,  mass market ,30/07/2025,51-65
+CUST00437,Claire Anderson,Mississauga,ON,Student / Newcomer,2025-10-14,65+
+CUST00438, Amelia Patel  ,Montreal,QC,Student / Newcomer,2023-03-06,36-50
+CUST00439, Caleb Wang  ,Ottawa,ON,Mass Market,2019-09-13,36-50
+CUST00440,Ella Wilson,North York,ON,Mass Market,2022-08-29,26-35
+CUST00441,  zoe ross ,North York,ON,Mass Market,2020-03-22,26-35
+CUST00442,Mia Martin,Toronto,ON,Mass Market,2021/04/30,26-35
+CUST00443, Owen Thompson  ,Mississauga,ON, Premier  ,2022-05-31,18-25
+CUST00444,Sophie Walker,Toronto,ON,Premier,12/09/2025,26-35
+CUST00445,Samuel Kaur,  sudbury ,ON,Affluent,2019-05-08,26-35
+CUST00446,Leo Ross,  sudbury ,ON,Affluent,2025-05-24,18-25
+CUST00447,Benjamin Smith,Toronto,ON,Premier,2026-02-15,26-35
+CUST00448, Aria Wang  ,Ottawa,ON,Mass Market,2025-03-08,51-65
+CUST00449, Priya Ross  ,CALGARY,AB,Mass Market,2020-05-16,51-65
+CUST00450,Olivia Murray,Toronto,ON, Student / Newcomer  ,2024-07-25,36-50
+CUST00451, Noah Sharma  ,  vancouver ,BC,Mass Market,2025-10-14,26-35
+CUST00452,Owen Brown,Toronto,ON,  affluent ,2026-02-26,26-35
+CUST00453, Ryan Fraser  ,Toronto,ON,Mass Market,23/06/2026,18-25
+CUST00454,Chloe Lavoie, Vancouver  ,BC,Student / Newcomer,2024-06-08,51-65
+CUST00455,SAMUEL CLARK,Sudbury,ON,MASS MARKET,13/08/2025,26-35
+CUST00456,Noah Bouchard,Toronto,ON,Student / Newcomer,2021-08-11,36-50
+CUST00457,Ethan Martin,North York,ON,Mass Market,2019-08-18,36-50
+CUST00458,Maya Clark,Calgary,AB,Premier,2020-12-12,26-35
+CUST00459,  aarav anderson ,OTTAWA,ON,Premier,2019-04-26,36-50
+CUST00460,Sophie Ali,Montreal,QC,Affluent,2026-05-20,36-50
+CUST00461,Emily Thompson,Toronto,ON,Mass Market,23/03/2019,18-25
+CUST00462,Claire Fraser,Toronto,ON,  student / newcomer ,2025-07-01,26-35
+CUST00463,Zoe Singh,Toronto,ON,Affluent,25/11/2024,65+
+CUST00464,Aria Chen,Mississauga,ON,Student / Newcomer,06/11/2025,26-35
+CUST00465,ZOE WILSON,Montreal,QC,Affluent,2024-06-18,36-50
+CUST00466,Fatima White,Toronto,ON,Student / Newcomer,"Jan 01, 2023",36-50
+CUST00467,Maya Robinson,Calgary,AB,Mass Market,"Jul 01, 2025",51-65
+CUST00468,Marc Smith,Montreal,QC,Student / Newcomer,2019-05-13,26-35
+CUST00469,Aarav Walker,North York,ON,Premier,2020-03-02,36-50
+CUST00470,David Brown,North York,ON,Mass Market,2026-10-14,26-35
+CUST00471,Amelia Nguyen,Mississauga,ON,Mass Market,2025-09-20,26-35
+CUST00472,Lucas Smith,Toronto,ON,Mass Market,2026-02-28,26-35
+CUST00473,David Sharma,NORTH YORK,ON,Mass Market,2021-07-12,51-65
+CUST00474,Ethan Ross,TORONTO,ON,Premier,2025-04-18,26-35
+CUST00475,Charlotte Nguyen,Toronto,ON,Mass Market,2020-01-17,51-65
+CUST00476,Nathan Walker,Montreal,QC,Student / Newcomer,2020-11-06,36-50
+CUST00477,Vikram Stewart,Toronto,ON,Mass Market,2026-07-22,26-35
+CUST00478,Marc Lavoie,North York,ON,Mass Market,2026/08/09,26-35
+CUST00479,Ryan Reid, Toronto  ,ON,Mass Market,2026-10-03,26-35
+CUST00480,Vikram Fraser,Toronto,ON,  mass market ,"Mar 25, 2025",26-35
+CUST00481,SIENNA ROY,North York,ON,MASS MARKET,2020-01-09,36-50
+CUST00482,Fatima Lavoie,Mississauga,ON,Mass Market,2025-02-15,26-35
+CUST00483,Daniel Ross,Mississauga,ON, Mass Market  ,2025-04-10,26-35
+CUST00484,Amelia Ali,Calgary,AB,Mass Market,2025-03-04,51-65
+CUST00485,Gabriel Cote,Mississauga,ON,Affluent,23/08/2021,51-65
+CUST00486,Sienna Thompson,Toronto,ON,Student / Newcomer,2024/10/17,51-65
+CUST00487,Kevin Young,Toronto,ON,STUDENT / NEWCOMER,2020-11-15,36-50
+CUST00488,Rohan Lee,Toronto,ON,Mass Market,2020-08-28,65+
+CUST00489,Vikram Taylor,North York,ON,Affluent,2026-07-24,51-65
+CUST00490,Leo Pelletier,North York,ON,Mass Market,"Nov 10, 2024",36-50
+CUST00491,  nora roy ,Mississauga,ON,Mass Market,2020-02-15,36-50
+CUST00492,Lucas Clark,Vancouver,BC,Premier,11/08/2023,51-65
+CUST00493,Daniel Sharma,Ottawa,ON,Affluent,2026-02-17,36-50
+CUST00494,Mia Young,Ottawa,ON,Affluent,2022/09/19,18-25
+CUST00495,Mathieu Anderson,Toronto,ON, Mass Market  ,2022-10-15,26-35
+CUST00496,Grace Thompson,North York,ON,Mass Market,2025-08-22,36-50
+CUST00497,Sophia Thompson,Montreal,QC,Mass Market,2026-03-03,51-65
+CUST00498,Vikram Wang,Toronto,ON,Mass Market,2024-10-16,51-65
+CUST00499,Aria Singh,Sudbury,ON,Mass Market,2020-07-09,26-35
+CUST00500,Claire Clark, Toronto  ,ON,  mass market ,2021-10-18,51-65
+CUST00501,OLIVIA MURRAY,Toronto,ON,Mass Market,2024-03-16,26-35
+CUST00502,Sarah Kaur,Ottawa,ON,MASS MARKET,2024-01-02,18-25
+CUST00503,Aarav Fraser,Ottawa,ON,Mass Market,2020-01-06,26-35
+CUST00504,HANNAH TREMBLAY,MISSISSAUGA,ON,Mass Market,2021-06-25,36-50
+CUST00505,Fatima Campbell,Ottawa,ON,MASS MARKET,2025-01-10,26-35
+CUST00506,Sienna Wilson,OTTAWA,ON,Affluent,2025-11-09,18-25
+CUST00507,Sophie Bouchard,Mississauga,ON,  mass market ,2026-04-23,26-35
+CUST00508,Grace Cote,Calgary,AB,  mass market ,"Mar 13, 2023",18-25
+CUST00509,Ryan Walker,Ottawa,ON,Mass Market,2025-10-11,18-25
+CUST00510,Amir White,Calgary,AB,Mass Market,2022-05-08,51-65
+CUST00511,Priya Brown,Sudbury,ON,Mass Market,"Jul 14, 2023",18-25
+CUST00512, Jean White  ,Vancouver,BC,Affluent,2021-11-28,36-50
+CUST00513,Nora Kaur,  mississauga ,ON,Mass Market,2021-02-16,36-50
+CUST00514,Nathan Campbell,Vancouver,BC,AFFLUENT,2023-01-08,36-50
+CUST00515,Sarah Thompson,Calgary,AB,Premier,2025-04-10,51-65
+CUST00516,Sienna Wilson,Vancouver,BC,AFFLUENT,2022-10-06,36-50
+CUST00517,Fatima Wang,North York,ON,Mass Market,2022-09-19,51-65
+CUST00518,Aria Taylor,Ottawa,ON,  mass market ,2026-10-12,18-25
+CUST00519,Ananya Robinson,Montreal,QC,Mass Market,2023-04-13,51-65
+CUST00520,Claire Thompson,MISSISSAUGA,ON,Student / Newcomer,2022-11-04,18-25
+CUST00521,Nora Clark,  calgary ,AB,Student / Newcomer,2021-01-08,18-25
+CUST00522,Amelia Reid,North York,ON,Student / Newcomer,2026-04-08,26-35
+CUST00523,Matthew Kim,  vancouver ,BC,  mass market ,2019-12-27,51-65
+CUST00524,Sophia Young,Mississauga,ON,Mass Market,2019-01-20,26-35
+CUST00525,  olivia lavoie , Toronto  ,ON,Mass Market,2026-06-28,18-25
+CUST00526,Priya Tremblay,OTTAWA,ON,Affluent,2022/11/11,26-35
+CUST00527,Grace Wilson,Toronto,ON,Mass Market,2025-02-16,26-35
+CUST00528,Grace Leblanc,Mississauga,ON,Affluent,2020-07-02,36-50
+CUST00529,Nathan Reid,North York,ON,  mass market ,2023-07-11,65+
+CUST00530,Noah Campbell,  north york ,ON,Student / Newcomer,2026-06-01,26-35
+CUST00531,Ethan Roy,  mississauga ,ON,Affluent,2021-11-13,18-25
+CUST00532,Emily Young,Toronto,ON,Student / Newcomer,2019-03-22,36-50
+CUST00533,Emma Roy,Mississauga,ON,Mass Market,2020-09-19,36-50
+CUST00534,Rohan Smith,North York,ON,Affluent,13/09/2026,36-50
+CUST00535,  mathieu wilson ,Mississauga,ON,Student / Newcomer,2022/03/03,36-50
+CUST00536,Benjamin Martin,Sudbury,ON,AFFLUENT,2021-04-06,51-65
+CUST00537,Samuel Scott,North York,ON, Mass Market  ,2026-05-08,36-50
+CUST00538,Nathan Anderson,Toronto,ON,Affluent,2024-07-16,65+
+CUST00539,  mia wang ,Vancouver,BC,Mass Market,2021/08/04,51-65
+CUST00540,Caleb Leblanc,  north york ,ON,Mass Market,2022-04-05,51-65
+CUST00541,Aria White,  mississauga ,ON,MASS MARKET,2019-02-09,51-65
+CUST00542,Sophia MacDonald,North York,ON,Student / Newcomer,2025-04-06,65+
+CUST00543,Aria Nguyen,Toronto,ON,Mass Market,2026-01-30,65+
+CUST00544,Mathieu Fraser,Vancouver,BC,Affluent,2025/03/02,51-65
+CUST00545,Ethan Martin,Mississauga,ON,Affluent,2021-01-12,51-65
+CUST00546,Jaspreet Sharma, Vancouver  ,BC,Affluent,"Jun 19, 2020",51-65
+CUST00547,Sienna Reid,Toronto,ON,Mass Market,2025-11-18,18-25
+CUST00548,Liam Cote,Vancouver,BC,Affluent,2022-10-17,36-50
+CUST00549,Claire Cote,VANCOUVER,BC,Affluent,27/05/2024,36-50
+CUST00550,Samuel Sharma,Toronto,ON,Premier,2019-02-17,51-65
+CUST00551,Fatima MacDonald,SUDBURY,ON,Mass Market,2026-05-19,36-50
+CUST00552,Zoe Anderson,North York,ON,MASS MARKET,2023-03-31,36-50
+CUST00553,Leo Anderson,Toronto,ON,Mass Market,26/05/2026,36-50
+CUST00554,Owen White,Toronto,ON,Mass Market,"Feb 27, 2026",36-50
+CUST00555,Olivia Pelletier,Sudbury,ON,Premier,2022-06-01,51-65
+CUST00556,SARAH PELLETIER,Toronto,ON,Affluent,11/08/2019,65+
+CUST00557,MAYA MURRAY,North York,ON,Premier,2023-01-28,36-50
+CUST00558,Sophie Ross,Toronto,ON,Affluent,"Oct 11, 2026",26-35
+CUST00559,Hannah Pelletier,Sudbury,ON,Affluent,"May 24, 2025",18-25
+CUST00560,Sophie Scott,  toronto ,ON,Affluent,2023-05-29,26-35
+CUST00561,Rohan Murray,CALGARY,AB,Mass Market,2019-07-10,26-35
+CUST00562,Amir Robinson,Toronto,ON,Student / Newcomer,27/08/2024,36-50
+CUST00563,Sophia Reid,  toronto ,ON,AFFLUENT,2024-06-01,36-50
+CUST00564,Sarah Gagnon,Vancouver,BC,Mass Market,"Sep 07, 2026",51-65
+CUST00565,Vikram White,Sudbury,ON,Mass Market,2021-10-13,65+
+CUST00566,  matthew kaur ,Montreal,QC,Student / Newcomer,2026-02-27,36-50
+CUST00567,Vikram Morin,North York,ON,Affluent,2021-06-09,51-65
+CUST00568,Priya Kim,Ottawa,ON,Mass Market,2020-12-29,26-35
+CUST00569,Sarah Lavoie,VANCOUVER,BC,Mass Market,2024-05-21,18-25
+CUST00570,Ananya Clark,Montreal,QC,Affluent,2022-03-17,36-50
+CUST00571,Ella Smith,Sudbury,ON,Mass Market,2021-03-29,18-25
+CUST00572, Matthew MacDonald  ,Montreal,QC,Affluent,2025/10/30,18-25
+CUST00573,Rohan Lavoie,Toronto,ON,Premier,2021-07-07,18-25
+CUST00574,ISABELLE PELLETIER, Mississauga  ,ON,Mass Market,12/07/2019,51-65
+CUST00575,  gabriel sharma ,Mississauga,ON,Premier,09/08/2019,36-50
+CUST00576,LIAM TAYLOR,Toronto,ON,Student / Newcomer,2021-07-12,51-65
+CUST00577,Amir Khan,Vancouver,BC,Affluent,2021-03-03,36-50
+CUST00578,Hannah Ross,TORONTO,ON,Affluent,2026-06-11,26-35
+CUST00579,Benjamin Sharma,TORONTO,ON,MASS MARKET,2025-09-19,26-35
+CUST00580,Liam Nguyen,Mississauga,ON,Student / Newcomer,2019-07-28,18-25
+CUST00581,  amir young ,Calgary,AB,Mass Market,2019-10-26,51-65
+CUST00582,Sophie White,Sudbury,ON,Student / Newcomer,"Oct 14, 2020",36-50
+CUST00583,Nora Lavoie, Sudbury  ,ON,MASS MARKET,2025-12-06,26-35
+CUST00584,Nathan Khan,North York,ON,Student / Newcomer,2019/02/06,36-50
+CUST00585,Benjamin Ali,Mississauga,ON,STUDENT / NEWCOMER,2019-06-13,36-50
+CUST00586,Camille White,Mississauga,ON,Premier,2025-10-17,18-25
+CUST00587,Noah Cote,Calgary,AB,Mass Market,2019-06-29,51-65
+CUST00588,  hannah lee ,North York,ON,Mass Market,2019-01-31,18-25
+CUST00589,Amir Chen,Toronto,ON,  affluent ,2020-03-01,26-35
+CUST00590,Rohan Lavoie,Calgary,AB,Student / Newcomer,"Oct 23, 2019",51-65
+CUST00591,Isabelle Brown,Toronto,ON,Affluent,2025/07/02,18-25
+CUST00592,Daniel Pelletier,Toronto,ON,Premier,2024-01-22,65+
+CUST00593,AMIR KAUR,Mississauga,ON,Mass Market,2019-09-17,36-50
+CUST00594,Isabelle Robinson,Toronto,ON,Premier,"Apr 02, 2022",26-35
+CUST00595,Camille Thompson,Ottawa,ON,Mass Market,2019-05-07,65+
+CUST00596,Sienna MacDonald,Sudbury,ON,MASS MARKET,2022-04-23,26-35
+CUST00597,Amir Brown,North York,ON,STUDENT / NEWCOMER,2023/03/09,65+
+CUST00598,Liam Pelletier,Calgary,AB,Mass Market,2023-06-03,18-25
+CUST00599,Emily Pelletier,Montreal,QC,Mass Market,2022-11-09,51-65
+CUST00600,Rohan Scott,Montreal,QC,Premier,2026-09-24,18-25
+CUST00601,  daniel lee ,Toronto,ON,Affluent,2026/07/17,36-50
+CUST00602,Caleb Pelletier,Toronto,ON,Affluent,2026-08-18,26-35
+CUST00603,David Nguyen,North York,ON,Affluent,2025-03-13,26-35
+CUST00604,Priya White,Mississauga,ON,Mass Market,2020-09-16,36-50
+CUST00605,Kevin Clark,Mississauga,ON,Mass Market,10/09/2025,26-35
+CUST00606,Maya Stewart,North York,ON,Mass Market,2026-05-07,36-50
+CUST00607,  caleb ross ,North York,ON,  mass market ,14/09/2026,36-50
+CUST00608,Amelia Bouchard,Calgary,AB,Mass Market,"Oct 04, 2026",36-50
+CUST00609,Charlotte Chen,Calgary,AB,  premier ,2023-07-18,36-50
+CUST00610,Ananya Kim, Montreal  ,QC,Affluent,2024-04-17,36-50
+CUST00611,Fatima Brown,Mississauga,ON,Mass Market,2022-04-06,51-65
+CUST00612,Sophia Murray,Sudbury,ON,Mass Market,2025-09-02,26-35
+CUST00613,  jaspreet macdonald ,Vancouver,BC,Mass Market,2020-08-21,18-25
+CUST00614,ISABELLE FRASER,MONTREAL,QC,Mass Market,2025-09-28,51-65
+CUST00615,Aria Campbell,  toronto ,ON,Mass Market,2024-04-07,65+
+CUST00616, Caleb Patel  ,Toronto,ON,Affluent,"Jan 25, 2022",18-25
+CUST00617,Isabelle Taylor,Ottawa,ON,Affluent,2019-11-15,26-35
+CUST00618,Claire Taylor,Mississauga,ON,Student / Newcomer,2022-11-14,36-50
+CUST00619,David Fraser,Calgary,AB,Mass Market,2021-07-31,51-65
+CUST00620,Charlotte Morin,Ottawa,ON,Mass Market,2020-04-29,26-35
+CUST00621,Jean Campbell,Mississauga,ON,Mass Market,2024-05-16,18-25
+CUST00622,Rohan Robinson,TORONTO,ON,PREMIER,2026-08-11,18-25
+CUST00623,  ananya macdonald ,  toronto ,ON,Mass Market,20/06/2025,51-65
+CUST00624,Daniel Gagnon,  sudbury ,ON,Mass Market,2022-03-07,65+
+CUST00625, Amelia Kim  ,Mississauga,ON,Student / Newcomer,2026-02-25,51-65
+CUST00626,Vikram Brown,Vancouver,BC,Premier,2021-12-19,26-35
+CUST00627,Ethan Nguyen,  montreal ,QC,Affluent,2020-06-25,18-25
+CUST00628,Lucas Tremblay,Toronto,ON,Premier,2020-09-04,36-50
+CUST00629,VIKRAM MARTIN,Toronto,ON,Student / Newcomer,2024-08-23,36-50
+CUST00630,Benjamin Wang,  mississauga ,ON,Mass Market,2023-11-03,36-50
+CUST00631,Claire Scott,Mississauga,ON,Mass Market,2026-05-09,36-50
+CUST00632,Gabriel Ali,Ottawa,ON,AFFLUENT,2020-02-05,51-65
+CUST00633,Ella Wilson,North York,ON,Premier,2026-09-05,65+
+CUST00634,Emily Scott,North York,ON,Mass Market,2026-06-20,51-65
+CUST00635,Benjamin Cote,Toronto,ON,  affluent ,2026-01-06,36-50
+CUST00636,LUCAS BROWN,  mississauga ,ON,Affluent,2023-02-06,26-35
+CUST00637,  jaspreet bouchard ,  montreal ,QC,Mass Market,"May 30, 2024",26-35
+CUST00638,Aarav Khan,  sudbury ,ON,Mass Market,19/06/2023,65+
+CUST00639,Isabelle Wilson,Calgary,AB,Affluent,2020-10-24,51-65
+CUST00640,  lucas kim , Sudbury  ,ON,PREMIER,2019-08-02,51-65
+CUST00641,Ethan Sharma,Montreal,QC,Mass Market,2026-09-07,18-25
+CUST00642,Ella Wang, Toronto  ,ON,Mass Market,2026/01/29,18-25
+CUST00643,Leo Young,Ottawa,ON,Mass Market,2025-06-29,65+
+CUST00644,Amir Reid,Mississauga,ON,Mass Market,2022-03-17,36-50
+CUST00645,Priya Patel, Vancouver  ,BC,Mass Market,2019-05-28,36-50
+CUST00646,Aria Anderson,Ottawa,ON,Student / Newcomer,2026-02-14,18-25
+CUST00647,Samuel Kaur,Mississauga,ON,MASS MARKET,2020-01-05,18-25
+CUST00648, Ryan Leblanc  ,Vancouver,BC,Affluent,2025-10-11,36-50
+CUST00649,Maya Walker,Montreal,QC,Mass Market,2025-06-29,26-35
+CUST00650,Nora Morin,TORONTO,ON,Mass Market,2024-10-03,26-35
+CUST00651,Daniel Lavoie,Calgary,AB,Affluent,2024-06-03,36-50
+CUST00652,Chloe Nguyen,Montreal,QC,Mass Market,2019-04-23,36-50
+CUST00653,Sienna Roy,North York,ON, Mass Market  ,2025-08-24,51-65
+CUST00654,  zoe scott ,Montreal,QC,Mass Market,2021-10-13,18-25
+CUST00655,Hannah Wang,Mississauga,ON,Affluent,2021/01/01,26-35
+CUST00656,  sienna white ,North York,ON,Student / Newcomer,2021-02-17,26-35
+CUST00657, David Lee  ,North York,ON,Mass Market,2025-09-13,26-35
+CUST00658,  jaspreet ali ,Toronto,ON,Mass Market,2024-07-10,65+
+CUST00659,Jaspreet Smith,Vancouver,BC,Affluent,"Jul 15, 2022",18-25
+CUST00660,David Clark,Calgary,AB,Mass Market,2022-02-21,65+
+CUST00661,Leo Campbell,Vancouver,BC,Mass Market,2019-05-14,36-50
+CUST00662,Sarah Ali,  mississauga ,ON,Affluent,2024-10-23,26-35
+CUST00663,Caleb White,Vancouver,BC,Mass Market,2022-08-25,26-35
+CUST00664, Aria Young  ,Calgary,AB,Mass Market,2026-09-20,26-35
+CUST00665,Nathan Khan,Toronto,ON,Mass Market,2023-02-04,26-35
+CUST00666,Leo Bouchard,Mississauga,ON,Affluent,2020-02-14,65+
+CUST00667,Marc Bouchard,Calgary,AB,Affluent,2025-06-03,51-65
+CUST00668,Sienna Smith,Toronto,ON,Mass Market,18/10/2024,65+
+CUST00669,Emily White,Vancouver,BC,Mass Market,2023-06-20,36-50
+CUST00670,LUCAS MACDONALD,Toronto,ON,Premier,2024-01-17,36-50
+CUST00671,Isabelle Nguyen,North York,ON,Mass Market,2022-11-10,36-50
+CUST00672,Noah Scott,Toronto,ON,Student / Newcomer,13/08/2026,65+
+CUST00673,Fatima Lavoie,Toronto,ON,Premier,"Jun 19, 2024",26-35
+CUST00674,Isabelle Ross,Calgary,AB,  mass market ,2020/08/16,26-35
+CUST00675,Ethan Nguyen,Mississauga,ON,Affluent,2019-11-21,26-35
+CUST00676,Ethan Nguyen,North York,ON,Mass Market,23/10/2026,26-35
+CUST00677,Leo Bouchard,Calgary,AB,Premier,2024-11-03,65+
+CUST00678,Owen Scott,Toronto,ON,  premier ,2025-09-15,18-25
+CUST00679,Isabelle Wang,Toronto,ON,Mass Market,2024-04-22,18-25
+CUST00680,Ryan Singh,Toronto,ON,Mass Market,2025-09-26,51-65
+CUST00681,Jaspreet Brown,  toronto ,ON,Student / Newcomer,2025-10-18,26-35
+CUST00682,Owen Wilson, Toronto  ,ON,Premier,2022-08-25,18-25
+CUST00683, Sienna Murray  ,Montreal,QC,AFFLUENT,2020-12-26,26-35
+CUST00684,Ananya Walker,Mississauga,ON,Affluent,2022-06-22,51-65
+CUST00685,Samuel Fraser,Sudbury,ON,  premier ,2021-11-30,36-50
+CUST00686,Mia Thompson,Toronto,ON, Affluent  ,2025-10-21,51-65
+CUST00687,Sienna Lavoie,Toronto,ON,Student / Newcomer,2019-02-07,65+
+CUST00688,Ella Leblanc,Ottawa,ON,  premier ,2026/07/29,36-50
+CUST00689,Ella Kaur,North York,ON,Affluent,2021-06-22,36-50
+CUST00690,Daniel Wang,Mississauga,ON,Mass Market,2022-01-18,51-65
+CUST00691,Hannah Lavoie,Calgary,AB,Mass Market,2025-10-24,51-65
+CUST00692,Benjamin Murray,Ottawa,ON,  mass market ,2025-01-20,36-50
+CUST00693,Mia Singh,MONTREAL,QC,Mass Market,2025/05/09,65+
+CUST00694,Sophie Ross,Vancouver,BC,Mass Market,2022-11-01,18-25
+CUST00695,Nora Thompson, Vancouver  ,BC,Mass Market,"May 10, 2019",26-35
+CUST00696,Nathan Wang,Calgary,AB,Student / Newcomer,2019-10-20,18-25
+CUST00697,Emily Fraser,Toronto,ON,Student / Newcomer,"Feb 21, 2019",26-35
+CUST00698,Benjamin Anderson,Mississauga,ON,Student / Newcomer,2021-03-26,26-35
+CUST00699,Caleb Martin,Sudbury,ON,STUDENT / NEWCOMER,2022-07-02,36-50
+CUST00700,Zoe MacDonald,Ottawa,ON,Mass Market,2021-11-03,65+
+CUST00701,Sienna Thompson,Toronto,ON,Student / Newcomer,2025-04-26,51-65
+CUST00702,Chloe Stewart,North York,ON,Mass Market,2025-09-06,26-35
+CUST00703,Liam Patel,Ottawa,ON,Affluent,2025-04-02,36-50
+CUST00704,Chloe MacDonald,  sudbury ,ON,Affluent,2019-09-03,26-35
+CUST00705,Emma Ali,  ottawa ,ON, Affluent  ,2025-08-27,51-65
+CUST00706,Zoe Pelletier,Vancouver,BC,Affluent,01/03/2021,51-65
+CUST00707,NOAH SHARMA,North York,ON,Mass Market,2023-11-28,51-65
+CUST00708,Ryan Leblanc,SUDBURY,ON,MASS MARKET,2022-08-18,36-50
+CUST00709,Marc Murray,North York,ON,PREMIER,2019-10-10,65+
+CUST00710,Claire Brown,Mississauga,ON,Premier,2024-09-03,36-50
+CUST00711,Gabriel Gagnon,Calgary,AB,Affluent,2022-08-06,26-35
+CUST00712,Marc Chen,Ottawa,ON,Affluent,2024-07-30,26-35
+CUST00713,Ryan Brown,Ottawa,ON,Mass Market,2026-06-20,36-50
+CUST00714,Jean Chen,Toronto,ON,Student / Newcomer,2025/04/20,26-35
+CUST00715,David Lee,Toronto,ON,Affluent,2024-11-23,51-65
+CUST00716,Jaspreet Robinson,North York,ON,  mass market ,2025-08-02,36-50
+CUST00717,Fatima Reid,Montreal,QC,Premier,2023-01-18,36-50
+CUST00718,Ryan Scott,Calgary,AB,Premier,2019-06-16,18-25
+CUST00719,Marc Chen,Calgary,AB,Mass Market,2020-02-19,26-35
+CUST00720,Marc Campbell,Sudbury,ON,Mass Market,2026-10-03,36-50
+CUST00721,Aarav Pelletier,Vancouver,BC,Mass Market,2023-01-06,18-25
+CUST00722,Camille Murray,Vancouver,BC,MASS MARKET,2023-07-03,18-25
+CUST00723,Sarah Nguyen,Ottawa,ON,Affluent,2022-07-14,36-50
+CUST00724,Ryan White,Calgary,AB,Mass Market,17/08/2022,36-50
+CUST00725,Vikram Anderson,Sudbury,ON,Mass Market,"Nov 06, 2021",51-65
+CUST00726, Aria Ross  ,Mississauga,ON,Mass Market,2019-03-08,51-65
+CUST00727,Claire Wilson,Montreal,QC,MASS MARKET,2025-11-19,26-35
+CUST00728,Noah Bouchard,Montreal,QC,Mass Market,2020-01-22,36-50
+CUST00729,  olivia murray ,North York,ON,Mass Market,2021-08-12,26-35
+CUST00730,Daniel Thompson,Toronto,ON,Mass Market,2022-08-22,65+
+CUST00731,Sienna Gagnon,MISSISSAUGA,ON,Student / Newcomer,2020-01-26,36-50
+CUST00732,Vikram Thompson,Toronto,ON,Premier,2022-10-01,26-35
+CUST00733,Samuel Stewart,Mississauga,ON,Student / Newcomer,2026-09-09,51-65
+CUST00734,  liam sharma ,Toronto,ON,Affluent,2022-08-31,26-35
+CUST00735,Sarah Campbell,Toronto,ON,Affluent,2024-08-29,65+
+CUST00736,Amelia Campbell,Mississauga,ON,Premier,2026-05-03,18-25
+CUST00737,Kevin Singh,Sudbury,ON,  mass market ,2020-06-18,26-35
+CUST00738,Sophia Fraser, Sudbury  ,ON,Mass Market,2026-09-23,36-50
+CUST00739,Isabelle Cote,North York,ON,Mass Market,2026-08-13,51-65
+CUST00740,Amelia Roy,Ottawa,ON,Mass Market,2026-09-01,26-35
+CUST00741,Fatima Tremblay,Vancouver,BC,MASS MARKET,2023-12-17,26-35
+CUST00742,Jaspreet Brown,Mississauga,ON,Student / Newcomer,2020-09-30,26-35
+CUST00743,Marc Wang,TORONTO,ON,Mass Market,2022-03-24,65+
+CUST00744,Liam Nguyen,VANCOUVER,BC,Mass Market,2025-08-03,36-50
+CUST00745,Isabelle Lavoie,TORONTO,ON,Affluent,2020-08-01,51-65
+CUST00746,Mathieu Tremblay,Mississauga,ON,Student / Newcomer,"Mar 03, 2025",36-50
+CUST00747,  hannah lee ,  vancouver ,BC,Affluent,2019-02-04,18-25
+CUST00748,Charlotte Sharma,Ottawa,ON,AFFLUENT,2020-03-17,65+
+CUST00749,  noah leblanc ,Calgary,AB,Affluent,2020-02-12,26-35
+CUST00750,Zoe Reid,Calgary,AB,Affluent,"Feb 19, 2024",26-35
+CUST00751,  ryan tremblay ,  toronto ,ON,  student / newcomer ,2020-10-05,26-35
+CUST00752,Noah Ali,Vancouver,BC,MASS MARKET,2024-08-15,26-35
+CUST00753,Matthew Singh,Ottawa,ON,Student / Newcomer,2019-05-01,51-65
+CUST00754,Ryan Bouchard, North York  ,ON,MASS MARKET,27/01/2026,26-35
+CUST00755,Claire Young,Calgary,AB,Affluent,2023-10-13,26-35
+CUST00756,  grace walker ,North York,ON,Affluent,2026-07-09,26-35
+CUST00757,Camille Lee,Calgary,AB,Mass Market,2020-07-07,36-50
+CUST00758,Ella Brown,Ottawa,ON,  affluent ,2026-06-30,18-25
+CUST00759,Marc Roy,Toronto,ON, Premier  ,2025-11-23,18-25
+CUST00760,Nora Scott,North York,ON,AFFLUENT,2022-01-26,51-65
+CUST00761,  mia lee ,Toronto,ON,Mass Market,2021-12-29,51-65
+CUST00762,  vikram clark ,  ottawa ,ON,Affluent,23/03/2025,26-35
+CUST00763,  mathieu fraser ,Toronto,ON,Premier,2021-01-23,36-50
+CUST00764,Gabriel Reid,  mississauga ,ON,MASS MARKET,2019-03-03,26-35
+CUST00765,Matthew Scott,North York,ON,Affluent,01/07/2025,26-35
+CUST00766,Owen Young,Mississauga,ON,Mass Market,2026-02-19,36-50
+CUST00767,Olivia Walker,Vancouver,BC,Mass Market,2024-11-21,26-35
+CUST00768,Fatima Patel,Sudbury,ON,Mass Market,2025-09-09,51-65
+CUST00769,Claire Lavoie,Mississauga,ON,Affluent,2019-07-21,36-50
+CUST00770, Priya Leblanc  ,Mississauga,ON,  student / newcomer ,2025/06/20,51-65
+CUST00771,Ella Leblanc,Ottawa,ON,Mass Market,2026-04-08,36-50
+CUST00772,Amelia Morin,Toronto,ON,Premier,2020-07-08,65+
+CUST00773,  leo scott ,North York,ON,  mass market ,2021-04-07,36-50
+CUST00774,Caleb Wang,North York,ON,  affluent ,2020-05-21,65+
+CUST00775,Amelia Roy,Vancouver,BC,Affluent,2024-09-26,18-25
+CUST00776,Jaspreet MacDonald,Mississauga,ON,Mass Market,2020-09-06,51-65
+CUST00777,Ethan Brown,TORONTO,ON,Affluent,2026-04-02,26-35
+CUST00778,Hannah Gagnon,Toronto,ON,Mass Market,2021-11-02,26-35
+CUST00779,Liam Murray,Sudbury,ON,Mass Market,2024-07-14,51-65
+CUST00780,Chloe Kim, Ottawa  ,ON, Mass Market  ,07/09/2026,26-35
+CUST00781,Liam Anderson,Calgary,AB, Mass Market  ,2021-04-30,36-50
+CUST00782,Emma Gagnon,Toronto,ON,  affluent ,07/05/2022,18-25
+CUST00783,Nathan Wang,Toronto,ON,Mass Market,2020-12-27,26-35
+CUST00784,  caleb robinson ,Mississauga,ON,Mass Market,2026-01-24,51-65
+CUST00785,Charlotte Stewart,Calgary,AB,Mass Market,2025-10-09,36-50
+CUST00786,Nathan Cote,Mississauga,ON,Mass Market,09/08/2026,26-35
+CUST00787,Marc Cote,Montreal,QC,Mass Market,2022-03-22,36-50
+CUST00788,Ella Walker,CALGARY,AB,Mass Market,2020-06-15,36-50
+CUST00789,Jaspreet Clark,Sudbury,ON,Affluent,2021-08-11,36-50
+CUST00790,Sophie Leblanc,Montreal,QC,Mass Market,2020/04/28,18-25
+CUST00791,Isabelle Kim,VANCOUVER,BC,Student / Newcomer,2026-07-28,26-35
+CUST00792,Amir Kim,Toronto,ON,MASS MARKET,2022-06-14,26-35
+CUST00793,Grace Morin, Sudbury  ,ON, Premier  ,2026-02-10,18-25
+CUST00794,Marc Clark,Ottawa,ON,Mass Market,2025/12/13,26-35
+CUST00795,Camille Fraser,Montreal,QC,Premier,2024-03-01,36-50
+CUST00796,EMILY NGUYEN,Mississauga,ON,Premier,2026-06-18,65+
+CUST00797,Grace Clark,Vancouver,BC,Mass Market,2025-12-06,36-50
+CUST00798,Samuel Chen,Montreal,QC,MASS MARKET,2020-11-10,18-25
+CUST00799,Kevin Walker,Mississauga,ON,Affluent,2022-07-12,51-65
+CUST00800,Sophie Patel,NORTH YORK,ON,  mass market ,2022-05-24,51-65
+CUST00801,Rohan Cote,North York,ON,Mass Market,2020-01-15,51-65
+CUST00802,Owen Morin,Toronto,ON,Mass Market,2026-05-11,36-50
+CUST00803,Marc Cote,North York,ON, Mass Market  ,2026-06-13,51-65
+CUST00804,Camille Wilson,  toronto ,ON,Mass Market,2020-04-19,26-35
+CUST00805,LIAM THOMPSON,Montreal,QC,Affluent,2026-04-24,36-50
+CUST00806,  olivia martin ,Sudbury,ON, Affluent  ,02/07/2022,26-35
+CUST00807, Amir Kim  , North York  ,ON,Mass Market,2026-03-28,26-35
+CUST00808,  jean roy ,  north york ,ON,Mass Market,2024-10-06,18-25
+CUST00809,Lucas Kim,Sudbury,ON,Affluent,2022-03-06,26-35
+CUST00810,Kevin Anderson,Toronto,ON,Mass Market,2019-07-27,51-65
+CUST00811,Sophia Tremblay,Mississauga,ON, Affluent  ,2026-03-13,18-25
+CUST00812,Leo Gagnon,Vancouver,BC,Student / Newcomer,2024-01-01,36-50
+CUST00813,  jaspreet ali ,North York,ON,Premier,2019-11-18,51-65
+CUST00814,Caleb Clark,Toronto,ON, Premier  ,2024-02-10,65+
+CUST00815,  grace murray ,  mississauga ,ON, Student / Newcomer  ,2021-11-22,18-25
+CUST00816,Aria Kaur,Toronto,ON,Student / Newcomer,2022-08-23,26-35
+CUST00817,Caleb Reid,Toronto,ON,Mass Market,2020-11-30,26-35
+CUST00818,  hannah ali ,OTTAWA,ON,Mass Market,2020-03-14,18-25
+CUST00819,Zoe Pelletier,Ottawa,ON,Premier,2023-08-21,36-50
+CUST00820,Chloe Young,North York,ON,Mass Market,2025-08-02,36-50
+CUST00821,  mathieu robinson ,Mississauga,ON,Student / Newcomer,2025-08-30,36-50
+CUST00822,Aarav Chen,Vancouver,BC,  affluent ,2026-09-03,51-65
+CUST00823,Caleb White,Sudbury,ON,Premier,2019-10-13,26-35
+CUST00824,Vikram Martin,Vancouver,BC,Affluent,2026-10-23,51-65
+CUST00825,Jean Singh,Toronto,ON,Premier,2019-01-01,51-65
+CUST00826,Mia Brown, Mississauga  ,ON,  mass market ,2021-04-22,36-50
+CUST00827,Camille White,North York,ON,Premier,2023-11-16,36-50
+CUST00828,Sophie Ali,Montreal,QC,Affluent,2020-06-06,36-50
+CUST00829,HANNAH SINGH,Mississauga,ON,Affluent,2023-01-11,18-25
+CUST00830,Benjamin Leblanc,  calgary ,AB,Mass Market,2022-07-27,36-50
+CUST00831,Sophie Sharma,Mississauga,ON,Mass Market,2025-05-23,26-35
+CUST00832,Priya Pelletier,Mississauga,ON,Student / Newcomer,2025-05-09,51-65
+CUST00833,Sophia Smith,TORONTO,ON,Mass Market,2023-11-24,51-65
+CUST00834,Sophia Wang,Toronto,ON,Premier,"Oct 10, 2023",51-65
+CUST00835,Jaspreet Gagnon,Mississauga,ON,Mass Market,2021-07-13,51-65
+CUST00836, Aarav Stewart  ,Ottawa,ON,Affluent,2026-05-29,51-65
+CUST00837,Matthew Scott,Montreal,QC,Affluent,2026-05-10,18-25
+CUST00838,Sophie Khan,Toronto,ON, Mass Market  ,2026-06-24,36-50
+CUST00839,Matthew Murray,Sudbury,ON,Affluent,2026-10-08,36-50
+CUST00840,Isabelle Chen,Vancouver,BC,Affluent,2022-11-08,36-50
+CUST00841,Emily Smith,Mississauga,ON,Mass Market,2023-09-21,36-50
+CUST00842,  samuel leblanc ,North York,ON,Mass Market,2021-12-02,65+
+CUST00843,Emma Fraser,  ottawa ,ON,Affluent,"Oct 02, 2026",36-50
+CUST00844,Noah Leblanc,Mississauga,ON,Mass Market,2021/10/29,18-25
+CUST00845,Sophia Young,North York,ON,Premier,2025/06/28,18-25
+CUST00846,Ananya Brown,Ottawa,ON,Mass Market,2021-08-25,26-35
+CUST00847,David Gagnon, Vancouver  ,BC,  student / newcomer ,2025-05-29,26-35
+CUST00848,Vikram Brown,Calgary,AB,AFFLUENT,2023-12-08,26-35
+CUST00849,Marc MacDonald,Toronto,ON,Affluent,2020-04-20,26-35
+CUST00850,Emma MacDonald,Mississauga,ON,Mass Market,2021-08-15,36-50
+CUST00851,Gabriel Sharma,MISSISSAUGA,ON,Mass Market,2026-04-05,51-65
+CUST00852,Gabriel White,  montreal ,QC,Affluent,2022-12-20,18-25
+CUST00853,Ella Young,Montreal,QC,Premier,2025-04-11,26-35
+CUST00854,Daniel Robinson,Mississauga,ON,Premier,"Mar 09, 2021",51-65
+CUST00855,Claire Nguyen,Ottawa,ON,Student / Newcomer,09/01/2025,26-35
+CUST00856,Charlotte Smith,Mississauga,ON, Affluent  ,2022-03-06,36-50
+CUST00857,DANIEL LEE,  toronto ,ON,Affluent,2021-06-07,18-25
+CUST00858,Vikram Roy,Vancouver,BC,Mass Market,2026-08-03,51-65
+CUST00859,Aarav Roy, Vancouver  ,BC,Mass Market,"Feb 01, 2024",36-50
+CUST00860,Matthew Stewart,Vancouver,BC,Affluent,2025-03-17,51-65
+CUST00861,Matthew Singh,Mississauga,ON,Mass Market,2021-12-20,18-25
+CUST00862,Aarav Ross,Toronto,ON,Student / Newcomer,"Jul 08, 2024",26-35
+CUST00863, Lucas Brown  ,Sudbury,ON,Mass Market,2026-03-29,36-50
+CUST00864, Sophie Taylor  ,TORONTO,ON,Mass Market,2026-04-02,36-50
+CUST00865,Noah Reid,Toronto,ON,Affluent,2021-12-27,65+
+CUST00866,Mia Nguyen, Montreal  ,QC, Affluent  ,2024-07-02,36-50
+CUST00867,Sienna Stewart,Mississauga,ON,  affluent ,2025-08-20,51-65
+CUST00868,Liam Sharma,Montreal,QC,Premier,2023-01-10,36-50
+CUST00869,Nathan Thompson,MISSISSAUGA,ON,Affluent,2026/07/02,65+
+CUST00870,Nathan Wang,Calgary,AB,Premier,2026-07-22,26-35
+CUST00871,Olivia Sharma,Ottawa,ON,Mass Market,2026-01-03,26-35
+CUST00872,David Wang,Calgary,AB,MASS MARKET,2025-01-26,26-35
+CUST00873,Marc Robinson,North York,ON, Mass Market  ,2024-08-08,51-65
+CUST00874,Emily Ross,Montreal,QC,Mass Market,2025-02-13,26-35
+CUST00875,Leo Roy,Toronto,ON,Affluent,2020-09-02,36-50
+CUST00876,ISABELLE ROBINSON,North York,ON,Mass Market,"Mar 20, 2019",51-65
+CUST00877,Sienna Young,Toronto,ON,Affluent,2025-02-21,18-25
+CUST00878,Grace Martin,Mississauga,ON,Mass Market,2020-03-11,36-50
+CUST00879,Benjamin Reid,Ottawa,ON,Affluent,2025-12-12,18-25
+CUST00880,Isabelle Kaur,North York,ON,Student / Newcomer,2025-08-07,36-50
+CUST00881, Olivia Robinson  ,Toronto,ON,Mass Market,19/11/2020,26-35
+CUST00882,Mathieu Khan, Sudbury  ,ON,  mass market ,2025-04-13,65+
+CUST00883,Amir Young,Mississauga,ON,  mass market ,2025-01-08,51-65
+CUST00884,Aarav Wang,VANCOUVER,BC,Affluent,2024-05-03,26-35
+CUST00885,Mathieu Wilson,Toronto,ON,Affluent,2020-12-15,36-50
+CUST00886,Jaspreet Patel,Ottawa,ON,Affluent,2025-11-05,36-50
+CUST00887,Samuel Scott, Toronto  ,ON, Mass Market  ,2020/01/27,18-25
+CUST00888,  jaspreet khan ,Calgary,AB,Student / Newcomer,2021-05-02,36-50
+CUST00889,Matthew Singh,Toronto,ON,PREMIER,27/04/2024,36-50
+CUST00890, David Gagnon  ,Toronto,ON,Student / Newcomer,2021-05-08,18-25
+CUST00891,Ella Taylor,North York,ON,  premier ,2025/02/23,51-65
+CUST00892,Emily Gagnon,Toronto,ON,  mass market ,2025-08-29,36-50
+CUST00893,Marc Ross,Ottawa,ON,Mass Market,2022-08-27,26-35
+CUST00894,Maya Roy,North York,ON, Mass Market  ,2023-03-19,51-65
+CUST00895, Maya Chen  ,Mississauga,ON,Mass Market,17/09/2026,51-65
+CUST00896,Caleb Gagnon,Mississauga,ON,Mass Market,2022-01-09,51-65
+CUST00897,Priya Nguyen,Toronto,ON,Affluent,2026/04/22,18-25
+CUST00898,Caleb Scott,Toronto,ON,Mass Market,2020-11-27,51-65
+CUST00899,  kevin pelletier ,Calgary,AB,Mass Market,2021-06-05,51-65
+CUST00900,Ananya Fraser,Calgary,AB,  mass market ,2021-10-07,51-65
+CUST00901,Chloe White,Mississauga,ON,Mass Market,2019-01-21,65+
+CUST00902,Nora Patel,TORONTO,ON,Mass Market,2026-06-28,51-65
+CUST00903,Leo Fraser,Calgary,AB, Affluent  ,2019-12-07,18-25
+CUST00904,RYAN SMITH,Vancouver,BC,Mass Market,2021-09-06,26-35
+CUST00905,Fatima Wang,Toronto,ON,Affluent,2019-04-10,26-35
+CUST00906,Caleb Murray,VANCOUVER,BC,Student / Newcomer,2023-02-26,26-35
+CUST00907,Amir Murray, Vancouver  ,BC,Mass Market,2022/09/25,36-50
+CUST00908,Claire Patel,North York,ON,Affluent,2021-04-28,36-50
+CUST00909,Camille Wang, Ottawa  ,ON,Mass Market,2023-01-30,65+
+CUST00910,Emma Roy,Mississauga,ON,MASS MARKET,2019-10-02,18-25
+CUST00911,Ryan Kim, Toronto  ,ON,Mass Market,2021-05-09,36-50
+CUST00912,Isabelle Campbell,NORTH YORK,ON,Student / Newcomer,2019-08-12,36-50
+CUST00913,Charlotte Khan,North York,ON,Mass Market,2026-06-29,36-50
+CUST00914,Camille Lavoie,Calgary,AB,Mass Market,2019-09-26,26-35
+CUST00915,Priya Murray,Toronto,ON,Mass Market,2019-11-12,26-35
+CUST00916,Lucas MacDonald, North York  ,ON,Affluent,2024-11-02,36-50
+CUST00917,AMIR TREMBLAY,North York,ON,Student / Newcomer,2025-12-22,36-50
+CUST00918,Nora Ross,Vancouver,BC,Mass Market,2025-08-26,26-35
+CUST00919,Claire Nguyen,Mississauga,ON,Mass Market,2026-08-31,36-50
+CUST00920,Jean Cote,CALGARY,AB,MASS MARKET,2025-11-10,26-35
+CUST00921,Ethan Taylor,North York,ON, Mass Market  ,2020-08-30,26-35
+CUST00922,Samuel Leblanc,Mississauga,ON,Mass Market,2022/03/14,65+
+CUST00923,  aarav gagnon ,Calgary,AB,  affluent ,2025-09-01,36-50
+CUST00924,Benjamin Patel,Montreal,QC,Affluent,2021-04-20,36-50
+CUST00925,Ryan Patel,Ottawa,ON,Student / Newcomer,2020-10-27,18-25
+CUST00926,Emily Thompson,Toronto,ON,Mass Market,2024-02-20,65+
+CUST00927,Zoe Brown,Toronto,ON,Affluent,2025-10-30,65+
+CUST00928,SIENNA LEBLANC,Montreal,QC,Affluent,2023-12-16,65+
+CUST00929,Nathan Roy, Vancouver  ,BC,Student / Newcomer,2022/06/15,18-25
+CUST00930,Noah Kaur,  ottawa ,ON,Mass Market,2026-09-15,26-35
+CUST00931,Fatima Lee,Ottawa,ON,Mass Market,2025-01-24,65+
+CUST00932,Amelia Lavoie, Calgary  ,AB, Affluent  ,2023-06-04,65+
+CUST00933,Priya Reid, North York  ,ON,  affluent ,2023-01-18,65+
+CUST00934,  leo brown ,Vancouver,BC,Mass Market,2025-12-20,26-35
+CUST00935,  samuel thompson ,Montreal,QC,Student / Newcomer,2023-12-25,18-25
+CUST00936,Isabelle Scott,Calgary,AB, Mass Market  ,2023-10-03,51-65
+CUST00937,Marc Scott,Toronto,ON,Affluent,2026-05-02,18-25
+CUST00938,Claire Nguyen,Toronto,ON,  student / newcomer ,24/02/2026,51-65
+CUST00939,Amir Bouchard,Mississauga,ON,Affluent,2020-07-14,51-65
+CUST00940,Priya Gagnon,Calgary,AB,Mass Market,2022-05-21,36-50
+CUST00941,Ananya Thompson,Sudbury,ON,Affluent,2020-09-22,26-35
+CUST00942,Daniel Thompson,Montreal,QC,Premier,2022-03-24,36-50
+CUST00943, Nora Gagnon  ,Sudbury,ON,Affluent,2025-10-11,26-35
+CUST00944,David Chen,Ottawa,ON,Mass Market,2021-11-22,36-50
+CUST00945,Amir Fraser,Montreal,QC,Premier,2019-03-13,26-35
+CUST00946,Daniel MacDonald,Ottawa,ON,Mass Market,2023-01-03,36-50
+CUST00947,Ethan Singh,North York,ON,Mass Market,2022-04-02,65+
+CUST00948,  hannah cote ,Ottawa,ON,Mass Market,2020-01-23,26-35
+CUST00949,Vikram MacDonald,Sudbury,ON,Student / Newcomer,2022/05/18,51-65
+CUST00950,Matthew Khan,  toronto ,ON,Affluent,15/06/2026,51-65
+CUST00951,Hannah Khan, Vancouver  ,BC,Mass Market,2025-08-12,65+
+CUST00952,  mia morin ,North York,ON,Mass Market,2024-11-23,51-65
+CUST00953,Emily Pelletier,Vancouver,BC,  premier ,2020-04-22,26-35
+CUST00954,Sophia Tremblay,Mississauga,ON,Mass Market,2024-11-12,26-35
+CUST00955,Nathan Gagnon,VANCOUVER,BC,Mass Market,2025-05-26,51-65
+CUST00956,Mathieu Campbell,  north york ,ON,Mass Market,2020/04/02,65+
+CUST00957,Charlotte Tremblay,Vancouver,BC,Affluent,2026-06-10,18-25
+CUST00958,Ananya Singh,  mississauga ,ON,Student / Newcomer,"Jan 11, 2025",18-25
+CUST00959,Lucas Roy,Montreal,QC,Mass Market,"Dec 26, 2025",65+
+CUST00960,Noah Wang,TORONTO,ON,Affluent,2022-12-13,26-35
+CUST00961,Ethan Morin,Vancouver,BC,Affluent,2026-08-16,36-50
+CUST00962,Liam Cote,Toronto,ON,Mass Market,18/01/2019,26-35
+CUST00963,Marc Martin,Montreal,QC,Student / Newcomer,"Jan 28, 2021",51-65
+CUST00964,Owen Martin,TORONTO,ON,Mass Market,2025-08-22,26-35
+CUST00965,Nora Roy,Vancouver,BC,Mass Market,2024-07-23,36-50
+CUST00966,Aria Leblanc,  sudbury ,ON,Mass Market,18/10/2025,26-35
+CUST00967,Caleb Walker,Vancouver,BC,Affluent,2026-02-22,51-65
+CUST00968,Hannah Stewart,Toronto,ON,Mass Market,2023-02-14,51-65
+CUST00969,Aarav Smith,Montreal,QC,MASS MARKET,2019-12-15,18-25
+CUST00970,Benjamin Brown,  mississauga ,ON,Affluent,2020-11-22,65+
+CUST00971,Charlotte Khan,Montreal,QC,Mass Market,2020-05-17,36-50
+CUST00972,Maya Stewart,VANCOUVER,BC,Mass Market,2022-01-23,51-65
+CUST00973,Fatima Kaur,North York,ON,Affluent,2024/09/25,65+
+CUST00974,Matthew Brown,VANCOUVER,BC,Mass Market,"Jul 05, 2020",26-35
+CUST00975,Noah Martin, Vancouver  ,BC,Premier,2025-07-03,36-50
+CUST00976,Gabriel Walker,Ottawa,ON,Mass Market,2025-03-20,36-50
+CUST00977,Jean Cote,Vancouver,BC,  premier ,"Jul 01, 2024",26-35
+CUST00978,Sarah Taylor,Sudbury,ON,Premier,2025-02-02,36-50
+CUST00979,Ella Roy,Mississauga,ON,Mass Market,15/05/2019,26-35
+CUST00980,Aarav Pelletier,Ottawa,ON,Premier,2026-03-18,51-65
+CUST00981,Sophia Thompson,Vancouver,BC,Mass Market,"Apr 08, 2024",18-25
+CUST00982, Sienna Pelletier  ,Calgary,AB,  mass market ,2023-03-28,26-35
+CUST00983,Jaspreet Ali, Vancouver  ,BC,Mass Market,2020-06-09,18-25
+CUST00984,Aria Ali,  calgary ,AB,Affluent,2023-04-08,51-65
+CUST00985,Lucas Stewart,North York,ON,Mass Market,2021-10-11,26-35
+CUST00986,Chloe Thompson,Ottawa,ON,Student / Newcomer,12/12/2025,18-25
+CUST00987,ETHAN TREMBLAY,Sudbury,ON,Mass Market,"Oct 09, 2024",36-50
+CUST00988,Nora Bouchard,Toronto,ON,Mass Market,08/08/2026,18-25
+CUST00989,GABRIEL WHITE,  ottawa ,ON,Premier,2022-10-08,18-25
+CUST00990,DAVID MORIN,Calgary,AB,Affluent,2026/03/23,26-35
+CUST00991, Priya Reid  ,Ottawa,ON,Student / Newcomer,"May 26, 2021",18-25
+CUST00992,Hannah Taylor,  toronto ,ON,Student / Newcomer,2025-04-05,26-35
+CUST00993,Sophie Robinson,  toronto ,ON,Mass Market,2024-04-30,18-25
+CUST00994,  ella kim ,North York,ON,Mass Market,2022-05-13,51-65
+CUST00995,ELLA LAVOIE,North York,ON,Mass Market,09/01/2021,26-35
+CUST00996,Noah Cote,Calgary,AB,Affluent,2024-03-29,26-35
+CUST00997,Matthew Lavoie,Calgary,AB,Premier,2019-09-03,65+
+CUST00998,Claire Lee,Mississauga,ON,Mass Market,2022-05-14,18-25
+CUST00999,Ella Scott,North York,ON,Premier,"Feb 27, 2026",18-25
+CUST01000,  matthew leblanc ,Ottawa,ON,Mass Market,2020-04-10,36-50
+CUST01001,Mia Lee,  toronto ,ON,  premier ,2023-11-22,26-35
+CUST01002,Ella Patel,Toronto,ON, Mass Market  ,2022-02-11,18-25
+CUST01003,  jean pelletier ,Toronto,ON,Premier,2019/03/23,65+
+CUST01004,Emma Wang,North York,ON,Mass Market,2023-01-28,18-25
+CUST01005,JEAN WANG,Mississauga,ON,Premier,2026-08-08,51-65
+CUST01006,Isabelle Morin,Montreal,QC,Affluent,2024-11-21,51-65
+CUST01007,Daniel Reid,Calgary,AB,Mass Market,2022-09-10,18-25
+CUST01008,Ananya Sharma,Calgary,AB,  affluent ,2025-04-20,65+
+CUST01009,Aarav Kim,Montreal,QC,Mass Market,2024-07-01,26-35
+CUST01010,Emily Khan,Vancouver,BC,Mass Market,2021-10-06,36-50
+CUST01011,Matthew Brown, Mississauga  ,ON,Affluent,2026-09-13,51-65
+CUST01012,Olivia Singh,Vancouver,BC,Premier,2022-06-20,26-35
+CUST01013,Amir Khan,Montreal,QC,  affluent ,2026-03-30,36-50
+CUST01014,Gabriel Smith,Montreal,QC,Mass Market,2025-04-03,65+
+CUST01015, Chloe Thompson  ,Toronto,ON,Student / Newcomer,2023-07-23,65+
+CUST01016,Olivia Bouchard,Calgary,AB,Premier,2023-08-19,65+
+CUST01017,Nathan Stewart,Calgary,AB,Premier,04/09/2024,51-65
+CUST01018,  charlotte ali ,Mississauga,ON,Affluent,2025-01-29,36-50
+CUST01019,Emma Gagnon,Ottawa,ON,Premier,2022-06-05,18-25
+CUST01020,Zoe Clark,Toronto,ON,Mass Market,2020/06/16,36-50
+CUST01021,VIKRAM SCOTT,Vancouver,BC,Mass Market,2021-12-03,36-50
+CUST01022,Aarav Robinson,Calgary,AB,Premier,2021-01-15,26-35
+CUST01023,Leo Sharma,Montreal,QC,Student / Newcomer,2021-07-25,26-35
+CUST01024,Amelia Murray,  toronto ,ON,Affluent,2023-10-23,26-35
+CUST01025,Vikram Taylor, Toronto  ,ON,Student / Newcomer,2019-02-27,26-35
+CUST01026,Sophie Cote,Mississauga,ON,Student / Newcomer,2020-04-30,36-50
+CUST01027,Maya Kim,  toronto ,ON,Student / Newcomer,2026-05-22,51-65
+CUST01028,Gabriel Wilson,Mississauga,ON,Mass Market,"Feb 14, 2021",26-35
+CUST01029,Nora Gagnon,Mississauga,ON,Mass Market,2026-09-25,26-35
+CUST01030,Owen Anderson,Mississauga,ON,Affluent,2025-05-17,36-50
+CUST01031,Zoe Kaur,Vancouver,BC,Affluent,15/11/2021,36-50
+CUST01032,Charlotte Martin,Sudbury,ON,Mass Market,2022-12-22,65+
+CUST01033, Vikram Walker  ,Vancouver,BC,  premier ,2023-04-10,18-25
+CUST01034,Grace Kaur,Ottawa,ON,Mass Market,2025-07-03,51-65
+CUST01035,Daniel MacDonald,Sudbury,ON,Student / Newcomer,2025-11-21,51-65
+CUST01036,  sophie cote ,Mississauga,ON,Mass Market,2024-08-06,26-35
+CUST01037,Matthew Khan,Montreal,QC,Mass Market,2021-12-16,51-65
+CUST01038,  claire white ,Mississauga,ON,Mass Market,2020-09-11,51-65
+CUST01039,Ryan Ross,Toronto,ON,  mass market ,2025-09-24,26-35
+CUST01040,Ethan Murray,Mississauga,ON,Student / Newcomer,2026/01/01,65+
+CUST01041,Sophie Pelletier,Mississauga,ON,Mass Market,21/05/2020,51-65
+CUST01042,  samuel wang ,Toronto,ON,Mass Market,2022-01-22,51-65
+CUST01043, Kevin Robinson  ,Toronto,ON,Student / Newcomer,2021-01-09,18-25
+CUST01044,Nora Chen,  north york ,ON,Mass Market,2025-10-19,18-25
+CUST01045,  camille roy ,Mississauga,ON,Affluent,2020-09-21,65+
+CUST01046,Noah Wang,Mississauga,ON,Affluent,2022-01-08,36-50
+CUST01047,Vikram Smith,  north york ,ON,Mass Market,2020-06-13,36-50
+CUST01048,Rohan Singh,Calgary,AB, Mass Market  ,2023-04-12,51-65
+CUST01049,Amelia Kaur,North York,ON, Mass Market  ,2019-03-26,51-65
+CUST01050,Rohan MacDonald,Mississauga,ON,  mass market ,2020-09-23,36-50
+CUST01051,Benjamin Thompson,  sudbury ,ON,Mass Market,"Sep 10, 2026",51-65
+CUST01052,Sophia Ali,OTTAWA,ON,Premier,2023-05-09,36-50
+CUST01053,SIENNA BOUCHARD,Sudbury,ON,Mass Market,"Feb 02, 2021",51-65
+CUST01054,Ella Stewart,TORONTO,ON,Mass Market,2020-09-27,65+
+CUST01055,David Cote,  ottawa ,ON,Affluent,"May 10, 2024",26-35
+CUST01056,Grace Brown,Montreal,QC,Affluent,14/03/2026,26-35
+CUST01057,Hannah Clark,Toronto,ON,Mass Market,2026/03/12,18-25
+CUST01058,NORA MARTIN,Mississauga,ON,Affluent,2019-12-01,51-65
+CUST01059,Sarah Tremblay,Toronto,ON,Affluent,2026-02-07,26-35
+CUST01060,  olivia wang ,Mississauga,ON,Affluent,2024/01/17,26-35
+CUST01061,Jaspreet Taylor,North York,ON,Student / Newcomer,2025-03-22,51-65
+CUST01062,Isabelle Walker,North York,ON, Affluent  ,2026-02-09,36-50
+CUST01063,Benjamin Smith,Toronto,ON,MASS MARKET,2024-06-16,36-50
+CUST01064,Grace Young,Calgary,AB,Affluent,2023/06/06,36-50
+CUST01065,Grace Wang,Toronto,ON,Mass Market,2025-07-12,18-25
+CUST01066,Noah Kim,Mississauga,ON,Mass Market,2021-02-20,26-35
+CUST01067,  amelia thompson ,Vancouver,BC,Mass Market,2025/06/06,26-35
+CUST01068,Isabelle Ross,Montreal,QC,Mass Market,2021-04-04,51-65
+CUST01069,Hannah Clark,Calgary,AB,Mass Market,2026-03-19,26-35
+CUST01070,Nora Reid,Vancouver,BC,Affluent,2026/05/15,36-50
+CUST01071,Leo Reid,  sudbury ,ON,Affluent,2024-06-21,65+
+CUST01072,Maya Singh,Sudbury,ON,Mass Market,2026/03/04,26-35
+CUST01073,  sienna roy ,Sudbury,ON,Student / Newcomer,2019-03-27,26-35
+CUST01074,ETHAN LEBLANC,Vancouver,BC,MASS MARKET,"Oct 21, 2022",36-50
+CUST01075,Vikram Murray,Toronto,ON,Mass Market,2023-01-15,51-65
+CUST01076,Sienna MacDonald,Ottawa,ON,MASS MARKET,2020-06-12,51-65
+CUST01077,Aarav Lee,Toronto,ON,Mass Market,2024-07-15,51-65
+CUST01078,Grace Anderson,Toronto,ON,Mass Market,"Jan 02, 2023",18-25
+CUST01079,Camille MacDonald,Toronto,ON, Premier  ,2022-10-15,36-50
+CUST01080,  ella roy ,Ottawa,ON,Mass Market,2025-12-15,26-35
+CUST01081,Samuel Patel,VANCOUVER,BC,Affluent,2024-10-12,51-65
+CUST01082,Vikram Martin,Vancouver,BC,Student / Newcomer,2020-03-30,36-50
+CUST01083,Lucas Young,Ottawa,ON,Premier,2024-09-08,18-25
+CUST01084,Lucas MacDonald,  ottawa ,ON,Student / Newcomer,2025-10-27,65+
+CUST01085,Sophie Ross,Vancouver,BC,Mass Market,2026-01-08,51-65
+CUST01086,Nathan Wilson,Toronto,ON,Mass Market,2019-01-27,65+
+CUST01087,  chloe fraser ,North York,ON,Mass Market,2023-08-27,18-25
+CUST01088,  aria anderson ,Toronto,ON,Affluent,2026-03-16,26-35
+CUST01089,Nora Scott,CALGARY,AB,Student / Newcomer,2019-05-02,36-50
+CUST01090, Owen Brown  ,Vancouver,BC,Affluent,2025-12-13,36-50
+CUST01091,Zoe Kaur,Montreal,QC,Mass Market,2020-09-10,18-25
+CUST01092,Kevin Singh,MONTREAL,QC,Student / Newcomer,2022-04-26,51-65
+CUST01093,  nora kaur ,Calgary,AB,Affluent,"Jul 08, 2022",51-65
+CUST01094,Samuel Smith, Calgary  ,AB,Student / Newcomer,2026-02-18,36-50
+CUST01095,Owen Kim,Calgary,AB,Affluent,2022-11-15,36-50
+CUST01096,Fatima Kaur,Vancouver,BC,STUDENT / NEWCOMER,17/05/2023,18-25
+CUST01097,Marc Wilson,Sudbury,ON,Affluent,2022-07-02,26-35
+CUST01098,CLAIRE NGUYEN,Vancouver,BC,Mass Market,"Nov 25, 2021",18-25
+CUST01099,Chloe Thompson,VANCOUVER,BC,Student / Newcomer,2026-01-17,18-25
+CUST01100,Daniel Morin,North York,ON,Mass Market,2025-11-02,36-50
+CUST01101,Kevin Smith,Mississauga,ON,Student / Newcomer,"Aug 15, 2021",51-65
+CUST01102,Samuel Thompson,North York,ON,Premier,2023-03-27,51-65
+CUST01103,Claire Anderson,  toronto ,ON,Mass Market,2024-02-04,26-35
+CUST01104,Lucas Brown,Vancouver,BC,Premier,2025-05-14,18-25
+CUST01105,Sienna Kim,Mississauga,ON,  mass market ,2024-10-26,36-50
+CUST01106,Leo Taylor,OTTAWA,ON,Affluent,2024-06-28,65+
+CUST01107,Marc Scott, Calgary  ,AB,Mass Market,2020-06-13,18-25
+CUST01108,  sophie morin ,Calgary,AB,Mass Market,2020-10-04,26-35
+CUST01109,Ryan Khan,Montreal,QC,Mass Market,2026-01-14,51-65
+CUST01110,KEVIN LEBLANC,Toronto,ON,Mass Market,2022-05-27,26-35
+CUST01111, Hannah Reid  ,Toronto,ON,Mass Market,2022-06-03,51-65
+CUST01112,Hannah Kim,Toronto,ON,  affluent ,2019-10-04,18-25
+CUST01113,Olivia Scott,Mississauga,ON,Mass Market,2026-01-22,36-50
+CUST01114,Sienna Walker,Toronto,ON,Mass Market,2024-01-14,36-50
+CUST01115,Mia White,Toronto,ON,Affluent,2023-06-08,36-50
+CUST01116, Nathan Lavoie  ,Toronto,ON,  affluent ,2025-04-01,36-50
+CUST01117,Ethan Tremblay,Ottawa,ON,Premier,2020-05-22,36-50
+CUST01118,  fatima pelletier ,Toronto,ON, Student / Newcomer  ,2024-11-07,36-50
+CUST01119,Priya Fraser,Sudbury,ON,Mass Market,19/03/2019,36-50
+CUST01120,Matthew Kim,North York,ON,Affluent,2022-08-05,51-65
+CUST01121,Leo Robinson,Toronto,ON,Student / Newcomer,2023-08-27,18-25
+CUST01122,Noah Cote,  north york ,ON,Mass Market,2025-06-22,18-25
+CUST01123,Hannah Brown,Toronto,ON,Premier,2020-11-24,18-25
+CUST01124,Emma Young,Montreal,QC,Mass Market,2025-04-12,51-65
+CUST01125,Zoe Brown,MISSISSAUGA,ON,Mass Market,2020-05-10,26-35
+CUST01126, Emma Lee  ,North York,ON,Affluent,2024-08-28,26-35
+CUST01127,Gabriel Roy,  north york ,ON,Mass Market,2025-01-30,36-50
+CUST01128,NORA CAMPBELL,Montreal,QC,Mass Market,2020-02-20,36-50
+CUST01129,Chloe Pelletier,Ottawa,ON,Mass Market,11/08/2024,36-50
+CUST01130,Rohan Brown,Mississauga,ON,Student / Newcomer,02/10/2023,51-65
+CUST01131,Ryan Ross,Toronto,ON,Premier,2020-11-16,65+
+CUST01132,  liam singh ,Montreal,QC,  mass market ,2023/04/07,36-50
+CUST01133,Samuel Kim,Ottawa,ON,Mass Market,14/10/2019,18-25
+CUST01134,Grace Wang,Mississauga,ON,Mass Market,2022-02-18,18-25
+CUST01135,Ella Kim,Ottawa,ON,Student / Newcomer,2022-11-04,26-35
+CUST01136,Amir Taylor,Montreal,QC,Affluent,2022-08-10,26-35
+CUST01137,Nathan Kim,Mississauga,ON,Affluent,2019-01-09,18-25
+CUST01138,Vikram Fraser,Toronto,ON, Mass Market  ,"Jun 25, 2024",26-35
+CUST01139,Leo Lavoie,Toronto,ON,Student / Newcomer,2023-12-29,36-50
+CUST01140,Camille Roy,NORTH YORK,ON,Premier,26/12/2020,51-65
+CUST01141,Mathieu Smith, Toronto  ,ON,  mass market ,2025-01-21,26-35
+CUST01142,Matthew Ali,Toronto,ON,PREMIER,2021-06-24,36-50
+CUST01143,Maya Reid,Montreal,QC,Mass Market,2021-05-06,36-50
+CUST01144,Liam Lee,  montreal ,QC,Affluent,28/05/2026,18-25
+CUST01145,David MacDonald,Sudbury,ON,  affluent ,2020-12-19,36-50
+CUST01146,Charlotte Robinson,Toronto,ON,MASS MARKET,2021-07-22,26-35
+CUST01147,Claire Bouchard,Toronto,ON,Affluent,2021-11-01,65+
+CUST01148,Camille Pelletier,Calgary,AB,Mass Market,"Aug 01, 2019",26-35
+CUST01149,Zoe Stewart,CALGARY,AB,Mass Market,2024-07-22,18-25
+CUST01150,Aria Cote,VANCOUVER,BC,Student / Newcomer,2026-03-07,26-35
+CUST01151,Emily Ross,NORTH YORK,ON,Mass Market,14/04/2019,26-35
+CUST01152,Isabelle Campbell,Montreal,QC,Mass Market,2025-06-18,18-25
+CUST01153,Nathan Thompson,Toronto,ON,Affluent,2019-04-09,18-25
+CUST01154,Ananya Nguyen,Calgary,AB,Mass Market,2019-08-11,36-50
+CUST01155, Nathan Cote  ,  vancouver ,BC,Student / Newcomer,2020-01-27,51-65
+CUST01156,Amir Ross,Ottawa,ON,Mass Market,"Nov 17, 2025",18-25
+CUST01157,Mathieu Chen,Vancouver,BC,Mass Market,2026-09-18,51-65
+CUST01158,Amir Stewart,Toronto,ON,Affluent,2026-01-26,36-50
+CUST01159,Leo Martin,Ottawa,ON,Mass Market,2019-02-13,51-65
+CUST01160,Caleb Sharma,Mississauga,ON, Mass Market  ,2025-01-27,36-50
+CUST01161,  caleb cote ,North York,ON,Mass Market,2019-10-04,18-25
+CUST01162,  ananya lee ,Montreal,QC,Mass Market,2024-05-25,36-50
+CUST01163,Marc Young,Mississauga,ON,Mass Market,2025-11-16,51-65
+CUST01164,Ananya Stewart,Sudbury,ON, Affluent  ,2020-08-19,26-35
+CUST01165,Mia Fraser,North York,ON,Mass Market,"Aug 24, 2026",26-35
+CUST01166,Jean Brown,TORONTO,ON,Mass Market,2023-09-25,51-65
+CUST01167,Samuel Lee,Montreal,QC,Affluent,2025-07-13,26-35
+CUST01168,Jean Fraser,Vancouver,BC,Student / Newcomer,2026-08-16,36-50
+CUST01169,Kevin Nguyen,Ottawa,ON,Mass Market,22/06/2019,26-35
+CUST01170,David Campbell,Montreal,QC,Affluent,2021-05-23,36-50
+CUST01171, Chloe Fraser  ,Vancouver,BC,Student / Newcomer,2021-04-20,26-35
+CUST01172,Leo Gagnon,Calgary,AB,Mass Market,2020-04-16,18-25
+CUST01173,Mia Leblanc,  mississauga ,ON,  affluent ,2019-05-02,65+
+CUST01174,Priya Lee,North York,ON,Mass Market,2026-07-22,26-35
+CUST01175,Chloe Gagnon,Toronto,ON,Mass Market,2025/05/21,26-35
+CUST01176,Gabriel Roy,North York,ON,  mass market ,2023-03-06,36-50
+CUST01177,Jean MacDonald,Montreal,QC,Student / Newcomer,2019-09-25,65+
+CUST01178,Benjamin Brown,Calgary,AB,MASS MARKET,2023-03-13,26-35
+CUST01179,  zoe walker ,Mississauga,ON,Affluent,2021-02-13,65+
+CUST01180,Emily Leblanc,Vancouver,BC,  mass market ,2020-06-01,18-25
+CUST01181,Sarah Robinson,Calgary,AB,Mass Market,"Sep 23, 2019",18-25
+CUST01182,Ethan Morin,MISSISSAUGA,ON,Student / Newcomer,2024-10-26,51-65
+CUST01183,Caleb Gagnon,North York,ON,Mass Market,2024-07-19,36-50
+CUST01184,Sienna Bouchard,Ottawa,ON,Affluent,2021-04-28,51-65
+CUST01185,Maya Lee,Mississauga,ON,  mass market ,2023-03-25,26-35
+CUST01186,KEVIN MACDONALD,Montreal,QC,Mass Market,2025-03-28,36-50
+CUST01187,  hannah ross ,SUDBURY,ON,Mass Market,2022-10-09,18-25
+CUST01188,Ella Ross,Mississauga,ON,Mass Market,2026-01-27,51-65
+CUST01189,Noah Gagnon,Mississauga,ON,Mass Market,2022-04-21,18-25
+CUST01190,Sarah Morin,Sudbury,ON,Mass Market,2025-05-02,26-35
+CUST01191,Charlotte Khan,Toronto,ON,Mass Market,2025-11-06,26-35
+CUST01192,Isabelle Bouchard,  toronto ,ON,Affluent,2021-12-05,18-25
+CUST01193,Liam Thompson,North York,ON,Mass Market,2019/02/18,65+
+CUST01194,Sienna Morin,Montreal,QC,Student / Newcomer,2025-08-03,51-65
+CUST01195,Sienna Campbell,  sudbury ,ON,Premier,2024-03-04,51-65
+CUST01196,Nathan Wang,North York,ON,Mass Market,2021-05-08,51-65
+CUST01197,Owen Ross,Calgary,AB,Mass Market,2022-06-05,18-25
+CUST01198,Isabelle Smith,Sudbury,ON,Affluent,2026-03-12,26-35
+CUST01199,Camille Kaur,Vancouver,BC, Affluent  ,"May 12, 2019",26-35
+CUST01200,Sophia Brown,Montreal,QC,Student / Newcomer,2023-05-21,36-50
+CUST01201,Gabriel Kim,Montreal,QC,Mass Market,2022-09-08,26-35
+CUST01202,Kevin Ross,Ottawa,ON,Mass Market,2020-12-28,26-35
+CUST01203,Olivia Walker,Mississauga,ON, Mass Market  ,2022-03-08,18-25
+CUST01204,Rohan Campbell,North York,ON,Affluent,2019-02-15,36-50
+CUST01205,ETHAN WHITE,Calgary,AB,  mass market ,2026-07-04,18-25
+CUST01206,Nora Fraser,Vancouver,BC,Mass Market,2025-07-30,65+
+CUST01207,Grace Stewart,Calgary,AB,Affluent,2022-06-25,18-25
+CUST01208, Ananya Lee  ,Sudbury,ON,Affluent,2025/05/27,26-35
+CUST01209,Owen Chen, Calgary  ,AB,Affluent,2026-08-06,26-35
+CUST01210,David Murray,Mississauga,ON,Mass Market,2024-02-13,18-25
+CUST01211,Samuel Thompson,Mississauga,ON,Premier,2021-01-05,51-65
+CUST01212,Jaspreet Stewart,Mississauga,ON,Student / Newcomer,2023-05-31,26-35
+CUST01213,Mathieu Patel,North York,ON, Student / Newcomer  ,2022-04-10,26-35
+CUST01214,JEAN CHEN,Vancouver,BC,Affluent,11/05/2020,26-35
+CUST01215,Aria Chen,Vancouver,BC,Mass Market,2020-11-06,51-65
+CUST01216,  daniel kim ,Sudbury,ON,Mass Market,2024-03-06,18-25
+CUST01217,Gabriel Nguyen,  vancouver ,BC,Premier,2025-04-28,26-35
+CUST01218, Sophie Wilson  ,North York,ON,Affluent,2026-07-16,36-50
+CUST01219,  jean anderson ,Vancouver,BC,  mass market ,2025-06-15,36-50
+CUST01220,ETHAN TREMBLAY,Ottawa,ON,Mass Market,2020-11-20,18-25
+CUST01221,Charlotte Smith,OTTAWA,ON,Mass Market,"Feb 05, 2025",26-35
+CUST01222,Camille Lavoie,Toronto,ON,Affluent,"Feb 26, 2020",51-65
+CUST01223,Gabriel Thompson,Mississauga,ON,Affluent,2021-04-06,18-25
+CUST01224,Chloe Khan,Montreal,QC,Mass Market,"Jan 15, 2025",18-25
+CUST01225,Nathan Lee,Ottawa,ON,Mass Market,2025-06-21,65+
+CUST01226,MARC MACDONALD, Toronto  ,ON,Mass Market,2026-10-04,51-65
+CUST01227,Priya Young,Toronto,ON,AFFLUENT,2025-08-07,65+
+CUST01228,Lucas Ali,North York,ON,  mass market ,06/08/2025,36-50
+CUST01229,Caleb Campbell,TORONTO,ON,Premier,2019-10-03,36-50
+CUST01230,Rohan Scott,North York,ON,Affluent,2026-07-04,65+
+CUST01231,Kevin MacDonald,North York,ON,Mass Market,2023-05-11,26-35
+CUST01232,Camille Wilson,North York,ON,Affluent,2026-05-09,51-65
+CUST01233,Charlotte Nguyen,Toronto,ON,STUDENT / NEWCOMER,10/08/2021,36-50
+CUST01234,Sarah Robinson,Vancouver,BC,Mass Market,2020-05-23,18-25
+CUST01235,Grace Anderson,Vancouver,BC,Affluent,2026-01-19,36-50
+CUST01236,David Leblanc,Toronto,ON,Mass Market,2026/09/05,36-50
+CUST01237,Owen Nguyen,Toronto,ON,  mass market ,2026-03-01,51-65
+CUST01238,Fatima Leblanc,Vancouver,BC,Mass Market,2025-07-30,51-65
+CUST01239,Emily Singh,Montreal,QC,Affluent,30/06/2021,26-35
+CUST01240,Vikram Sharma,Sudbury,ON,Mass Market,2026-05-19,36-50
+CUST01241,Charlotte Lee,Toronto,ON,Student / Newcomer,2025-06-27,65+
+CUST01242,Ananya Pelletier,Calgary,AB,Student / Newcomer,2026-04-24,26-35
+CUST01243,Grace MacDonald,VANCOUVER,BC, Mass Market  ,2025-10-20,26-35
+CUST01244,Kevin Ross,Montreal,QC,MASS MARKET,2023-01-12,51-65
+CUST01245,Leo Sharma,Toronto,ON,Mass Market,2020-09-30,36-50
+CUST01246,Sienna Tremblay,Vancouver,BC,Mass Market,"May 14, 2022",18-25
+CUST01247,Vikram Lavoie,Toronto,ON,Affluent,2024-02-01,26-35
+CUST01248,Hannah Sharma,Sudbury,ON,Mass Market,2021-03-12,26-35
+CUST01249,Mia Lee,Toronto,ON,Student / Newcomer,2023-07-16,51-65
+CUST01250,Nora Kaur,Montreal,QC,MASS MARKET,2019-10-19,36-50
+CUST01251, Nora Patel  ,  montreal ,QC,  mass market ,2026-03-23,65+
+CUST01252,  daniel ali ,Sudbury,ON,Mass Market,2023-04-28,36-50
+CUST01253,Ella Anderson,North York,ON,Mass Market,2019-04-26,51-65
+CUST01254,Mathieu Brown,North York,ON,Mass Market,2026/09/09,36-50
+CUST01255, Ananya MacDonald  ,Toronto,ON,Premier,2023-06-17,36-50
+CUST01256,Sophie Robinson,Montreal,QC, Mass Market  ,2020-11-10,65+
+CUST01257,Ella Taylor,Vancouver,BC,Mass Market,2022-06-15,36-50
+CUST01258,Marc Scott,VANCOUVER,BC,  student / newcomer ,"Aug 10, 2026",51-65
+CUST01259,Samuel Brown,North York,ON,Mass Market,2019-01-27,51-65
+CUST01260,Ethan Reid,Toronto,ON,Mass Market,2022-03-27,36-50
+CUST01261,Marc Stewart,Toronto,ON,Mass Market,2025-07-06,36-50
+CUST01262,SARAH ROY,Mississauga,ON,Premier,"Jul 07, 2025",26-35
+CUST01263,Priya Taylor, Montreal  ,QC,STUDENT / NEWCOMER,2020/03/23,36-50
+CUST01264,Amir MacDonald,Toronto,ON,MASS MARKET,2025-01-31,18-25
+CUST01265, Ananya Anderson  ,Mississauga,ON,Affluent,2025-01-08,18-25
+CUST01266,Jean Robinson,  vancouver ,BC,Mass Market,2023-03-19,26-35
+CUST01267,Vikram Cote,Montreal,QC,Premier,"Oct 12, 2022",65+
+CUST01268,Vikram Stewart,North York,ON,Affluent,2025-09-03,26-35
+CUST01269,Aria Kaur,MISSISSAUGA,ON,Mass Market,"Apr 13, 2025",26-35
+CUST01270,Liam Murray,Calgary,AB,Mass Market,2019-04-16,51-65
+CUST01271,Vikram Roy,Calgary,AB,Mass Market,2023/02/18,36-50
+CUST01272,Owen Young,Vancouver,BC,STUDENT / NEWCOMER,2019-01-13,36-50
+CUST01273,Amir White, Toronto  ,ON,Mass Market,"Aug 26, 2022",18-25
+CUST01274,Camille Ross,North York,ON,Mass Market,2022-11-27,51-65
+CUST01275,Ella Fraser,Montreal,QC,Premier,18/04/2022,65+
+CUST01276,  vikram lee ,Vancouver,BC,Student / Newcomer,2024-08-28,51-65
+CUST01277,Olivia Wilson,Sudbury,ON,Mass Market,2024-03-27,51-65
+CUST01278,Ethan Ross,Montreal,QC,Mass Market,2025-06-24,36-50
+CUST01279,Jean Wang,Toronto,ON,Student / Newcomer,30/08/2022,18-25
+CUST01280,Gabriel Bouchard,North York,ON,Mass Market,"May 19, 2020",36-50
+CUST01281,Jean Wilson,MONTREAL,QC,Affluent,2022/09/25,36-50
+CUST01282,Maya Clark,Vancouver,BC,Affluent,2023-04-13,36-50
+CUST01283,Fatima Pelletier,Montreal,QC,Mass Market,2025-10-25,26-35
+CUST01284,Amelia Roy,Toronto,ON,Affluent,2020-04-20,65+
+CUST01285,KEVIN KHAN,Toronto,ON,MASS MARKET,2022-06-27,26-35
+CUST01286, Emma Robinson  ,Sudbury,ON,PREMIER,2026/01/09,65+
+CUST01287,Camille Wilson, Sudbury  ,ON,Affluent,2024-03-01,26-35
+CUST01288,  zoe brown ,Calgary,AB,Mass Market,2020-08-26,26-35
+CUST01289,VIKRAM LEBLANC,Toronto,ON,Affluent,2022-08-04,51-65
+CUST01290,Grace Morin,Montreal,QC, Mass Market  ,2024-05-13,65+
+CUST01291,Amir Kim,SUDBURY,ON,Affluent,2022-09-26,26-35
+CUST01292,  mia kim ,Calgary,AB,Student / Newcomer,"Jan 03, 2021",26-35
+CUST01293,David Kaur,North York,ON,Premier,2025-01-23,65+
+CUST01294,Ryan Kaur,North York,ON,Affluent,2023-05-21,65+
+CUST01295,Charlotte Cote,Vancouver,BC,Mass Market,2023-06-01,65+
+CUST01296,Lucas Wilson,North York,ON, Premier  ,2025-11-08,51-65
+CUST01297,Caleb MacDonald,Ottawa,ON,Mass Market,2021-05-09,36-50
+CUST01298, Rohan Lee  ,Vancouver,BC,Mass Market,2020-08-27,51-65
+CUST01299,  gabriel stewart ,Ottawa,ON,Mass Market,2024-04-24,18-25
+CUST01300,Aarav Singh,Toronto,ON,Mass Market,2020-08-31,26-35
+CUST01301,Amir Kaur,North York,ON, Mass Market  ,2026-09-03,26-35
+CUST01302,Aarav Sharma,Vancouver,BC,Student / Newcomer,2026-04-20,36-50
+CUST01303,Fatima Sharma,North York,ON, Affluent  ,2025-03-26,26-35
+CUST01304,Benjamin Reid,Ottawa,ON, Student / Newcomer  ,"May 18, 2024",26-35
+CUST01305,  matthew martin ,Vancouver,BC,Mass Market,2023-11-12,36-50
+CUST01306,Grace Clark,Toronto,ON,Mass Market,2021-01-27,51-65
+CUST01307, Leo Tremblay  ,Mississauga,ON,  premier ,2019/09/19,51-65
+CUST01308,Claire Robinson,Sudbury,ON, Premier  ,2021-04-29,36-50
+CUST01309,Jean Roy,Toronto,ON,Affluent,2022-07-11,26-35
+CUST01310, Benjamin Patel  ,Toronto,ON,Mass Market,2019-05-24,26-35
+CUST01311,Amelia Roy,Sudbury,ON,Mass Market,2019-01-01,36-50
+CUST01312,Chloe Thompson,Toronto,ON,Student / Newcomer,01/07/2026,65+
+CUST01313,Owen Wilson,Ottawa,ON,Affluent,2022-12-13,36-50
+CUST01314,Vikram Lavoie,Sudbury,ON,AFFLUENT,2025-02-07,36-50
+CUST01315,Priya Brown,North York,ON,Premier,2021-06-03,65+
+CUST01316,Ananya Ali,  north york ,ON,Affluent,2021-12-03,26-35
+CUST01317,GABRIEL MACDONALD,Mississauga,ON,Mass Market,2020-08-09,26-35
+CUST01318,Emily Kim,Toronto,ON,Affluent,2021-02-28,65+
+CUST01319,Sophie Khan,Sudbury,ON,Affluent,2025-06-07,36-50
+CUST01320,Zoe Stewart,Mississauga,ON,Student / Newcomer,2026-06-29,26-35
+CUST01321,Benjamin Pelletier,Mississauga,ON,MASS MARKET,2022-01-24,18-25
+CUST01322,Mia Campbell,NORTH YORK,ON,Mass Market,2025-04-18,65+
+CUST01323,Benjamin Gagnon,Sudbury,ON,Student / Newcomer,2020-01-27,36-50
+CUST01324,Claire Ali,Vancouver,BC,Student / Newcomer,2019/07/16,36-50
+CUST01325,Ethan White,Montreal,QC,Mass Market,2023-07-08,26-35
+CUST01326,Sienna Robinson,Toronto,ON,Mass Market,2025-05-10,36-50
+CUST01327,Mia Sharma,Sudbury,ON, Mass Market  ,2023-02-25,65+
+CUST01328,  sophie anderson ,Ottawa,ON,Mass Market,2022-12-20,36-50
+CUST01329,Caleb Morin,North York,ON,Student / Newcomer,2021-07-26,36-50
+CUST01330,Grace Wang,Montreal,QC, Mass Market  ,2025-03-23,26-35
+CUST01331,Charlotte Anderson,Montreal,QC,Mass Market,2024-07-11,18-25
+CUST01332,Liam Stewart,  ottawa ,ON,  student / newcomer ,2020-05-25,18-25
+CUST01333, Leo Smith  ,  ottawa ,ON,Student / Newcomer,2022-11-14,51-65
+CUST01334,  chloe cote ,Vancouver,BC,Mass Market,2026-06-21,36-50
+CUST01335,Maya Gagnon,Toronto,ON,Premier,2023-09-28,36-50
+CUST01336,David Sharma,Toronto,ON,Student / Newcomer,2020-04-27,26-35
+CUST01337,Hannah Thompson,Mississauga,ON,Mass Market,2023-06-01,18-25
+CUST01338,Rohan Thompson, Montreal  ,QC,Student / Newcomer,2024-03-11,36-50
+CUST01339,Jaspreet Reid,Toronto,ON,Mass Market,2025-04-20,36-50
+CUST01340,Liam Ali,Calgary,AB,Mass Market,2026-05-19,26-35
+CUST01341, Priya Wang  ,Sudbury,ON,Student / Newcomer,"Jan 29, 2019",26-35
+CUST01342,Mia Taylor,NORTH YORK,ON,MASS MARKET,2021-01-16,26-35
+CUST01343,Emily Bouchard,Toronto,ON,Mass Market,29/12/2025,51-65
+CUST01344,Isabelle Stewart,Toronto,ON,Student / Newcomer,2025-10-19,36-50
+CUST01345,Olivia Wilson,Mississauga,ON, Affluent  ,2025-07-23,65+
+CUST01346,Sienna Bouchard,Toronto,ON,Mass Market,2020-06-05,36-50
+CUST01347,ZOE KAUR,Sudbury,ON, Student / Newcomer  ,2020-03-25,51-65
+CUST01348,Lucas Tremblay,Toronto,ON,Mass Market,2019-08-02,18-25
+CUST01349,Camille Nguyen,Mississauga,ON,Affluent,2022-03-01,18-25
+CUST01350,David Wang,Vancouver,BC,Mass Market,18/10/2021,18-25
+CUST01351,Matthew Roy,Calgary,AB,Student / Newcomer,2021-03-23,26-35
+CUST01352,Sienna Martin,Vancouver,BC,Mass Market,"Sep 01, 2020",26-35
+CUST01353,Maya Roy,Toronto,ON,Mass Market,2023-10-13,65+
+CUST01354,Noah Young,Toronto,ON,  student / newcomer ,2021-08-05,26-35
+CUST01355,Maya Nguyen, Mississauga  ,ON,Mass Market,2025-04-23,26-35
+CUST01356,Matthew Khan,North York,ON,Mass Market,2025-02-18,26-35
+CUST01357,Aarav Patel,Toronto,ON,Affluent,2025-10-14,26-35
+CUST01358,Vikram Martin,Mississauga,ON,Mass Market,2025-04-25,36-50
+CUST01359,Lucas Smith,Vancouver,BC,Premier,2023-01-20,18-25
+CUST01360,Isabelle Robinson,Sudbury,ON,Mass Market,2026-01-29,36-50
+CUST01361, Amelia Martin  ,Toronto,ON,Affluent,2021-02-19,18-25
+CUST01362,Priya Ross,Montreal,QC,Mass Market,2026/05/01,36-50
+CUST01363,Priya Lavoie,Vancouver,BC,Mass Market,2021-10-31,26-35
+CUST01364, Ryan Ali  ,Calgary,AB,Mass Market,2019-10-05,51-65
+CUST01365,Sienna Scott,Sudbury,ON,Student / Newcomer,2025-10-08,51-65
+CUST01366,Mathieu Wilson,North York,ON,Student / Newcomer,2021-02-18,18-25
+CUST01367,Isabelle Kaur,  sudbury ,ON,  affluent ,2026-03-25,36-50
+CUST01368,Sarah Sharma,Sudbury,ON,  mass market ,2025-01-04,36-50
+CUST01369,Ethan Clark,Toronto,ON,Affluent,2024-02-09,51-65
+CUST01370,Sarah Cote,North York,ON,Premier,2025/05/02,26-35
+CUST01371,Ethan Campbell,Toronto,ON,  mass market ,2025-10-12,18-25
+CUST01372,Sophia Bouchard,Calgary,AB,Mass Market,10/05/2021,65+
+CUST01373,Emily Roy,Toronto,ON,MASS MARKET,2019-12-07,36-50
+CUST01374,Sophie Pelletier,North York,ON,Mass Market,2025-02-28,51-65
+CUST01375,Amir Smith,Calgary,AB,Mass Market,2025-01-17,65+
+CUST01376,Emily Robinson,Toronto,ON,Affluent,2021-04-24,26-35
+CUST01377,Owen Campbell,North York,ON,Mass Market,2023-06-08,36-50
+CUST01378,Mia Ross,North York,ON,Affluent,2020-01-19,26-35
+CUST01379,David Gagnon,Mississauga,ON,Premier,2021-01-08,26-35
+CUST01380,Fatima Leblanc,Toronto,ON, Mass Market  ,2021-02-08,26-35
+CUST01381,Charlotte Brown,Toronto,ON,Mass Market,2020-02-15,65+
+CUST01382, Marc Cote  ,Toronto,ON,Affluent,2026-01-29,18-25
+CUST01383,Noah Roy,CALGARY,AB,Premier,2025-09-12,36-50
+CUST01384,Amelia Bouchard,Toronto,ON,Affluent,2020/03/11,18-25
+CUST01385,EMILY NGUYEN,  calgary ,AB,Mass Market,2023-12-25,18-25
+CUST01386,Ethan Thompson,  north york ,ON,Mass Market,2020-05-19,18-25
+CUST01387,Noah Patel,Toronto,ON,Mass Market,2020-08-03,36-50
+CUST01388,Liam Campbell,Toronto,ON,Mass Market,2021-07-14,18-25
+CUST01389,Camille Sharma,Vancouver,BC,Affluent,2020-03-27,65+
+CUST01390,Maya Martin,Montreal,QC,Mass Market,2026-01-05,18-25
+CUST01391,Amelia Patel,Ottawa,ON,Mass Market,2023-10-08,36-50
+CUST01392,Mia Thompson,Ottawa,ON,Mass Market,2026-05-27,51-65
+CUST01393,Jean Khan,Montreal,QC,Premier,2025-01-03,51-65
+CUST01394,Mia Brown,North York,ON,Mass Market,2024-05-13,51-65
+CUST01395,  charlotte roy ,Ottawa,ON,Student / Newcomer,11/05/2025,26-35
+CUST01396,AARAV SHARMA,North York,ON,Mass Market,27/09/2022,36-50
+CUST01397,SOPHIA ANDERSON,MISSISSAUGA,ON,Affluent,2021-07-31,36-50
+CUST01398,Gabriel Wang,Ottawa,ON,Mass Market,2021-06-17,36-50
+CUST01399,Mathieu Wang,NORTH YORK,ON,Mass Market,2026-07-26,65+
+CUST01400,  sienna wilson ,Montreal,QC,Mass Market,2020-07-24,26-35
+CUST01401,Hannah Murray,Toronto,ON,Premier,2021/09/20,65+
+CUST01402,Rohan Campbell,Toronto,ON,Mass Market,27/03/2023,65+
+CUST01403,Marc Tremblay,Vancouver,BC,Mass Market,2026-08-19,18-25
+CUST01404,Charlotte Fraser,Calgary,AB,Student / Newcomer,"Nov 20, 2019",18-25
+CUST01405,Chloe Chen,Toronto,ON,Premier,2024-04-08,26-35
+CUST01406,Isabelle Wilson,  vancouver ,BC,Affluent,2022-10-13,26-35
+CUST01407,Owen Smith,NORTH YORK,ON,Mass Market,2025-06-27,51-65
+CUST01408,Sarah MacDonald,Toronto,ON,Premier,2021/11/22,36-50
+CUST01409,Kevin Morin,North York,ON,  mass market ,05/04/2025,65+
+CUST01410, Claire Sharma  ,Montreal,QC,Mass Market,2021-06-15,26-35
+CUST01411,Leo Gagnon,Calgary,AB,Student / Newcomer,"Apr 25, 2026",36-50
+CUST01412,Sienna White,Ottawa,ON,Mass Market,"Jan 16, 2026",26-35
+CUST01413,Fatima Stewart,Toronto,ON,Mass Market,2022-10-06,18-25
+CUST01414,Noah Anderson,NORTH YORK,ON,Affluent,2022-06-20,18-25
+CUST01415,Priya Pelletier,Toronto,ON,Student / Newcomer,2026-08-07,26-35
+CUST01416,Kevin Patel,Sudbury,ON,Premier,2025-11-13,18-25
+CUST01417,Liam Ali,Vancouver,BC,Student / Newcomer,2026-02-05,36-50
+CUST01418,  marc ali ,Montreal,QC,Affluent,2024-08-24,18-25
+CUST01419,Lucas Morin,CALGARY,AB,Mass Market,2019-06-03,36-50
+CUST01420,  hannah macdonald ,Toronto,ON,Mass Market,2025-08-26,51-65
+CUST01421,Rohan Brown,Vancouver,BC,Mass Market,"Nov 13, 2024",65+
+CUST01422,  nathan ross ,Vancouver,BC,Mass Market,31/10/2023,26-35
+CUST01423,Olivia Sharma,North York,ON,Student / Newcomer,2024-07-30,36-50
+CUST01424,Lucas Smith,  toronto ,ON,Student / Newcomer,2019-12-24,36-50
+CUST01425, David Martin  ,Mississauga,ON,Mass Market,2026-08-14,26-35
+CUST01426,Aria Ali,Toronto,ON,Mass Market,2026-04-30,51-65
+CUST01427,Daniel Ross,Ottawa,ON,Mass Market,2019-06-12,18-25
+CUST01428,Aria Leblanc,Mississauga,ON,Premier,11/01/2026,65+
+CUST01429,Sarah Young,  montreal ,QC,Mass Market,2021-12-12,36-50
+CUST01430,Camille Patel,Ottawa,ON,Affluent,2026-07-29,51-65
+CUST01431,Liam Brown,Calgary,AB,Mass Market,26/10/2019,18-25
+CUST01432,Maya Sharma,Calgary,AB,Affluent,19/03/2024,26-35
+CUST01433,Lucas Wang,Toronto,ON,Mass Market,2023-11-10,65+
+CUST01434,Priya Kaur,North York,ON,MASS MARKET,2024-05-04,65+
+CUST01435,Benjamin Bouchard,Mississauga,ON,Affluent,"Aug 07, 2025",65+
+CUST01436,Zoe Clark,Toronto,ON,Affluent,"Jan 20, 2023",26-35
+CUST01437,Ella Fraser,Toronto,ON,MASS MARKET,2023-09-29,18-25
+CUST01438,Matthew Taylor,Ottawa,ON,Mass Market,2022-05-06,18-25
+CUST01439,Sophie Ross, Calgary  ,AB,  affluent ,2025-02-25,36-50
+CUST01440,Amelia Stewart,North York,ON,Affluent,"Mar 06, 2026",26-35
+CUST01441,SIENNA FRASER,Sudbury,ON,  premier ,"May 13, 2023",65+
+CUST01442,Liam Pelletier,Vancouver,BC,Affluent,2020-08-15,18-25
+CUST01443,Zoe White,  toronto ,ON,Student / Newcomer,2022-07-20,65+
+CUST01444,BENJAMIN SCOTT,North York,ON,Affluent,2020-05-29,65+
+CUST01445,Amir Ross,Ottawa,ON,Affluent,2021/02/07,18-25
+CUST01446,Nora Lavoie,Vancouver,BC,Affluent,2025-07-15,26-35
+CUST01447, Camille Clark  ,Montreal,QC,Mass Market,2025-11-11,26-35
+CUST01448,Sarah Roy,Vancouver,BC,Affluent,2022-12-13,36-50
+CUST01449,Emily Stewart,  sudbury ,ON,Premier,2026-03-15,18-25
+CUST01450,Aria Gagnon,Sudbury,ON,Mass Market,2026-03-24,36-50
+CUST01451,Amir Leblanc,Vancouver,BC,Student / Newcomer,2025-03-31,65+
+CUST01452,Lucas Wang,Ottawa,ON,Affluent,"Feb 13, 2020",26-35
+CUST01453,Amir Ross,Sudbury,ON,Premier,17/05/2021,36-50
+CUST01454,Maya Murray,  sudbury ,ON,Mass Market,2022-12-07,51-65
+CUST01455,Caleb Scott,Montreal,QC,Affluent,"Mar 15, 2023",51-65
+CUST01456,Maya Morin,North York,ON,Student / Newcomer,2023-08-26,26-35
+CUST01457,Camille Anderson,TORONTO,ON,STUDENT / NEWCOMER,2026-01-19,18-25
+CUST01458,Claire Walker,North York,ON,Mass Market,2023-05-23,36-50
+CUST01459, Priya Young  ,Ottawa,ON,Premier,2020-06-11,51-65
+CUST01460,Amir Sharma,Montreal,QC,Mass Market,27/11/2023,65+
+CUST01461,Maya Martin,Vancouver,BC,Mass Market,2023-05-25,18-25
+CUST01462,Amir Taylor,Calgary,AB,Mass Market,2025-01-27,26-35
+CUST01463,Ella Smith,OTTAWA,ON,  affluent ,2019-11-19,18-25
+CUST01464,Kevin Sharma,Toronto,ON,Affluent,2023-01-06,65+
+CUST01465,Aarav Anderson,  ottawa ,ON,Mass Market,2023-03-29,26-35
+CUST01466,DANIEL SINGH, North York  ,ON,Student / Newcomer,2020-02-28,36-50
+CUST01467,  benjamin murray ,  montreal ,QC,  mass market ,2025-07-04,18-25
+CUST01468,Amelia Chen, Sudbury  ,ON,Mass Market,2024-07-04,51-65
+CUST01469,Noah Scott,Toronto,ON,Student / Newcomer,"Mar 18, 2023",18-25
+CUST01470,Zoe Ross,Calgary,AB,Mass Market,04/08/2026,18-25
+CUST01471,Amir Walker,Calgary,AB,Mass Market,2026-09-21,26-35
+CUST01472,Vikram Lavoie,Toronto,ON,  affluent ,2026-09-13,26-35
+CUST01473,Noah Lavoie,Toronto,ON,Mass Market,2020-04-15,18-25
+CUST01474,Rohan Tremblay,  north york ,ON,Mass Market,2022-01-01,51-65
+CUST01475,  matthew fraser ,  toronto ,ON,Mass Market,2024-03-28,36-50
+CUST01476,  isabelle reid ,Mississauga,ON,Student / Newcomer,2025-07-22,65+
+CUST01477,Camille Bouchard,Montreal,QC,Mass Market,2020-11-09,51-65
+CUST01478,Rohan Reid,Mississauga,ON,Mass Market,2025-11-23,36-50
+CUST01479,Jaspreet Martin,Ottawa,ON,Mass Market,2019-09-21,36-50
+CUST01480, Owen MacDonald  ,Calgary,AB,Student / Newcomer,2022-12-13,26-35
+CUST01481,Leo Tremblay,Toronto,ON,Premier,2025-09-09,26-35
+CUST01482,  charlotte kim ,Ottawa,ON,Mass Market,2025-11-23,51-65
+CUST01483,Mathieu Smith,Vancouver,BC,Mass Market,2025-08-27,36-50
+CUST01484,Ryan Chen,Mississauga,ON,Affluent,2025-10-12,36-50
+CUST01485,Sophie Walker,MONTREAL,QC,Premier,2023-09-24,36-50
+CUST01486,Camille Stewart,North York,ON,  mass market ,2024-08-04,26-35
+CUST01487,Olivia Bouchard,Mississauga,ON,Mass Market,2026-01-28,26-35
+CUST01488,Chloe Clark,Toronto,ON,Mass Market,2019-01-20,51-65
+CUST01489,Caleb Leblanc,Toronto,ON, Student / Newcomer  ,2024-11-30,18-25
+CUST01490,Olivia Nguyen,Ottawa,ON,Mass Market,2022-05-17,18-25
+CUST01491,MATTHEW WHITE,Vancouver,BC,Mass Market,2026-09-20,36-50
+CUST01492,Emma Kaur,North York,ON,  student / newcomer ,2020-05-12,36-50
+CUST01493,Aria Young,  toronto ,ON,Mass Market,27/11/2025,51-65
+CUST01494,Mathieu Stewart,North York,ON,Mass Market,2019-01-21,51-65
+CUST01495,Mathieu Singh, North York  ,ON,Premier,2019-11-04,18-25
+CUST01496,Daniel Nguyen,Vancouver,BC,Premier,2020-07-18,26-35
+CUST01497,Ananya Murray,Toronto,ON,Mass Market,"Aug 20, 2023",18-25
+CUST01498,Amir Ross,  ottawa ,ON,Affluent,2024-06-30,26-35
+CUST01499,Matthew White,Vancouver,BC,Mass Market,2019-12-06,18-25
+CUST01500,Samuel Pelletier,Calgary,AB,Mass Market,2019/11/16,36-50
+CUST01501,Charlotte Reid,TORONTO,ON,Mass Market,2021-02-08,26-35
+CUST01502,David Martin,North York,ON,Premier,2022-07-07,51-65
+CUST01503,Grace Murray,Ottawa,ON,Premier,2026-01-08,18-25
+CUST01504,Gabriel Ross,Calgary,AB,Mass Market,2025-10-12,51-65
+CUST01505,Ella MacDonald,Vancouver,BC,Student / Newcomer,2026-04-18,36-50
+CUST01506,Lucas Roy,North York,ON,Student / Newcomer,2026/06/28,26-35
+CUST01507,  owen ali ,North York,ON,Student / Newcomer,2020-09-08,18-25
+CUST01508,Leo Morin,Mississauga,ON,Mass Market,2019-07-21,36-50
+CUST01509,  fatima sharma ,  vancouver ,BC,Mass Market,2022-02-04,26-35
+CUST01510,Claire Walker,Sudbury,ON,Mass Market,30/03/2020,36-50
+CUST01511, Maya Roy  ,Toronto,ON,Mass Market,2025-04-14,26-35
+CUST01512,Matthew Campbell,Calgary,AB,Affluent,2021-06-19,26-35
+CUST01513,Marc Bouchard, Sudbury  ,ON,  mass market ,2022-03-25,26-35
+CUST01514,Marc Smith,Toronto,ON,Mass Market,2022-06-04,36-50
+CUST01515,Mathieu Anderson,Toronto,ON,Affluent,2026-04-12,26-35
+CUST01516,Mia Smith,Ottawa,ON,Mass Market,2019/11/12,18-25
+CUST01517,Ethan Smith,Ottawa,ON,Student / Newcomer,10/10/2021,36-50
+CUST01518,Sienna Roy,Toronto,ON,Mass Market,2025-08-22,36-50
+CUST01519,Claire Morin,  toronto ,ON, Mass Market  ,2025-12-10,18-25
+CUST01520,Owen Reid,Vancouver,BC,Student / Newcomer,2023-02-01,26-35
+CUST01521,Caleb Smith,CALGARY,AB,Mass Market,2024-06-06,26-35
+CUST01522,Benjamin Bouchard,Vancouver,BC,Affluent,"Jun 21, 2021",18-25
+CUST01523,Jean Brown,North York,ON,Mass Market,31/10/2023,36-50
+CUST01524,Aria Kim,Vancouver,BC,Mass Market,2022-01-26,65+
+CUST01525,Amir Lavoie,Calgary,AB,Mass Market,2021-12-22,65+
+CUST01526,Camille Ali,CALGARY,AB,Mass Market,2022-06-20,26-35
+CUST01527, Priya Patel  ,Ottawa,ON,Affluent,2026-04-11,51-65
+CUST01528,Kevin Ali,North York,ON,Student / Newcomer,2024-03-25,36-50
+CUST01529,Camille Brown,Sudbury,ON,Mass Market,2026-05-14,36-50
+CUST01530,Hannah Chen,Vancouver,BC,  mass market ,2026-08-31,18-25
+CUST01531,Benjamin Singh,Mississauga,ON,Mass Market,2019-07-24,26-35
+CUST01532,Daniel Wilson,North York,ON,Mass Market,2020-09-27,51-65
+CUST01533,  amelia bouchard ,Toronto,ON,  affluent ,2022/04/06,36-50
+CUST01534,Maya Patel,Mississauga,ON,Mass Market,27/09/2023,51-65
+CUST01535,Leo Martin,Calgary,AB,Student / Newcomer,23/03/2026,36-50
+CUST01536,Camille White,  calgary ,AB,Mass Market,2026-03-03,51-65
+CUST01537,Ryan Lee,North York,ON,Mass Market,2021-01-21,36-50
+CUST01538,GABRIEL STEWART,Toronto,ON,Affluent,2023-01-04,36-50
+CUST01539,Caleb Ali,Mississauga,ON,Mass Market,2026-07-27,26-35
+CUST01540,Noah Scott,Toronto,ON,Mass Market,2024-09-28,65+
+CUST01541,Aria Wilson,Ottawa,ON, Student / Newcomer  ,2026-02-07,51-65
+CUST01542,Sophia Kaur,Ottawa,ON,Mass Market,"Aug 11, 2019",51-65
+CUST01543,Amelia Singh,North York,ON,Student / Newcomer,2022-04-05,18-25
+CUST01544,Kevin Fraser,Vancouver,BC,Student / Newcomer,2024/09/23,18-25
+CUST01545,Isabelle Singh,Vancouver,BC,Mass Market,"Jul 12, 2020",36-50
+CUST01546,Maya Brown,North York,ON,Mass Market,2026-05-12,65+
+CUST01547,  jaspreet lee ,Toronto,ON,Mass Market,2025-04-10,36-50
+CUST01548,  chloe kim ,Toronto,ON, Mass Market  ,13/05/2020,36-50
+CUST01549,Grace Kaur,Mississauga,ON,Mass Market,2021-12-02,26-35
+CUST01550, Jaspreet Ross  ,Calgary,AB,Affluent,"Jan 26, 2021",36-50
+CUST01551, Mia Anderson  ,Toronto,ON,Affluent,02/04/2022,36-50
+CUST01552, Hannah Martin  ,Montreal,QC,Mass Market,2020-03-15,36-50
+CUST01553,Caleb Scott,Calgary,AB,Mass Market,2026-02-03,26-35
+CUST01554,Liam Robinson,  north york ,ON,Affluent,2019/06/24,51-65
+CUST01555,Samuel Wilson,Mississauga,ON,Affluent,"Jan 05, 2023",26-35
+CUST01556,Sarah Morin,Toronto,ON,Student / Newcomer,2020-12-15,36-50
+CUST01557, Fatima Brown  ,North York,ON,Affluent,2020-07-27,26-35
+CUST01558,Matthew Thompson,Montreal,QC,Mass Market,"Apr 16, 2024",51-65
+CUST01559,Vikram Gagnon,Ottawa,ON, Student / Newcomer  ,2020-06-14,51-65
+CUST01560,Mathieu White,Ottawa,ON,  affluent ,2019-10-04,36-50
+CUST01561,Olivia Tremblay,Calgary,AB,Mass Market,2026-05-03,18-25
+CUST01562,Zoe Campbell,Montreal,QC,Premier,2025-06-28,51-65
+CUST01563,Marc Sharma,Vancouver,BC,Mass Market,2020-04-13,18-25
+CUST01564,Olivia Chen,Mississauga,ON,Mass Market,2025-06-28,36-50
+CUST01565,Zoe Martin,Vancouver,BC,Mass Market,"Mar 29, 2021",65+
+CUST01566,Priya Taylor,Sudbury,ON,AFFLUENT,2023-11-13,26-35
+CUST01567,Claire Lee,Toronto,ON,Mass Market,2025/02/04,65+
+CUST01568,SOPHIA SMITH,North York,ON,Mass Market,2025-07-09,36-50
+CUST01569,Camille Cote,Sudbury,ON,PREMIER,"Dec 13, 2022",36-50
+CUST01570,Samuel Young,Calgary,AB,Premier,2023-03-21,51-65
+CUST01571,Charlotte Clark,Toronto,ON,Premier,2025-08-25,26-35
+CUST01572,Emma Walker,Sudbury,ON,Mass Market,2025-09-15,51-65
+CUST01573,Gabriel Ali, Toronto  ,ON,Student / Newcomer,2026-08-13,65+
+CUST01574,Chloe Cote,Montreal,QC,Mass Market,2025/04/24,26-35
+CUST01575, Ananya Fraser  ,Montreal,QC,Student / Newcomer,2026-03-08,36-50
+CUST01576, Daniel Lee  ,North York,ON, Premier  ,2022-09-12,18-25
+CUST01577,Jean Singh,North York,ON,Mass Market,25/05/2019,65+
+CUST01578,Samuel Chen,MONTREAL,QC,Affluent,2026-07-19,36-50
+CUST01579,Sienna Wilson,North York,ON, Mass Market  ,2022-12-05,18-25
+CUST01580, Ella Fraser  ,North York,ON, Premier  ,2025-02-26,65+
+CUST01581,NOAH LEE,Sudbury,ON,Student / Newcomer,"May 28, 2024",36-50
+CUST01582,Emma Sharma,  vancouver ,BC,Affluent,2020-07-18,26-35
+CUST01583, Benjamin Ross  ,Toronto,ON,Affluent,2022-11-06,65+
+CUST01584,ELLA SINGH,North York,ON,Mass Market,2019-07-07,18-25
+CUST01585,Liam Anderson,Calgary,AB,Mass Market,2025-02-14,18-25
+CUST01586,Zoe Ali,  ottawa ,ON,Student / Newcomer,2026-02-12,65+
+CUST01587,Sienna Roy,Ottawa,ON,Mass Market,2026-01-01,65+
+CUST01588,Maya Ross,Vancouver,BC,Student / Newcomer,08/09/2025,51-65
+CUST01589,Claire Bouchard,North York,ON,Affluent,2026-02-25,18-25
+CUST01590,  sophie young ,Mississauga,ON,Mass Market,03/11/2024,65+
+CUST01591,Maya Thompson,Vancouver,BC,Mass Market,2020-08-04,26-35
+CUST01592,Olivia Anderson,Vancouver,BC,Affluent,2026-05-26,36-50
+CUST01593,OLIVIA BOUCHARD,North York,ON,Mass Market,2025-10-13,51-65
+CUST01594,Jaspreet Sharma,Sudbury,ON,Student / Newcomer,2025-07-30,26-35
+CUST01595,Gabriel Gagnon,  ottawa ,ON,Affluent,2025-12-23,36-50
+CUST01596,Noah Walker,Vancouver,BC,  mass market ,29/08/2026,51-65
+CUST01597,Rohan Tremblay,North York,ON, Premier  ,2019-08-22,36-50
+CUST01598,Lucas Pelletier,Mississauga,ON,Affluent,2024-03-13,36-50
+CUST01599,ELLA CLARK, Vancouver  ,BC,Premier,"Mar 29, 2024",26-35
+CUST01600,Isabelle Anderson,Toronto,ON,Mass Market,2019-12-17,51-65
+CUST01601,CHLOE LAVOIE,North York,ON,Affluent,2025-10-03,18-25
+CUST01602,Jean Taylor,Vancouver,BC,Premier,2026-08-06,36-50
+CUST01603,Jean White,Calgary,AB,Premier,2025-01-10,36-50
+CUST01604,Caleb Patel,  montreal ,QC,Mass Market,2025-03-01,51-65
+CUST01605,Ananya Wang,North York,ON,Affluent,2025-07-04,26-35
+CUST01606,Daniel Bouchard,North York,ON,Mass Market,"Sep 25, 2026",26-35
+CUST01607,Fatima Singh,North York,ON,Affluent,2023-12-09,26-35
+CUST01608,Ananya White,Toronto,ON,Affluent,2021-11-27,18-25
+CUST01609,Daniel Tremblay,Ottawa,ON,Premier,2021-08-19,26-35
+CUST01610,Samuel Martin,Toronto,ON, Mass Market  ,2025-11-30,36-50
+CUST01611,Kevin Khan,Calgary,AB,Affluent,2022-03-05,18-25
+CUST01612,Mia Tremblay,North York,ON,Premier,2023-03-15,26-35
+CUST01613,SIENNA LEBLANC,Ottawa,ON,Mass Market,2019-04-15,18-25
+CUST01614,Lucas Walker,Toronto,ON,Mass Market,2022-11-10,51-65
+CUST01615,Rohan Sharma,Calgary,AB,Mass Market,2019-11-18,51-65
+CUST01616,Charlotte Campbell,Sudbury,ON,Student / Newcomer,2020-05-11,36-50
+CUST01617,  claire singh ,  ottawa ,ON,Affluent,2025-07-19,36-50
+CUST01618,Kevin Leblanc,Montreal,QC,MASS MARKET,2021-08-03,51-65
+CUST01619,Caleb White,Vancouver,BC,Mass Market,2023-08-07,26-35
+CUST01620,Aria Wang, North York  ,ON,Mass Market,2021-08-01,65+
+CUST01621,Owen Scott,NORTH YORK,ON,PREMIER,2021-09-30,65+
+CUST01622,Nora Robinson,  ottawa ,ON,Affluent,2025-05-01,51-65
+CUST01623,Amelia Scott,Mississauga,ON,Student / Newcomer,2021-03-22,36-50
+CUST01624,Aarav Murray,Toronto,ON,Mass Market,2024-04-08,26-35
+CUST01625,Isabelle Martin,Toronto,ON, Mass Market  ,2019-10-27,36-50
+CUST01626,SOPHIA MORIN,Calgary,AB,Student / Newcomer,2023-07-06,65+
+CUST01627,Mathieu Pelletier,North York,ON,Mass Market,2022/10/10,26-35
+CUST01628,Ananya Walker, Ottawa  ,ON,Student / Newcomer,2022-12-24,18-25
+CUST01629,Owen Scott,Ottawa,ON,Affluent,2020-07-05,36-50
+CUST01630,Marc Gagnon,Vancouver,BC,Affluent,2020-09-15,51-65
+CUST01631,Liam Robinson,Ottawa,ON,Affluent,2025-06-30,36-50
+CUST01632,Sarah Robinson,North York,ON,Premier,2019-07-17,26-35
+CUST01633,Kevin Cote, Calgary  ,AB,Affluent,2022-08-15,51-65
+CUST01634,Gabriel White,Vancouver,BC,  student / newcomer ,2021-05-12,18-25
+CUST01635,Ella Cote,North York,ON,Student / Newcomer,2025-06-19,26-35
+CUST01636,Benjamin Leblanc,North York,ON,Mass Market,2025-09-23,51-65
+CUST01637,Vikram Martin,Montreal,QC,Affluent,2026-06-05,18-25
+CUST01638,Ethan Tremblay,Ottawa,ON,Mass Market,2021-03-10,51-65
+CUST01639,Liam Reid,Calgary,AB,Mass Market,2023-10-13,26-35
+CUST01640,Marc Ross,  sudbury ,ON,Premier,2025-05-03,26-35
+CUST01641,Owen Stewart,Sudbury,ON,Mass Market,2025-04-30,18-25
+CUST01642,Samuel Wang,Vancouver,BC,Mass Market,2025-12-10,18-25
+CUST01643,Matthew Murray,Ottawa,ON, Mass Market  ,2022-07-13,51-65
+CUST01644,Olivia Stewart,  toronto ,ON,Affluent,2026-07-26,36-50
+CUST01645,Jean Patel,Montreal,QC,Affluent,"Jun 20, 2021",26-35
+CUST01646,Camille Lee,North York,ON,Mass Market,2022-03-03,51-65
+CUST01647,Sophia Lee,Ottawa,ON,Mass Market,2021-05-27,36-50
+CUST01648,  liam stewart ,Toronto,ON,Affluent,"Mar 05, 2026",26-35
+CUST01649,Mathieu Taylor,OTTAWA,ON,AFFLUENT,2026-06-28,26-35
+CUST01650,Jean Gagnon,Calgary,AB,Premier,2024-06-30,51-65
+CUST01651,Amir Kaur,Ottawa,ON,Affluent,2025-10-22,26-35
+CUST01652,  nora ross ,North York,ON,  affluent ,2022-07-30,18-25
+CUST01653,Jean Roy,North York,ON,MASS MARKET,2024-06-26,18-25
+CUST01654,Vikram Scott,VANCOUVER,BC,Mass Market,2026-02-23,26-35
+CUST01655,Emma Pelletier,Vancouver,BC,Mass Market,2023-12-16,26-35
+CUST01656,ELLA KAUR, North York  ,ON,Mass Market,2026-10-14,36-50
+CUST01657,Olivia Thompson,Mississauga,ON,MASS MARKET,2020-03-27,51-65
+CUST01658,Jaspreet Young,North York,ON,Affluent,2023-04-03,18-25
+CUST01659,Amelia Nguyen,Montreal,QC,Premier,2024-10-25,36-50
+CUST01660,Rohan Khan,Sudbury,ON,Student / Newcomer,2021-07-28,51-65
+CUST01661,Hannah MacDonald,Montreal,QC,Mass Market,2019-02-25,26-35
+CUST01662,Olivia Tremblay,  vancouver ,BC,Affluent,2019-06-23,36-50
+CUST01663,Ethan Leblanc,NORTH YORK,ON,Mass Market,2025-10-06,51-65
+CUST01664,Isabelle Roy,Calgary,AB,Mass Market,10/01/2022,26-35
+CUST01665,Amelia Chen,Toronto,ON,Affluent,2019-03-02,51-65
+CUST01666,  isabelle lavoie ,Ottawa,ON,Mass Market,2021-03-06,51-65
+CUST01667,Vikram Thompson,Vancouver,BC,Mass Market,2026-04-15,51-65
+CUST01668,Priya Martin,North York,ON,Affluent,2025-04-06,36-50
+CUST01669,Maya Scott, Sudbury  ,ON, Mass Market  ,2021-09-28,65+
+CUST01670,Gabriel Tremblay,Montreal,QC,Affluent,2020-03-19,65+
+CUST01671,Owen Campbell,Ottawa,ON,  mass market ,2024-05-06,51-65
+CUST01672, Kevin Martin  ,Ottawa,ON,Mass Market,2020-01-26,51-65
+CUST01673,Ryan MacDonald,Toronto,ON,STUDENT / NEWCOMER,2026-02-17,36-50
+CUST01674,Jaspreet Fraser,Sudbury,ON,PREMIER,21/05/2026,51-65
+CUST01675,Daniel Scott,NORTH YORK,ON,Mass Market,2026-08-02,18-25
+CUST01676,Vikram Scott,Calgary,AB,Mass Market,2024/06/24,26-35
+CUST01677,Emily Reid,North York,ON,Affluent,2024-10-08,26-35
+CUST01678,Ryan Wang,Montreal,QC,Mass Market,2025-01-14,18-25
+CUST01679,Ethan Cote,Vancouver,BC,  mass market ,2019-06-09,36-50
+CUST01680,Ella Reid,Toronto,ON,Premier,2023/09/09,36-50
+CUST01681,Leo Smith,North York,ON,Mass Market,2022-01-15,26-35
+CUST01682,Claire White,Ottawa,ON,Mass Market,2026-06-20,36-50
+CUST01683,Camille Kim,Calgary,AB,Student / Newcomer,2024-04-17,26-35
+CUST01684,Caleb Kim,Montreal,QC,Student / Newcomer,2020-07-08,51-65
+CUST01685,  ethan cote ,Vancouver,BC,Mass Market,2026-04-27,26-35
+CUST01686,Charlotte Smith,North York,ON,Mass Market,2022-09-17,36-50
+CUST01687,Lucas Singh,Ottawa,ON,Affluent,2021/07/14,18-25
+CUST01688,  samuel smith ,Montreal,QC,Mass Market,2022-06-06,51-65
+CUST01689,Aria Young,Vancouver,BC,Student / Newcomer,2021-04-09,36-50
+CUST01690,Charlotte Robinson,Toronto,ON,Affluent,2025-04-15,26-35
+CUST01691,Sophia Cote,Ottawa,ON,Premier,"Feb 09, 2022",26-35
+CUST01692,Isabelle Young,OTTAWA,ON,Mass Market,2021-06-05,26-35
+CUST01693,  amelia young ,  toronto ,ON,MASS MARKET,2025-02-23,51-65
+CUST01694,Sophia Morin,Calgary,AB, Mass Market  ,"May 01, 2025",36-50
+CUST01695,Chloe Pelletier,Mississauga,ON,Premier,2024/11/08,36-50
+CUST01696,Zoe Cote,Toronto,ON,AFFLUENT,"Oct 11, 2026",26-35
+CUST01697,Matthew Brown,Calgary,AB,Affluent,2020-05-07,36-50
+CUST01698,Ryan Stewart,Ottawa,ON,Mass Market,2022-11-18,51-65
+CUST01699, Marc Stewart  ,Toronto,ON,  affluent ,"Apr 16, 2023",65+
+CUST01700,Aria Gagnon,MONTREAL,QC,Student / Newcomer,2021-03-09,26-35
+CUST01701,Liam Robinson,North York,ON,Mass Market,2025-01-14,26-35
+CUST01702,Vikram Bouchard,Toronto,ON,Mass Market,2025-09-17,36-50
+CUST01703,Matthew Singh,Montreal,QC,  premier ,2024-02-05,51-65
+CUST01704,David Gagnon,MISSISSAUGA,ON,Student / Newcomer,2019-06-06,51-65
+CUST01705, Aria Tremblay  ,Ottawa,ON,Affluent,2025-05-15,36-50
+CUST01706,Amelia Scott,Calgary,AB,Mass Market,11/07/2022,36-50
+CUST01707,Lucas Lavoie,North York,ON,Premier,2022-09-24,36-50
+CUST01708,Camille White,Calgary,AB, Mass Market  ,2023-02-09,65+
+CUST01709,Claire Smith,Montreal,QC,Mass Market,2019-09-24,51-65
+CUST01710,Priya Morin,Toronto,ON,Mass Market,2026-09-16,26-35
+CUST01711,PRIYA MORIN,Mississauga,ON,Affluent,2022-06-28,51-65
+CUST01712, Matthew Pelletier  ,North York,ON,Mass Market,2024-03-11,36-50
+CUST01713,Amelia Roy,Montreal,QC,Mass Market,"Oct 04, 2026",18-25
+CUST01714,Noah MacDonald,Vancouver,BC,MASS MARKET,2025-09-10,26-35
+CUST01715,Grace Lee,Vancouver,BC,Affluent,2022-03-21,26-35
+CUST01716,Aarav Bouchard,Toronto,ON,Mass Market,2025-07-24,26-35
+CUST01717,Aarav Leblanc,North York,ON,Mass Market,2023-01-29,18-25
+CUST01718,Samuel Cote,Mississauga,ON,Affluent,2026-08-23,51-65
+CUST01719,Gabriel Brown,Sudbury,ON,MASS MARKET,2025-10-23,36-50
+CUST01720,Rohan Nguyen,Vancouver,BC,Mass Market,2020-01-07,51-65
+CUST01721,SARAH KIM,North York,ON,Mass Market,2026-10-09,18-25
+CUST01722, Aarav Fraser  ,Toronto,ON, Affluent  ,2019-05-19,26-35
+CUST01723,Zoe Martin, Ottawa  ,ON,Student / Newcomer,2022-10-02,18-25
+CUST01724,Nathan Martin,TORONTO,ON,MASS MARKET,2019-03-31,26-35
+CUST01725,Owen Young,Mississauga,ON,  affluent ,24/09/2021,36-50
+CUST01726,Daniel Khan,Ottawa,ON,Mass Market,2025-08-28,26-35
+CUST01727,Sarah Martin,Mississauga,ON,Premier,2019-04-27,65+
+CUST01728,Ethan Morin,  toronto ,ON,Mass Market,2024-11-16,36-50
+CUST01729,Priya Clark,  vancouver ,BC,Mass Market,2020-01-06,26-35
+CUST01730,  grace brown ,Calgary,AB,Mass Market,2025-06-01,26-35
+CUST01731, Priya Gagnon  ,North York,ON,Mass Market,2025-04-03,26-35
+CUST01732,Marc Anderson,Toronto,ON,Affluent,"Jun 13, 2025",51-65
+CUST01733,Samuel Martin,Mississauga,ON,Affluent,2023-03-22,36-50
+CUST01734,Caleb Anderson,Vancouver,BC, Mass Market  ,30/06/2020,18-25
+CUST01735,Leo White,Calgary,AB,Premier,2023-06-02,51-65
+CUST01736,Emily Chen,North York,ON,Affluent,2026-09-16,65+
+CUST01737,Aarav Anderson,Mississauga,ON,Mass Market,2023-06-19,51-65
+CUST01738,Charlotte Campbell,Toronto,ON,Mass Market,2022-10-22,26-35
+CUST01739,Gabriel Gagnon,  mississauga ,ON,Mass Market,2019-05-23,26-35
+CUST01740,Daniel Scott,Toronto,ON,Mass Market,2025-03-26,36-50
+CUST01741,Samuel Martin,Ottawa,ON,Mass Market,2025-05-12,51-65
+CUST01742,Kevin Morin,Mississauga,ON,Mass Market,2023-07-04,36-50
+CUST01743,ELLA SINGH,North York,ON,Mass Market,19/01/2024,36-50
+CUST01744,Sarah Khan,Vancouver,BC, Affluent  ,2020/04/02,51-65
+CUST01745,AARAV STEWART,Sudbury,ON,Mass Market,2025-12-12,36-50
+CUST01746,SOPHIE ROBINSON,North York,ON,MASS MARKET,2023-11-17,36-50
+CUST01747,Emma Murray,NORTH YORK,ON,Mass Market,2023-02-21,36-50
+CUST01748, Daniel Stewart  ,North York,ON,Mass Market,2021-01-02,51-65
+CUST01749,Hannah Ali,Mississauga,ON,  mass market ,2025-04-25,26-35
+CUST01750,Samuel Patel,Sudbury,ON,MASS MARKET,2020-05-31,26-35
+CUST01751,Marc Brown,Ottawa,ON,Mass Market,"Sep 26, 2021",26-35
+CUST01752,Marc Cote,Sudbury,ON,Mass Market,2026-09-16,26-35
+CUST01753,Marc Martin,Mississauga,ON,Student / Newcomer,21/05/2022,18-25
+CUST01754,Ella Kaur,  toronto ,ON,Student / Newcomer,2019-11-21,26-35
+CUST01755,Ella Roy,Vancouver,BC,Affluent,2021-09-25,65+
+CUST01756,Mathieu Singh,Mississauga,ON,Mass Market,2021/01/30,51-65
+CUST01757,Matthew Morin,Ottawa,ON,Affluent,2022/01/21,65+
+CUST01758,Liam Scott,Toronto,ON,Premier,2026-04-19,36-50
+CUST01759,Vikram White,Toronto,ON,Mass Market,2026-09-19,36-50
+CUST01760,Hannah Walker,CALGARY,AB,Affluent,2026-02-03,36-50
+CUST01761,Sienna Pelletier,Toronto,ON,Mass Market,2024-03-07,26-35
+CUST01762, Isabelle Reid  ,TORONTO,ON,Affluent,2025-02-03,36-50
+CUST01763,Jean Clark,Montreal,QC,Affluent,2025-08-01,36-50
+CUST01764,Isabelle Cote,Mississauga,ON,  mass market ,2019-05-02,26-35
+CUST01765,Mia Young,Ottawa,ON,Affluent,2019-04-06,36-50
+CUST01766,Hannah Pelletier,Vancouver,BC,Student / Newcomer,2023-03-31,26-35
+CUST01767,Vikram Roy,Toronto,ON,Mass Market,2021-01-01,65+
+CUST01768,Ethan Kaur,Sudbury,ON,Mass Market,"Feb 16, 2022",26-35
+CUST01769,Zoe Khan,Ottawa,ON,Affluent,2022-07-25,36-50
+CUST01770,Sarah Lavoie,Sudbury,ON,Mass Market,2022-03-18,26-35
+CUST01771,Owen MacDonald,Montreal,QC,Mass Market,2022-09-30,26-35
+CUST01772,Caleb Gagnon,Vancouver,BC,Mass Market,2023-09-10,36-50
+CUST01773,Nora Lee,  ottawa ,ON,Affluent,2019-11-26,18-25
+CUST01774,Vikram Clark,Vancouver,BC,STUDENT / NEWCOMER,2026-08-06,26-35
+CUST01775,  amir fraser ,Vancouver,BC,Student / Newcomer,2023-05-14,18-25
+CUST01776,Ryan Morin,CALGARY,AB,Premier,2021-09-07,26-35
+CUST01777,Aarav Fraser,Montreal,QC,Student / Newcomer,2025-02-01,26-35
+CUST01778,Rohan Clark,Mississauga,ON,Mass Market,2020/12/25,36-50
+CUST01779,Caleb Morin,Ottawa,ON,Premier,2020-10-14,51-65
+CUST01780,Chloe Murray, Vancouver  ,BC,MASS MARKET,2023-07-23,51-65
+CUST01781,  claire fraser ,Calgary,AB,Mass Market,2026-07-05,26-35
+CUST01782,Benjamin Walker,Ottawa,ON,Affluent,2019-09-02,18-25
+CUST01783,Hannah Kaur,Calgary,AB,Affluent,2024-09-26,18-25
+CUST01784,Amir Ross,Mississauga,ON,Mass Market,2026-08-17,18-25
+CUST01785,Benjamin MacDonald,MISSISSAUGA,ON,Affluent,2026-05-10,18-25
+CUST01786,Rohan Taylor,Toronto,ON,  affluent ,2024-07-06,18-25
+CUST01787,Chloe Taylor,NORTH YORK,ON,Affluent,2021-11-22,26-35
+CUST01788,Kevin Bouchard,Ottawa,ON,Premier,2025-08-15,18-25
+CUST01789,Aria Clark,Mississauga,ON,Mass Market,2026-10-12,65+
+CUST01790,Grace Fraser,Vancouver,BC,AFFLUENT,2020-06-10,18-25
+CUST01791,Mia Walker,North York,ON,Mass Market,2025-08-05,36-50
+CUST01792,Ananya Thompson, Toronto  ,ON,Mass Market,2024-10-17,26-35
+CUST01793,Leo Fraser,Ottawa,ON,Mass Market,2026-05-29,26-35
+CUST01794,  zoe cote ,Mississauga,ON,Student / Newcomer,2026-06-22,36-50
+CUST01795,Sienna Gagnon,  mississauga ,ON,Mass Market,2025-08-19,36-50
+CUST01796,Grace Kim,North York,ON,Mass Market,2021-03-17,51-65
+CUST01797,Samuel Reid,Mississauga,ON,Student / Newcomer,2024-11-16,65+
+CUST01798,Maya Lee,Mississauga,ON,Mass Market,2024-09-09,36-50
+CUST01799,Charlotte Bouchard,Sudbury,ON,Affluent,2019-08-18,51-65
+CUST01800,Owen Clark,  sudbury ,ON,Mass Market,2025-09-08,51-65
+CUST01801,Maya Murray,Toronto,ON,Student / Newcomer,2025-07-14,26-35
+CUST01802, Marc Chen  ,Montreal,QC,Mass Market,2025-09-07,26-35
+CUST01803,Ananya Robinson,MISSISSAUGA,ON,Mass Market,2026-10-12,51-65
+CUST01804,Charlotte Lee,Mississauga,ON, Mass Market  ,2026-08-27,36-50
+CUST01805,Rohan Walker, Mississauga  ,ON,Affluent,2020-04-01,36-50
+CUST01806,MARC ROSS,Vancouver,BC,Mass Market,2024-02-12,51-65
+CUST01807,Liam Taylor,Vancouver,BC,  affluent ,2026-06-04,36-50
+CUST01808,Sienna Morin,North York,ON,Affluent,2022-10-29,26-35
+CUST01809,Matthew Pelletier,Sudbury,ON,AFFLUENT,"Jan 16, 2021",18-25
+CUST01810,David Smith, North York  ,ON,Student / Newcomer,2025-03-09,36-50
+CUST01811,Ella Thompson,Toronto,ON,Student / Newcomer,2021-01-18,26-35
+CUST01812,PRIYA MARTIN,Vancouver,BC,Mass Market,28/06/2026,36-50
+CUST01813,Sienna Martin,Vancouver,BC,Student / Newcomer,2022-08-19,26-35
+CUST01814,Ethan Lee,Vancouver,BC,Premier,2020-10-05,51-65
+CUST01815,Zoe Cote,Montreal,QC,Affluent,2022-01-08,51-65
+CUST01816,Maya Taylor,Mississauga,ON,PREMIER,2025-12-08,26-35
+CUST01817,Marc Ali,Calgary,AB,Mass Market,2023-09-05,26-35
+CUST01818,Liam Kaur,Toronto,ON,Mass Market,2026-04-13,36-50
+CUST01819,Matthew Tremblay,Calgary,AB,Mass Market,18/01/2026,36-50
+CUST01820,Noah White,Mississauga,ON,Mass Market,2021-05-30,36-50
+CUST01821,JASPREET MORIN,Mississauga,ON,Mass Market,2026-05-07,18-25
+CUST01822,Marc Robinson,Mississauga,ON,Student / Newcomer,2024-06-17,18-25
+CUST01823,Chloe Bouchard,Montreal,QC,AFFLUENT,2025-12-17,18-25
+CUST01824,Matthew Lavoie,MISSISSAUGA,ON,Student / Newcomer,2025-03-17,18-25
+CUST01825,Zoe Scott,Calgary,AB,Student / Newcomer,2019-12-27,36-50
+CUST01826,Owen Anderson,North York,ON,Affluent,2022-04-08,36-50
+CUST01827,Mathieu Tremblay,Toronto,ON, Premier  ,2022-07-09,51-65
+CUST01828,Aria Ross,Vancouver,BC,Mass Market,2026-01-06,26-35
+CUST01829,Nathan Lee,Ottawa,ON,  affluent ,2019-04-05,26-35
+CUST01830,Sophia Roy,Ottawa,ON,Mass Market,2019-09-04,51-65
+CUST01831,Sarah Khan,  toronto ,ON,Mass Market,01/09/2022,18-25
+CUST01832,Emily Reid,North York,ON,Mass Market,2025-04-05,18-25
+CUST01833,  ryan roy ,  sudbury ,ON,  premier ,2026-04-25,51-65
+CUST01834,Jaspreet Lee,Vancouver,BC, Premier  ,2026-04-08,36-50
+CUST01835,Isabelle Brown, Ottawa  ,ON,MASS MARKET,2026-06-25,36-50
+CUST01836,  mathieu stewart ,Calgary,AB,Mass Market,2023-05-17,26-35
+CUST01837,Noah Smith, North York  ,ON,Mass Market,2025-12-01,26-35
+CUST01838,Emily Murray,Ottawa,ON,Mass Market,17/09/2020,51-65
+CUST01839,Priya Brown,Toronto,ON,  mass market ,2019-06-11,18-25
+CUST01840,Sophia Lavoie,North York,ON,Mass Market,2021-05-05,51-65
+CUST01841,Priya Thompson,Toronto,ON,Student / Newcomer,2022-12-26,26-35
+CUST01842,Noah Wilson,Calgary,AB,Student / Newcomer,2019-04-15,18-25
+CUST01843,Owen Kim,Mississauga,ON,Mass Market,2026-01-25,26-35
+CUST01844,Ananya Roy,Toronto,ON,Mass Market,2020-05-13,65+
+CUST01845,Ethan Kim,Toronto,ON,Mass Market,2022-07-21,36-50
+CUST01846,  nora lee ,  toronto ,ON,Mass Market,2024-09-14,36-50
+CUST01847,Benjamin Murray,  toronto ,ON,Mass Market,"Feb 14, 2020",26-35
+CUST01848,Samuel Khan,Montreal,QC,Premier,2022-05-16,36-50
+CUST01849,Maya Wang,  ottawa ,ON,PREMIER,2025-10-09,51-65
+CUST01850,Marc White,Toronto,ON,PREMIER,2026/06/16,26-35
+CUST01851,Mia Wilson,Vancouver,BC,  premier ,2022-04-15,18-25
+CUST01852,  aria young ,Mississauga,ON,Mass Market,2020-09-12,26-35
+CUST01853,Isabelle Gagnon,Mississauga,ON,Student / Newcomer,2025-07-28,51-65
+CUST01854,Grace Kaur,Ottawa,ON,STUDENT / NEWCOMER,2025/01/27,26-35
+CUST01855,Nathan Tremblay,Calgary,AB,Mass Market,2019-07-10,51-65
+CUST01856,Emily Sharma,Vancouver,BC,Affluent,2025-12-24,26-35
+CUST01857,Maya Wang,Mississauga,ON,Mass Market,2023-08-28,65+
+CUST01858,Emily Ross,Toronto,ON,Affluent,2026-04-26,36-50
+CUST01859,Daniel Wilson,  north york ,ON,Affluent,30/01/2020,65+
+CUST01860,Sienna Reid,Vancouver,BC,Premier,2025-05-13,26-35
+CUST01861,Mia Campbell,Ottawa,ON,  affluent ,22/09/2026,51-65
+CUST01862,LUCAS ANDERSON,North York,ON,Mass Market,2026-04-19,36-50
+CUST01863,Jean Robinson,Sudbury,ON,Affluent,2020/06/23,51-65
+CUST01864,Zoe Stewart,Mississauga,ON,Mass Market,2023-04-27,51-65
+CUST01865,Amir Singh,Vancouver,BC,Student / Newcomer,01/09/2021,18-25
+CUST01866,Ethan Kaur, North York  ,ON,Affluent,2026-10-06,36-50
+CUST01867,Kevin Kaur,Mississauga,ON,Mass Market,2020-04-27,36-50
+CUST01868,  isabelle bouchard ,Ottawa,ON,Mass Market,"Feb 02, 2021",26-35
+CUST01869,DANIEL NGUYEN,  calgary ,AB,Mass Market,2022-11-03,36-50
+CUST01870, Claire Taylor  ,TORONTO,ON,Mass Market,2020-06-01,36-50
+CUST01871,Lucas Campbell,  montreal ,QC,Premier,2020-06-01,18-25
+CUST01872,Samuel Thompson,Mississauga,ON,Affluent,2024-08-29,65+
+CUST01873,Aarav Kaur,Calgary,AB,  student / newcomer ,2025-08-16,36-50
+CUST01874,Noah Lee,Vancouver,BC,Mass Market,2026-06-28,36-50
+CUST01875,Claire Singh,Calgary,AB,Mass Market,2020-11-14,26-35
+CUST01876,Aria MacDonald,  toronto ,ON,Mass Market,2020-09-14,36-50
+CUST01877,Emily Young,Mississauga,ON,Mass Market,2023-06-30,18-25
+CUST01878,Hannah Sharma,Montreal,QC,Student / Newcomer,2020-07-11,51-65
+CUST01879,Marc Thompson,Toronto,ON,MASS MARKET,2026-09-20,36-50
+CUST01880,Vikram Chen,  toronto ,ON,Mass Market,2021-09-20,18-25
+CUST01881,Leo MacDonald,Ottawa,ON,Mass Market,2019-10-16,26-35
+CUST01882,Maya Bouchard,Toronto,ON,Mass Market,2020-09-13,51-65
+CUST01883,Rohan Ross,TORONTO,ON,Mass Market,2024-11-02,26-35
+CUST01884,Grace Cote,Toronto,ON,  affluent ,2022-05-08,36-50
+CUST01885,Benjamin Lavoie,Vancouver,BC,MASS MARKET,2022-10-30,18-25
+CUST01886,  matthew patel ,Mississauga,ON,Student / Newcomer,2020-11-20,18-25
+CUST01887,Sophie Reid,Vancouver,BC,Mass Market,2023-01-25,18-25
+CUST01888,Chloe Reid,Calgary,AB,Student / Newcomer,2022-02-21,26-35
+CUST01889,Marc Bouchard, Montreal  ,QC,Affluent,2021-10-26,26-35
+CUST01890,Samuel Wang,Toronto,ON,  affluent ,2021-06-25,36-50
+CUST01891,Ananya Stewart,Ottawa,ON,Mass Market,2023-03-20,51-65
+CUST01892,Vikram Cote,Calgary,AB,  affluent ,2026-10-21,18-25
+CUST01893,  lucas clark ,Toronto,ON, Student / Newcomer  ,2023-09-24,26-35
+CUST01894,Leo Patel,North York,ON,Premier,2024-11-11,51-65
+CUST01895,Olivia Kaur,Calgary,AB,Affluent,2019-04-16,51-65
+CUST01896,Rohan Clark,Toronto,ON,Affluent,2026-02-27,26-35
+CUST01897,Noah Murray,Calgary,AB,Mass Market,2025-09-12,51-65
+CUST01898,Matthew Ross,Vancouver,BC,MASS MARKET,2020-10-19,36-50
+CUST01899,Rohan Pelletier,Vancouver,BC,Affluent,2022-11-28,26-35
+CUST01900,Aarav Reid,Calgary,AB,Mass Market,2021-07-21,36-50
+CUST01901,Zoe Thompson,Toronto,ON,Affluent,2026-05-25,36-50
+CUST01902,Amir Gagnon,Vancouver,BC,Mass Market,12/10/2022,51-65
+CUST01903,Owen Khan,Vancouver,BC,Student / Newcomer,2026-08-19,26-35
+CUST01904,Grace Morin,Vancouver,BC,Affluent,2023-06-19,51-65
+CUST01905,Jaspreet Chen,Toronto,ON,Mass Market,"Jul 16, 2023",36-50
+CUST01906,Daniel Brown,Vancouver,BC,Affluent,2020-02-29,26-35
+CUST01907,Isabelle Leblanc,Ottawa,ON,Student / Newcomer,"Feb 11, 2025",26-35
+CUST01908,Chloe Pelletier,Toronto,ON,Student / Newcomer,"Aug 13, 2025",18-25
+CUST01909,  chloe campbell ,Mississauga,ON,Premier,2025-01-22,18-25
+CUST01910,  jaspreet fraser ,  calgary ,AB, Mass Market  ,16/08/2023,36-50
+CUST01911,Aarav Cote,OTTAWA,ON, Affluent  ,2021-12-07,51-65
+CUST01912,  sophie khan ,Calgary,AB,Mass Market,2021-08-19,26-35
+CUST01913,Zoe Lavoie,North York,ON,STUDENT / NEWCOMER,2021-10-08,18-25
+CUST01914,Emily Robinson,Toronto,ON,Student / Newcomer,2024-05-02,51-65
+CUST01915,Emily White,  toronto ,ON,Premier,2026-10-23,26-35
+CUST01916,Ryan Campbell,Mississauga,ON,Affluent,"Jul 29, 2024",18-25
+CUST01917, Ananya Stewart  ,Toronto,ON,Student / Newcomer,24/08/2019,18-25
+CUST01918,Samuel Fraser,Calgary,AB,Mass Market,2025-10-10,36-50
+CUST01919,  kevin taylor ,Montreal,QC,AFFLUENT,"Jun 30, 2020",51-65
+CUST01920,Leo Kim,Ottawa,ON,Mass Market,2025-08-27,36-50
+CUST01921,Kevin Morin,Montreal,QC,Mass Market,2022-07-12,36-50
+CUST01922,Liam Young,Toronto,ON,Affluent,2019-10-18,36-50
+CUST01923,Jaspreet Chen,  sudbury ,ON,Affluent,2026-09-08,51-65
+CUST01924,Aarav Gagnon,Toronto,ON,Student / Newcomer,2025-04-07,51-65
+CUST01925,  leo clark ,Vancouver,BC,Affluent,2024-04-27,51-65
+CUST01926,Sophia Nguyen,Toronto,ON,Mass Market,2021-10-29,26-35
+CUST01927, David Wang  ,Toronto,ON,  mass market ,2019-12-01,26-35
+CUST01928,Nathan Ross,Vancouver,BC,Affluent,2019-08-31,18-25
+CUST01929,Camille Khan,Toronto,ON,Mass Market,2025-12-01,65+
+CUST01930,Gabriel Thompson,Toronto,ON,Student / Newcomer,2020-12-07,36-50
+CUST01931,Priya Young,SUDBURY,ON,Affluent,2025-06-08,65+
+CUST01932,Vikram Khan,Ottawa,ON,Student / Newcomer,"Dec 28, 2020",36-50
+CUST01933,Sarah Brown,Calgary,AB,Mass Market,2020-05-07,36-50
+CUST01934,Grace Leblanc,Toronto,ON,Affluent,13/04/2025,36-50
+CUST01935,DAVID LEE,Ottawa,ON,  student / newcomer ,"May 12, 2023",65+
+CUST01936,Owen Roy,Ottawa,ON,Mass Market,2026-05-18,26-35
+CUST01937,Priya Kaur,TORONTO,ON,Mass Market,2020-02-09,65+
+CUST01938,Claire Wang,Ottawa,ON,Mass Market,2024-11-06,36-50
+CUST01939,Leo Lavoie,OTTAWA,ON,Mass Market,2022-04-14,18-25
+CUST01940,Amir Stewart,  mississauga ,ON,Mass Market,2022-08-09,36-50
+CUST01941,Ryan Fraser,  ottawa ,ON,Mass Market,2019/08/14,65+
+CUST01942,Claire Patel,Toronto,ON,Mass Market,2020-12-11,51-65
+CUST01943,Fatima White,Vancouver,BC,Affluent,2025-07-12,18-25
+CUST01944,Samuel Lavoie,  toronto ,ON,PREMIER,2024/11/16,51-65
+CUST01945,Aarav Morin,Mississauga,ON,Affluent,10/07/2025,65+
+CUST01946,Maya White,Toronto,ON,Mass Market,2019-03-05,26-35
+CUST01947,Olivia Sharma,Toronto,ON,Affluent,2025-09-04,65+
+CUST01948,Jean Nguyen,Montreal,QC,Student / Newcomer,2023-07-05,51-65
+CUST01949,Olivia Brown,Toronto,ON,Mass Market,"Sep 28, 2023",36-50
+CUST01950,Camille Clark,Vancouver,BC,Student / Newcomer,"Jan 21, 2022",26-35
+CUST01951,Nora Smith,Mississauga,ON,Mass Market,"Jun 22, 2024",26-35
+CUST01952,  daniel walker ,TORONTO,ON,Affluent,2020-06-11,18-25
+CUST01953,  jean campbell ,Toronto,ON,Mass Market,"Sep 30, 2019",18-25
+CUST01954,Aarav Lavoie,North York,ON,Student / Newcomer,20/06/2023,26-35
+CUST01955,Hannah Lavoie,North York,ON,Premier,2023-06-06,26-35
+CUST01956,Priya Wang,SUDBURY,ON,  mass market ,2024-04-04,18-25
+CUST01957,Sienna Martin,Toronto,ON, Mass Market  ,2025-03-11,26-35
+CUST01958,Chloe Stewart,Ottawa,ON,Mass Market,"Jun 18, 2019",18-25
+CUST01959,Jean Morin,Vancouver,BC,Mass Market,2026-08-06,26-35
+CUST01960,Liam Brown,NORTH YORK,ON,Student / Newcomer,2021-04-01,65+
+CUST01961,Fatima Singh,Mississauga,ON,Mass Market,2025-07-08,26-35
+CUST01962,Amir Lee,North York,ON,Affluent,03/10/2021,18-25
+CUST01963,Vikram Cote,North York,ON,Mass Market,2025-04-25,36-50
+CUST01964,Camille Chen, Mississauga  ,ON,Affluent,2025-11-26,36-50
+CUST01965,Aria Patel,Toronto,ON,Mass Market,2019-08-28,26-35
+CUST01966,Gabriel Clark,Toronto,ON,Mass Market,2019-10-30,36-50
+CUST01967,  noah fraser , Montreal  ,QC,Affluent,2024-01-16,26-35
+CUST01968,Isabelle Anderson,Vancouver,BC,Affluent,2024-02-07,26-35
+CUST01969,  sienna brown ,Mississauga,ON,STUDENT / NEWCOMER,2025-06-28,26-35
+CUST01970,Gabriel Taylor,Calgary,AB,Mass Market,2020-08-12,18-25
+CUST01971, Olivia Murray  ,Mississauga,ON,Student / Newcomer,2020-05-27,51-65
+CUST01972,Amir Ali, Toronto  ,ON,Mass Market,2024-01-27,51-65
+CUST01973,Owen Sharma,Mississauga,ON,Mass Market,2026-06-27,36-50
+CUST01974,Rohan Anderson,  toronto ,ON,Mass Market,2023-01-28,26-35
+CUST01975,  caleb pelletier ,Calgary,AB,Premier,07/02/2026,26-35
+CUST01976,Mia Fraser,TORONTO,ON,Affluent,2023-08-16,26-35
+CUST01977,Emma Lee,Toronto,ON,Affluent,2024-10-20,18-25
+CUST01978,  ella gagnon ,Montreal,QC,Mass Market,"Dec 06, 2020",26-35
+CUST01979,Matthew Clark,Vancouver,BC,Affluent,2020-09-09,36-50
+CUST01980,Nora White,Mississauga,ON,Student / Newcomer,2022-07-19,18-25
+CUST01981,Jaspreet Young,Sudbury,ON,Affluent,2025-03-08,18-25
+CUST01982,Amelia Tremblay,Toronto,ON,Student / Newcomer,2022-07-07,18-25
+CUST01983,Samuel Lee,Vancouver,BC, Student / Newcomer  ,2026-10-01,26-35
+CUST01984,Zoe Robinson,Montreal,QC,Mass Market,2025-11-07,26-35
+CUST01985,Lucas Pelletier,Toronto,ON,Student / Newcomer,2026-09-26,26-35
+CUST01986,Nora MacDonald,Sudbury,ON,Affluent,2025-09-13,36-50
+CUST01987,Benjamin Brown,Montreal,QC,Mass Market,2024-04-20,18-25
+CUST01988, Gabriel Fraser  ,Toronto,ON,Mass Market,"Dec 12, 2023",36-50
+CUST01989,ANANYA CLARK,TORONTO,ON,Student / Newcomer,2022-11-09,65+
+CUST01990,Nathan Wang,CALGARY,AB,Mass Market,2026-02-08,18-25
+CUST01991,Mia Roy,Montreal,QC, Premier  ,2022-08-06,36-50
+CUST01992, Hannah Wang  ,  north york ,ON,  student / newcomer ,2023-09-08,36-50
+CUST01993,Ethan Khan,Calgary,AB,Mass Market,2019-04-07,26-35
+CUST01994, David White  ,Montreal,QC,Mass Market,"Apr 05, 2026",26-35
+CUST01995,Ella Nguyen,Toronto,ON,Affluent,2019-11-25,51-65
+CUST01996,Nathan Pelletier,Toronto,ON,Student / Newcomer,2026/08/11,65+
+CUST01997,Noah Thompson,  mississauga ,ON,Student / Newcomer,2025-10-04,26-35
+CUST01998,Mathieu Sharma,North York,ON,Premier,2023-07-26,51-65
+CUST01999,Sophie Nguyen,Toronto,ON,Mass Market,2025-10-16,26-35
+CUST02000,Matthew Wang,Montreal,QC,Student / Newcomer,29/07/2022,18-25
+CUST02001,Sarah Roy,Toronto,ON,Mass Market,2025/07/01,51-65
+CUST02002,Aria Chen,Toronto,ON,Premier,2019/02/09,51-65
+CUST02003,Marc Smith,  vancouver ,BC,Mass Market,2026-08-20,65+
+CUST02004,Amir Murray,Ottawa,ON,Mass Market,"Aug 19, 2019",36-50
+CUST02005,Sophie Wilson, Toronto  ,ON,Affluent,2025-04-04,18-25
+CUST02006,Liam Stewart,Vancouver,BC,Mass Market,2025-11-25,18-25
+CUST02007,Amir Cote,Toronto,ON,Premier,2021-02-01,36-50
+CUST02008,Sienna Leblanc,Vancouver,BC,Affluent,2024-09-10,51-65
+CUST02009, Liam Wang  ,Toronto,ON,Mass Market,"Feb 14, 2021",18-25
+CUST02010,Mathieu Roy,Vancouver,BC,Mass Market,2025-08-22,26-35
+CUST02011,ETHAN KAUR, Ottawa  ,ON,Affluent,2022-03-15,36-50
+CUST02012,Rohan Stewart,North York,ON,Mass Market,2025-09-15,26-35
+CUST02013,HANNAH MACDONALD,Toronto,ON,Mass Market,2023-10-28,26-35
+CUST02014,AMELIA ROSS,Toronto,ON,Affluent,2023-01-20,18-25
+CUST02015,Mathieu Walker,Ottawa,ON,Mass Market,2024-01-21,26-35
+CUST02016,  samuel fraser ,Mississauga,ON,  mass market ,2021-02-18,36-50
+CUST02017,Maya Robinson,Toronto,ON,Affluent,2022-08-21,26-35
+CUST02018,Leo Murray,Calgary,AB,MASS MARKET,2023-04-29,18-25
+CUST02019,Nora Tremblay,Calgary,AB,Premier,2020-09-03,26-35
+CUST02020,Leo Khan,Toronto,ON,Premier,2026-08-31,36-50
+CUST02021,Aarav Kim,Toronto,ON,  mass market ,23/01/2025,18-25
+CUST02022,David Kaur,Toronto,ON,Premier,2025-07-14,51-65
+CUST02023,David Walker,Vancouver,BC,Mass Market,2025-03-03,65+
+CUST02024,Samuel Martin,Toronto,ON,Mass Market,29/08/2025,36-50
+CUST02025,Claire Reid,Calgary,AB, Mass Market  ,2025-06-12,18-25
+CUST02026,Nathan Thompson,Vancouver,BC,Mass Market,2025-10-16,18-25
+CUST02027,Nathan Khan,Calgary,AB,Student / Newcomer,2019-09-16,26-35
+CUST02028, Noah Ross  ,Mississauga,ON,Mass Market,2022-07-04,65+
+CUST02029,Amir Fraser,Vancouver,BC,Affluent,2025-07-19,36-50
+CUST02030,Sophia White,VANCOUVER,BC,Affluent,2021-08-28,65+
+CUST02031,Chloe Reid,Sudbury,ON,Student / Newcomer,"Apr 23, 2023",26-35
+CUST02032,Mia Young,North York,ON, Affluent  ,2021-12-25,36-50
+CUST02033,Charlotte Ross,MISSISSAUGA,ON,Mass Market,2023/01/30,51-65
+CUST02034,Emma Fraser,North York,ON,Affluent,2024-05-30,26-35
+CUST02035,Ryan Brown, Vancouver  ,BC,Student / Newcomer,2026-07-04,36-50
+CUST02036,Priya Lee,Montreal,QC,Affluent,2021/03/09,18-25
+CUST02037,Claire Morin,North York,ON,Premier,2019-02-14,26-35
+CUST02038,Grace Taylor,  toronto ,ON,Mass Market,2023-09-23,18-25
+CUST02039,Amelia Khan,Mississauga,ON,Student / Newcomer,2020-10-04,18-25
+CUST02040,Vikram Ross,Vancouver,BC,  mass market ,2026-09-14,26-35
+CUST02041,Caleb Leblanc,Toronto,ON,Mass Market,2025-12-01,65+
+CUST02042,Ryan Fraser,Mississauga,ON,Mass Market,2023-11-14,51-65
+CUST02043,  fatima white ,Mississauga,ON,Mass Market,2025-10-17,51-65
+CUST02044,Zoe Clark,Vancouver,BC,  mass market ,2020-06-24,36-50
+CUST02045,David Chen,Montreal,QC,Mass Market,2025-08-29,18-25
+CUST02046,Amelia Khan,Montreal,QC,Mass Market,2024-07-10,26-35
+CUST02047,Leo Lavoie,Toronto,ON, Mass Market  ,2020-01-02,51-65
+CUST02048,Rohan Ross, Toronto  ,ON,Premier,27/02/2025,51-65
+CUST02049,Fatima Pelletier,Toronto,ON,Affluent,2019-06-22,36-50
+CUST02050,Maya Campbell,MONTREAL,QC,Student / Newcomer,2026-02-01,18-25
+CUST02051,Amir Kaur,Toronto,ON,Premier,2023-08-27,36-50
+CUST02052,Ryan Chen,Toronto,ON,Affluent,30/01/2019,26-35
+CUST02053,Samuel Wang,Ottawa,ON,Mass Market,2025-08-06,51-65
+CUST02054, Mia Lavoie  ,Toronto,ON,Affluent,2026-01-19,36-50
+CUST02055,Sarah Sharma, Toronto  ,ON,Mass Market,2025-12-01,36-50
+CUST02056,Daniel Kaur,Toronto,ON,Mass Market,2024-09-27,18-25
+CUST02057,Leo Kim,Toronto,ON,Mass Market,2021-04-22,51-65
+CUST02058, Priya Clark  ,Vancouver,BC,Mass Market,2026-08-31,36-50
+CUST02059,Grace Khan,Mississauga,ON,Affluent,2021-10-30,26-35
+CUST02060,  rohan morin ,Toronto,ON,Mass Market,2021-04-25,51-65
+CUST02061,David Sharma,Vancouver,BC,Mass Market,2024-07-06,26-35
+CUST02062,SIENNA PELLETIER,Ottawa,ON,Premier,2019-11-15,36-50
+CUST02063,Jaspreet Martin,Calgary,AB,Premier,28/01/2022,36-50
+CUST02064,LIAM THOMPSON,Mississauga,ON,Affluent,2026-01-12,65+
+CUST02065,Rohan Lee,MONTREAL,QC, Affluent  ,2025-01-23,26-35
+CUST02066,Grace Patel,  calgary ,AB,Mass Market,2021-04-18,26-35
+CUST02067, Benjamin Tremblay  ,Calgary,AB,Student / Newcomer,"Aug 29, 2025",26-35
+CUST02068,Caleb Robinson,Vancouver,BC,Mass Market,2019-09-17,18-25
+CUST02069,Marc Brown,Toronto,ON,Mass Market,19/03/2026,26-35
+CUST02070,Caleb Scott,Toronto,ON,Mass Market,2022-02-24,51-65
+CUST02071,Sophie Leblanc,Vancouver,BC,Mass Market,2021-02-09,26-35
+CUST02072,Chloe Ross,Calgary,AB,Student / Newcomer,2023-11-19,18-25
+CUST02073,Ryan Reid,Vancouver,BC,Affluent,2025-04-01,51-65
+CUST02074,VIKRAM KHAN,Mississauga,ON,Mass Market,2023-03-01,26-35
+CUST02075,Marc Pelletier,  sudbury ,ON,Mass Market,"Jul 04, 2023",36-50
+CUST02076,Aria Murray,Montreal,QC,Premier,2024-07-18,18-25
+CUST02077, Camille Lavoie  ,Mississauga,ON,Student / Newcomer,2025-05-21,18-25
+CUST02078,Nathan Ali,Ottawa,ON,Mass Market,2019-06-25,36-50
+CUST02079,Nathan Morin,Montreal,QC,Student / Newcomer,"Oct 10, 2026",18-25
+CUST02080, Isabelle MacDonald  ,Calgary,AB,AFFLUENT,2023-06-12,65+
+CUST02081,Amelia Scott,Calgary,AB,Student / Newcomer,2019-01-17,36-50
+CUST02082,Daniel Pelletier,Ottawa,ON,Mass Market,2022-10-03,26-35
+CUST02083,David Roy,North York,ON,Premier,2024-11-12,26-35
+CUST02084,Jean Kaur,Toronto,ON,Mass Market,2020-03-11,26-35
+CUST02085,Maya Murray,Toronto,ON,Affluent,2024-08-28,51-65
+CUST02086,Lucas Reid,Toronto,ON,Mass Market,2026-02-20,65+
+CUST02087,Grace Kim,Sudbury,ON,Mass Market,2025-02-01,51-65
+CUST02088,Hannah Roy,Toronto,ON,Premier,2026-04-09,36-50
+CUST02089,Benjamin Stewart,Montreal,QC, Affluent  ,2022-11-06,18-25
+CUST02090,Gabriel Khan,Toronto,ON,Mass Market,2019-06-21,36-50
+CUST02091,Camille Reid,Montreal,QC,  mass market ,2026-04-30,26-35
+CUST02092,Gabriel Lavoie,Vancouver,BC,Mass Market,2024-07-01,36-50
+CUST02093,Noah Sharma,Toronto,ON,Mass Market,2020-01-13,65+
+CUST02094,Amelia Anderson,Vancouver,BC,Affluent,2022-10-13,65+
+CUST02095,Chloe Walker,Montreal,QC,Mass Market,2024-01-23,26-35
+CUST02096,Rohan Young,Mississauga,ON,Mass Market,2019-04-26,18-25
+CUST02097,Sarah Ross,Toronto,ON,Mass Market,2019-07-19,26-35
+CUST02098,Daniel Robinson,Toronto,ON,Mass Market,2020-10-28,26-35
+CUST02099,Olivia Leblanc,Ottawa,ON,Mass Market,2019-11-11,36-50
+CUST02100,Priya Fraser,Mississauga,ON,Mass Market,2020-12-24,51-65
+CUST02101,Gabriel Patel,North York,ON,Mass Market,2024-07-13,51-65
+CUST02102,Maya Ross,Calgary,AB,Student / Newcomer,2025-05-16,18-25
+CUST02103,Isabelle Walker,  sudbury ,ON,Mass Market,2019-03-26,26-35
+CUST02104,Sophie Cote,Calgary,AB,Mass Market,18/05/2019,36-50
+CUST02105,Matthew Stewart,Sudbury,ON,Mass Market,2026-01-02,18-25
+CUST02106,SIENNA KAUR,Sudbury,ON,Mass Market,2025-01-25,65+
+CUST02107,Ethan Wang,Ottawa,ON,Affluent,2023-03-10,36-50
+CUST02108,Ryan Taylor,Mississauga,ON,Student / Newcomer,2020-04-19,36-50
+CUST02109,Ryan Patel,North York,ON,Mass Market,15/02/2019,18-25
+CUST02110, Aria Singh  ,SUDBURY,ON,Mass Market,2026-06-28,36-50
+CUST02111,Liam Thompson,Calgary,AB,Mass Market,24/05/2021,65+
+CUST02112,Priya Fraser,  mississauga ,ON,Mass Market,2019-10-18,26-35
+CUST02113,Mia Wilson,Calgary,AB,Mass Market,2019-10-25,51-65
+CUST02114,Kevin MacDonald,North York,ON,Affluent,12/07/2021,51-65
+CUST02115,Daniel Scott,Toronto,ON,Mass Market,2019-04-24,51-65
+CUST02116,Priya Khan,Mississauga,ON,Affluent,05/06/2020,51-65
+CUST02117,Sienna Young,Montreal,QC,Mass Market,2020-10-06,26-35
+CUST02118,Chloe Walker,Sudbury,ON,Mass Market,2023-09-06,18-25
+CUST02119,Charlotte Pelletier,Toronto,ON,Student / Newcomer,2023-02-22,18-25
+CUST02120,Matthew Kaur,North York,ON,Affluent,2026-07-03,65+
+CUST02121,  vikram white ,MONTREAL,QC,Premier,2020-07-16,36-50
+CUST02122,Sienna Nguyen,Toronto,ON,Mass Market,2019-09-15,26-35
+CUST02123,Daniel Bouchard,  montreal ,QC,Student / Newcomer,2025-11-28,36-50
+CUST02124, Chloe Clark  ,Toronto,ON,Student / Newcomer,2026-02-26,26-35
+CUST02125,MATTHEW TAYLOR,Ottawa,ON,Affluent,2020-07-24,26-35
+CUST02126,Mathieu Leblanc,Toronto,ON,Affluent,2021-04-17,51-65
+CUST02127,Caleb Robinson,Sudbury,ON,Mass Market,2025-09-10,51-65
+CUST02128,Rohan Walker,Vancouver,BC,Premier,2024-07-28,26-35
+CUST02129,Aria Anderson,Mississauga,ON,Affluent,2022-10-30,65+
+CUST02130,Mia Taylor,Ottawa,ON,Mass Market,2023/05/30,65+
+CUST02131,Liam Chen,Toronto,ON,STUDENT / NEWCOMER,2022-02-08,65+
+CUST02132,Sarah Clark,Mississauga,ON,Mass Market,2024-06-28,65+
+CUST02133,Vikram Martin,Mississauga,ON,MASS MARKET,"Jan 06, 2026",18-25
+CUST02134,Emma Patel,Calgary,AB,Mass Market,2025-04-09,36-50
+CUST02135,Isabelle Stewart,Toronto,ON,Student / Newcomer,2025-12-12,36-50
+CUST02136,Jaspreet Bouchard,North York,ON,Mass Market,28/12/2021,26-35
+CUST02137,Ryan Ali,Calgary,AB,Mass Market,2025/08/14,36-50
+CUST02138,Ethan Sharma,Toronto,ON,AFFLUENT,2026-09-21,65+
+CUST02139,Matthew Reid,Toronto,ON,Mass Market,2026-09-17,26-35
+CUST02140,Ethan Gagnon,Montreal,QC,MASS MARKET,2023-11-18,18-25
+CUST02141,Ananya Walker,Calgary,AB,Mass Market,2023-08-01,26-35
+CUST02142,Sophie Ross,Mississauga,ON,Affluent,2023-04-07,26-35
+CUST02143,Noah Lavoie,Vancouver,BC,Mass Market,2024-11-16,36-50
+CUST02144,Nathan White, Toronto  ,ON,Mass Market,2021-04-21,26-35
+CUST02145,  aria brown ,Vancouver,BC,Affluent,2023-07-13,36-50
+CUST02146,Rohan Kim,North York,ON,Mass Market,25/08/2025,26-35
+CUST02147,Gabriel Walker,Calgary,AB,Student / Newcomer,2019-09-22,36-50
+CUST02148,Owen Tremblay,Mississauga,ON,  mass market ,2023-12-30,26-35
+CUST02149,Ella Wang,Mississauga,ON,  mass market ,30/11/2021,26-35
+CUST02150, Sienna MacDonald  ,Toronto,ON,Premier,2021-03-12,36-50
+CUST02151,Olivia Sharma,Mississauga,ON,PREMIER,2020/01/14,18-25
+CUST02152,Jaspreet Pelletier,Toronto,ON,Mass Market,2022-04-15,65+
+CUST02153, Mia Stewart  ,North York,ON,Student / Newcomer,2026-06-18,26-35
+CUST02154, Charlotte Campbell  ,Calgary,AB,Affluent,2020-12-21,36-50
+CUST02155, Hannah Pelletier  ,Mississauga,ON,Mass Market,20/07/2025,26-35
+CUST02156,Vikram Chen,Toronto,ON,Mass Market,2025-05-08,51-65
+CUST02157,Caleb Pelletier,Vancouver,BC,AFFLUENT,2021-10-03,18-25
+CUST02158,Liam White,  calgary ,AB,Premier,01/06/2026,36-50
+CUST02159,Emma Kaur,Toronto,ON,  mass market ,2026-09-16,18-25
+CUST02160,Aria Clark,VANCOUVER,BC,Mass Market,2021-10-13,36-50
+CUST02161,Ethan Walker,  vancouver ,BC,Mass Market,2026-04-17,26-35
+CUST02162,Claire Reid,Ottawa,ON,Mass Market,2024-11-20,36-50
+CUST02163,Caleb Cote,North York,ON,Affluent,2021-10-26,51-65
+CUST02164,Claire Scott,  toronto ,ON,Premier,2025-03-17,18-25
+CUST02165,Vikram Khan,Calgary,AB,Mass Market,11/05/2022,65+
+CUST02166,Aria Tremblay,North York,ON,Mass Market,2020-08-25,18-25
+CUST02167,Owen Robinson,Vancouver,BC,Affluent,2025-09-08,36-50
+CUST02168,Mia Tremblay,Montreal,QC,Student / Newcomer,"Mar 20, 2024",26-35
+CUST02169,  aria kim ,Mississauga,ON,Mass Market,2020-02-19,18-25
+CUST02170,Hannah Khan,Toronto,ON,Mass Market,2023-11-11,26-35
+CUST02171,Charlotte Walker,North York,ON,Premier,"May 06, 2026",36-50
+CUST02172,Charlotte Ali,NORTH YORK,ON,Mass Market,14/04/2025,36-50
+CUST02173,Mia Pelletier,North York,ON,Mass Market,2019-04-09,26-35
+CUST02174,  owen kaur ,North York,ON,Affluent,2026/01/12,26-35
+CUST02175,EMMA COTE,Ottawa,ON,Student / Newcomer,2024-10-06,51-65
+CUST02176,Olivia Pelletier,VANCOUVER,BC,Affluent,2023/03/28,18-25
+CUST02177,Nathan Ross,Vancouver,BC,Affluent,2021-03-15,18-25
+CUST02178,Amelia Young,Mississauga,ON,Mass Market,2025-05-17,18-25
+CUST02179,  priya scott ,Sudbury,ON,Mass Market,2026-07-15,51-65
+CUST02180,Kevin Taylor,Montreal,QC,Mass Market,2025-02-08,65+
+CUST02181,Daniel Fraser,Vancouver,BC,Mass Market,2026-05-21,65+
+CUST02182,Benjamin Wang,Ottawa,ON, Premier  ,2023-03-05,26-35
+CUST02183,Sienna Taylor,Ottawa,ON,Affluent,"Aug 30, 2022",65+
+CUST02184,Claire Brown,Ottawa,ON,Premier,"Oct 01, 2021",36-50
+CUST02185,Maya Tremblay, Mississauga  ,ON,Mass Market,19/02/2026,65+
+CUST02186,Emma Robinson,North York,ON,Student / Newcomer,"Aug 17, 2025",18-25
+CUST02187,Maya Anderson,MISSISSAUGA,ON,MASS MARKET,2023-01-26,18-25
+CUST02188,Nora Kaur,Mississauga,ON,Mass Market,2026/05/08,18-25
+CUST02189,Jean Chen,VANCOUVER,BC,Student / Newcomer,2023-11-06,18-25
+CUST02190,Mia Scott,Mississauga,ON,Mass Market,2025-08-30,65+
+CUST02191,David Reid,MONTREAL,QC,Mass Market,2021-08-21,26-35
+CUST02192,Hannah Anderson,Ottawa,ON,MASS MARKET,2026-01-21,18-25
+CUST02193,Amelia Martin,  toronto ,ON,  premier ,2024-07-10,18-25
+CUST02194,Amelia Brown,Montreal,QC,MASS MARKET,2026-01-11,26-35
+CUST02195,Camille Ali,Ottawa,ON,MASS MARKET,2025-04-13,26-35
+CUST02196,Olivia Robinson,Toronto,ON,Mass Market,2020-11-27,18-25
+CUST02197,Leo Reid, Toronto  ,ON,  affluent ,2022-03-11,36-50
+CUST02198,Sophia Chen,Mississauga,ON,Premier,2024-10-09,18-25
+CUST02199,Lucas Reid,Ottawa,ON,Affluent,2020-10-28,18-25
+CUST02200,Mathieu Fraser,Calgary,AB,MASS MARKET,2026-02-15,36-50
+CUST02201,Nora Anderson,Vancouver,BC,Premier,2026/04/18,36-50
+CUST02202,Mia Brown,Toronto,ON,Mass Market,2026-04-05,51-65
+CUST02203,Sophia Brown,Vancouver,BC,Mass Market,2025-09-02,26-35
+CUST02204,Sophie Fraser,MISSISSAUGA,ON,Mass Market,2022-05-24,36-50
+CUST02205,  sophie kim ,Calgary,AB,  affluent ,2022/11/14,26-35
+CUST02206,Charlotte Singh,Toronto,ON,Premier,25/05/2026,26-35
+CUST02207,Caleb Kaur,Vancouver,BC,STUDENT / NEWCOMER,2023-09-26,36-50
+CUST02208,Jean White,Montreal,QC,Affluent,2025-06-18,51-65
+CUST02209,Daniel Scott,Toronto,ON, Student / Newcomer  ,2025-05-24,26-35
+CUST02210, Chloe Morin  ,Ottawa,ON,Student / Newcomer,2023-09-08,65+
+CUST02211,Olivia Smith,OTTAWA,ON,Affluent,2019-01-12,51-65
+CUST02212,Lucas Fraser,Vancouver,BC,Student / Newcomer,2026-06-02,26-35
+CUST02213,Matthew Cote,Mississauga,ON,Affluent,16/03/2021,36-50
+CUST02214,Ella Patel,Mississauga,ON,Affluent,13/02/2024,36-50
+CUST02215,Olivia Leblanc,North York,ON,Mass Market,2024-04-27,36-50
+CUST02216,Nora Murray,Montreal,QC,Affluent,2026-08-29,26-35
+CUST02217,Maya Ross,North York,ON,Student / Newcomer,2021-11-06,51-65
+CUST02218,Leo Taylor,Toronto,ON,Mass Market,2021-09-05,26-35
+CUST02219,Leo Smith,Mississauga,ON,Student / Newcomer,"Jul 14, 2026",51-65
+CUST02220,Nora Tremblay,Sudbury,ON,STUDENT / NEWCOMER,2022-06-08,51-65
+CUST02221,Vikram Singh,Sudbury,ON,Affluent,19/04/2020,36-50
+CUST02222,Chloe Sharma,Sudbury,ON,Mass Market,2026-03-16,36-50
+CUST02223,Amelia Nguyen,Ottawa,ON,Student / Newcomer,2025-09-22,18-25
+CUST02224,Ethan Leblanc,Ottawa,ON,  mass market ,2025-06-17,65+
+CUST02225,Aria Martin, Vancouver  ,BC,  mass market ,2019-10-08,65+
+CUST02226,CHARLOTTE BROWN,Calgary,AB, Premier  ,2025-10-04,18-25
+CUST02227,  aarav roy ,VANCOUVER,BC,  mass market ,20/03/2024,36-50
+CUST02228,Sarah Roy,Mississauga,ON,AFFLUENT,"Jan 12, 2020",51-65
+CUST02229,Samuel Gagnon,Mississauga,ON,Mass Market,2019-12-20,65+
+CUST02230,  charlotte macdonald ,Toronto,ON,Mass Market,2024-05-14,51-65
+CUST02231,Amir Ali,Toronto,ON,Premier,2024-09-29,51-65
+CUST02232,Leo Kim,Toronto,ON,Affluent,2019-10-02,36-50
+CUST02233,Isabelle Campbell,CALGARY,AB, Student / Newcomer  ,2024-02-19,51-65
+CUST02234,Gabriel White,Ottawa,ON,Mass Market,2019/01/16,18-25
+CUST02235,Kevin Ali,Toronto,ON,Affluent,2025-01-08,26-35
+CUST02236,Zoe Murray,Toronto,ON,Premier,22/04/2020,36-50
+CUST02237,Ananya Wilson,  mississauga ,ON,  affluent ,2020-05-05,36-50
+CUST02238,Jaspreet Patel,  vancouver ,BC,Affluent,"Oct 10, 2023",26-35
+CUST02239,Hannah Patel, Calgary  ,AB,Mass Market,2020-07-14,26-35
+CUST02240,Mathieu Taylor, Calgary  ,AB,STUDENT / NEWCOMER,2019-11-01,26-35
+CUST02241,Claire Khan,Toronto,ON,Mass Market,2025-10-19,26-35
+CUST02242,Zoe Gagnon,Vancouver,BC,Student / Newcomer,2020-02-15,65+
+CUST02243,Aria Roy,Toronto,ON,Mass Market,2021-01-18,26-35
+CUST02244,Kevin Kim,Ottawa,ON,Mass Market,2026-07-18,18-25
+CUST02245,Emily Wang,Calgary,AB, Affluent  ,2022-05-02,36-50
+CUST02246,Ryan Thompson,Toronto,ON,Mass Market,2026-03-07,65+
+CUST02247, Amelia Nguyen  ,NORTH YORK,ON,Mass Market,"Jan 17, 2019",18-25
+CUST02248,Lucas Fraser,Toronto,ON,Premier,2025-06-12,26-35
+CUST02249,Ananya Pelletier,Calgary,AB,Mass Market,2026-08-06,26-35
+CUST02250,  mathieu martin ,Ottawa,ON,Mass Market,2020-11-24,26-35
+CUST02251,Isabelle Morin,North York,ON,  mass market ,2021-02-07,36-50
+CUST02252,David Pelletier,North York,ON,Mass Market,2022-04-13,36-50
+CUST02253,Samuel Wilson,Mississauga,ON,Affluent,13/09/2025,65+
+CUST02254,  jaspreet roy ,Vancouver,BC,  mass market ,2025/04/28,36-50
+CUST02255,Leo Robinson,Toronto,ON,Mass Market,19/10/2026,18-25
+CUST02256,Ananya Roy,Montreal,QC,Mass Market,2025-09-13,51-65
+CUST02257,Isabelle Patel,Vancouver,BC,Affluent,2025-04-26,18-25
+CUST02258,Kevin Smith,Ottawa,ON,Affluent,2025-04-20,51-65
+CUST02259,Nathan Kim,Mississauga,ON,Mass Market,13/01/2026,36-50
+CUST02260,Zoe Scott,Mississauga,ON,Mass Market,2020-08-20,26-35
+CUST02261,Rohan Sharma,North York,ON,Student / Newcomer,29/06/2024,51-65
+CUST02262,David Bouchard,Mississauga,ON,Mass Market,"Mar 03, 2025",36-50
+CUST02263,  isabelle murray ,Sudbury,ON,  mass market ,2025-10-18,18-25
+CUST02264,Matthew Gagnon,Mississauga,ON,Mass Market,2024-02-05,51-65
+CUST02265,Samuel Thompson,Ottawa,ON,Mass Market,2026/05/04,36-50
+CUST02266,Gabriel Bouchard,Toronto,ON,Mass Market,2025-08-29,65+
+CUST02267,Fatima Reid,Mississauga,ON,Student / Newcomer,2020-08-15,36-50
+CUST02268,Benjamin Bouchard,Vancouver,BC,Affluent,2026-06-13,36-50
+CUST02269,Grace Kaur,Toronto,ON,Affluent,2025-10-17,51-65
+CUST02270,Daniel Anderson,Vancouver,BC,  affluent ,"Jan 19, 2021",36-50
+CUST02271,Amir Reid,Montreal,QC,Mass Market,2026-07-22,65+
+CUST02272,Nora Clark,North York,ON,Mass Market,2023-10-07,26-35
+CUST02273,Daniel Bouchard,OTTAWA,ON,Affluent,2023/01/01,36-50
+CUST02274,Lucas Sharma,Mississauga,ON,Mass Market,2025-12-11,26-35
+CUST02275,SAMUEL FRASER,VANCOUVER,BC,Affluent,09/03/2019,36-50
+CUST02276,Mathieu Chen,Toronto,ON,Student / Newcomer,2021-04-19,26-35
+CUST02277,Caleb Scott,Sudbury,ON,Affluent,2023-12-13,18-25
+CUST02278,Sophie Wilson,North York,ON,Mass Market,12/01/2025,26-35
+CUST02279,Ananya Scott,Toronto,ON,Mass Market,06/05/2021,36-50
+CUST02280,Amelia Nguyen,Montreal,QC,Affluent,2026-09-05,18-25
+CUST02281,Emily Anderson,Toronto,ON,Affluent,"Jan 27, 2019",36-50
+CUST02282,David Kim,  vancouver ,BC,Student / Newcomer,2021-07-28,18-25
+CUST02283,Kevin Bouchard,Toronto,ON,Affluent,2020-11-03,65+
+CUST02284,Noah Martin,Montreal,QC,Affluent,2025-06-10,36-50
+CUST02285,Maya Patel,Vancouver,BC,Mass Market,2026-04-17,26-35
+CUST02286,Emma Ross,  north york ,ON,Mass Market,16/04/2021,18-25
+CUST02287,Aria Thompson,Calgary,AB,Mass Market,2020-10-13,36-50
+CUST02288,Sienna Sharma,Toronto,ON,Mass Market,2023/09/18,36-50
+CUST02289,Lucas Wang,Vancouver,BC,Mass Market,2025-08-23,18-25
+CUST02290, Mathieu MacDonald  ,NORTH YORK,ON,  affluent ,2022-09-13,36-50
+CUST02291,Owen MacDonald, Calgary  ,AB,Affluent,"Apr 05, 2026",36-50
+CUST02292,Ella Gagnon,Ottawa,ON, Premier  ,2025-08-08,26-35
+CUST02293,Marc Tremblay, Toronto  ,ON,Mass Market,2020-01-08,51-65
+CUST02294,Ananya Roy,Vancouver,BC,Mass Market,2020-04-08,18-25
+CUST02295,Ryan Fraser,Mississauga,ON,Affluent,2019-08-05,51-65
+CUST02296,Claire Gagnon,Sudbury,ON,Mass Market,13/09/2024,18-25
+CUST02297, Vikram Lavoie  ,Calgary,AB,Mass Market,"Jul 05, 2026",36-50
+CUST02298,Amelia Taylor,North York,ON,Affluent,"May 18, 2026",51-65
+CUST02299,Rohan Wilson,Calgary,AB,Mass Market,2023-12-17,36-50
+CUST02300,Charlotte Stewart,Vancouver,BC,Affluent,2025-06-18,51-65
+CUST02301,Camille Bouchard,Montreal,QC,Mass Market,2025-01-28,18-25
+CUST02302,Jean Tremblay,Calgary,AB,Affluent,15/10/2026,18-25
+CUST02303,Ananya Wang,  toronto ,ON,Mass Market,2026-07-06,65+
+CUST02304,Fatima Khan,Toronto,ON,Affluent,2025/06/03,65+
+CUST02305,Samuel White,Mississauga,ON,Mass Market,2022-04-11,65+
+CUST02306,Daniel MacDonald,Toronto,ON,Premier,2024-05-06,36-50
+CUST02307,Hannah Reid,Sudbury,ON,Premier,"Mar 29, 2022",18-25
+CUST02308,  sarah young ,Vancouver,BC,  mass market ,2024-03-29,36-50
+CUST02309,Noah Patel,Ottawa,ON,MASS MARKET,2025-12-20,26-35
+CUST02310,Amir Nguyen,Toronto,ON,  affluent ,2026-01-22,26-35
+CUST02311,Kevin Roy,North York,ON,Mass Market,26/11/2025,26-35
+CUST02312,Aria Singh,Mississauga,ON,Premier,2019-06-21,51-65
+CUST02313,Ryan Patel,Ottawa,ON,Mass Market,2024-02-28,26-35
+CUST02314,Jaspreet Ali,Vancouver,BC,Mass Market,2024-11-23,36-50
+CUST02315,Aarav Wilson,Toronto,ON,MASS MARKET,"Feb 06, 2026",18-25
+CUST02316,Daniel Cote,Toronto,ON,Affluent,2026-10-03,36-50
+CUST02317,Marc Taylor,Montreal,QC,Affluent,"Oct 16, 2021",36-50
+CUST02318,Claire Lee,Mississauga,ON,Premier,2025-10-02,36-50
+CUST02319,  chloe brown ,Ottawa,ON,Mass Market,2020-11-30,26-35
+CUST02320, Claire Clark  ,OTTAWA,ON,Affluent,2025-01-22,26-35
+CUST02321,Chloe Scott,Vancouver,BC,Mass Market,2023-10-31,51-65
+CUST02322,ROHAN MARTIN,North York,ON,Premier,18/05/2023,18-25
+CUST02323,Hannah Sharma, Toronto  ,ON,STUDENT / NEWCOMER,2025-02-13,26-35
+CUST02324,Aarav Kaur,Vancouver,BC,Affluent,2021-02-04,26-35
+CUST02325,Hannah Lee,  montreal ,QC,Student / Newcomer,2026-01-22,18-25
+CUST02326,Grace Scott,Vancouver,BC,  student / newcomer ,31/08/2024,36-50
+CUST02327,Noah Campbell,Vancouver,BC, Mass Market  ,2020/12/31,36-50
+CUST02328,Matthew Nguyen,Vancouver,BC,  mass market ,2022/10/24,36-50
+CUST02329,Olivia Leblanc,Vancouver,BC,Mass Market,2025-08-10,51-65
+CUST02330,Rohan Ali,TORONTO,ON,Affluent,2020-05-15,36-50
+CUST02331,Leo Campbell, Calgary  ,AB,Premier,"Feb 06, 2024",18-25
+CUST02332,Claire Murray,Vancouver,BC, Premier  ,2021/03/24,36-50
+CUST02333,Chloe Robinson,Toronto,ON,Affluent,2026-10-22,36-50
+CUST02334,Zoe Campbell, Toronto  ,ON,Mass Market,"Mar 27, 2025",18-25
+CUST02335,Jaspreet Morin,Sudbury,ON,Student / Newcomer,2026-05-28,65+
+CUST02336,  nora pelletier , Vancouver  ,BC,  affluent ,04/05/2021,18-25
+CUST02337,Noah Tremblay,Ottawa,ON,Mass Market,2024-11-15,26-35
+CUST02338,Liam Anderson,Vancouver,BC,Mass Market,2022-03-07,36-50
+CUST02339,Vikram Roy,Montreal,QC,Student / Newcomer,2021-05-25,65+
+CUST02340,Leo Khan,Ottawa,ON,  mass market ,2026/09/11,51-65
+CUST02341,Charlotte Roy,Calgary,AB,Affluent,2025-10-27,36-50
+CUST02342,Maya Campbell,Mississauga,ON,Mass Market,2023-07-27,51-65
+CUST02343,PRIYA MACDONALD,Calgary,AB,  mass market ,2020-08-28,26-35
+CUST02344,Charlotte Anderson,Mississauga,ON,Mass Market,2025-02-07,26-35
+CUST02345,Mathieu Leblanc,  toronto ,ON,Affluent,2026-01-11,65+
+CUST02346,Amir Tremblay, Vancouver  ,BC,Mass Market,19/11/2023,36-50
+CUST02347,Isabelle Patel,Sudbury,ON,Mass Market,2019-03-15,51-65
+CUST02348,OLIVIA LEE,  calgary ,AB,Mass Market,2023-06-18,51-65
+CUST02349,Vikram Wang,Calgary,AB,Premier,2019-10-25,26-35
+CUST02350,Zoe Kim,Toronto,ON,Mass Market,2022-12-28,26-35
+CUST02351,Emma Stewart,Sudbury,ON,Mass Market,2024-06-10,36-50
+CUST02352,Ella Pelletier,Ottawa,ON,Mass Market,16/12/2021,26-35
+CUST02353,Hannah Patel,Toronto,ON,Mass Market,2024-01-07,36-50
+CUST02354,Priya Nguyen,North York,ON,Mass Market,2020-07-13,36-50
+CUST02355,  nora patel ,TORONTO,ON,Affluent,2025-04-15,36-50
+CUST02356,Jean Khan,Mississauga,ON,Affluent,2026-01-13,36-50
+CUST02357,Kevin Robinson,  vancouver ,BC,Premier,2025-01-17,26-35
+CUST02358,Sophie Ross,Montreal,QC,Affluent,2023-09-20,26-35
+CUST02359,Jaspreet Clark,Calgary,AB,Student / Newcomer,2024-02-12,36-50
+CUST02360,Amelia Cote,North York,ON,Affluent,2021-10-13,26-35
+CUST02361,MIA NGUYEN,Sudbury,ON,Mass Market,2021-03-07,51-65
+CUST02362,Aarav Lee,Toronto,ON,Premier,2025-05-25,51-65
+CUST02363,Ella Kaur, Sudbury  ,ON,Student / Newcomer,"Apr 05, 2019",18-25
+CUST02364,Ryan Fraser,Toronto,ON,Affluent,2019-05-06,36-50
+CUST02365,Fatima Ross,Toronto,ON,MASS MARKET,2021-07-23,36-50
+CUST02366,Claire Walker,North York,ON,Affluent,2021-09-26,36-50
+CUST02367,Claire Wilson,Ottawa,ON,Affluent,"Mar 12, 2022",18-25
+CUST02368,Liam Ali,Montreal,QC,Student / Newcomer,2026-08-03,18-25
+CUST02369,Jaspreet Stewart,North York,ON,Affluent,2026-08-28,51-65
+CUST02370,Samuel Lavoie,Ottawa,ON,  mass market ,2023-04-16,26-35
+CUST02371,Kevin Sharma,North York,ON,Affluent,2026-07-30,65+
+CUST02372,Sienna Stewart,Toronto,ON,Premier,2022-07-08,51-65
+CUST02373,Kevin Nguyen,Montreal,QC,Affluent,"Oct 01, 2025",26-35
+CUST02374,Leo Lavoie, Toronto  ,ON,Affluent,2022-01-18,51-65
+CUST02375,Amir Patel,Calgary,AB,Premier,2019-01-05,26-35
+CUST02376,Liam Morin,Mississauga,ON,Mass Market,26/02/2025,51-65
+CUST02377,Benjamin Sharma,Sudbury,ON,Mass Market,"Oct 03, 2022",36-50
+CUST02378,Noah Singh,  montreal ,QC,Mass Market,2019-11-25,18-25
+CUST02379,HANNAH WALKER,Toronto,ON,  affluent ,2020-12-26,18-25
+CUST02380,Amir Cote, Toronto  ,ON,Affluent,2020-08-11,36-50
+CUST02381,EMMA KHAN,  north york ,ON,Mass Market,2023-12-19,18-25
+CUST02382,Vikram Leblanc,Mississauga,ON,Mass Market,2023-07-10,65+
+CUST02383,NORA WILSON,Ottawa,ON,Mass Market,2026-05-19,36-50
+CUST02384,Marc Fraser,  montreal ,QC,Student / Newcomer,2019-10-01,65+
+CUST02385,Daniel Tremblay,Mississauga,ON,Affluent,2025-07-19,36-50
+CUST02386,Priya Lee,  mississauga ,ON,Mass Market,05/01/2023,18-25
+CUST02387,Sophie MacDonald,Toronto,ON,Student / Newcomer,2019/11/21,26-35
+CUST02388,Caleb Smith,Toronto,ON,Student / Newcomer,2019-11-18,65+
+CUST02389,Vikram MacDonald,Toronto,ON,Mass Market,2026/06/10,51-65
+CUST02390,Jean White,Toronto,ON,Mass Market,2025-05-05,36-50
+CUST02391,  priya kim , Mississauga  ,ON,Student / Newcomer,2026-08-30,36-50
+CUST02392,Emma MacDonald,Calgary,AB,Mass Market,2024-09-21,18-25
+CUST02393,Olivia Martin,Mississauga,ON,Mass Market,2021-10-21,18-25
+CUST02394,Lucas Kaur,Mississauga,ON,Mass Market,2024-08-08,18-25
+CUST02395,Jean Morin,  toronto ,ON,Mass Market,2025-04-05,18-25
+CUST02396,David Robinson,SUDBURY,ON,Mass Market,2026-03-06,36-50
+CUST02397,Ethan Clark,Sudbury,ON,  affluent ,2023-11-29,36-50
+CUST02398,MAYA STEWART,Calgary,AB,MASS MARKET,2025-04-28,51-65
+CUST02399,Sarah Gagnon,Sudbury,ON,Student / Newcomer,2026-08-10,26-35
+CUST02400,Owen Tremblay,Sudbury,ON,Affluent,2023-07-08,36-50
+CUST02401,Camille Roy,MISSISSAUGA,ON,Affluent,"Aug 24, 2021",26-35
+CUST02402,Leo Cote,Vancouver,BC,Mass Market,2019-01-10,51-65
+CUST02403,Gabriel Lavoie,Toronto,ON,Affluent,2025-12-24,26-35
+CUST02404,Zoe MacDonald,Toronto,ON,Mass Market,2022-10-04,51-65
+CUST02405,Emily Ross,Montreal,QC,Affluent,"Mar 16, 2025",26-35
+CUST02406,Claire Gagnon,Toronto,ON,Affluent,2024-02-14,26-35
+CUST02407,Vikram Patel,SUDBURY,ON,Affluent,2026-10-01,36-50
+CUST02408,Vikram Lavoie,North York,ON,Affluent,2025/02/08,18-25
+CUST02409,Nathan Patel,Montreal,QC, Affluent  ,2023-11-10,26-35
+CUST02410,  marc walker ,VANCOUVER,BC,Mass Market,2022-05-06,65+
+CUST02411,Vikram Nguyen,Calgary,AB,Affluent,2025-03-28,36-50
+CUST02412,Hannah Ali,Mississauga,ON,Affluent,2019-05-27,36-50
+CUST02413,Mathieu Ross,Toronto,ON,Student / Newcomer,2024-01-08,26-35
+CUST02414,Gabriel Fraser,  toronto ,ON,Premier,2026-09-23,36-50
+CUST02415,Owen Bouchard,Mississauga,ON,Mass Market,"Mar 04, 2024",36-50
+CUST02416,David Young, Sudbury  ,ON,Mass Market,2023-11-23,18-25
+CUST02417,Sarah Reid,  vancouver ,BC,Mass Market,2026-08-14,51-65
+CUST02418,Priya Reid,Montreal,QC,Mass Market,2026-06-21,36-50
+CUST02419,Liam Kaur,Ottawa,ON,Affluent,2022-01-08,51-65
+CUST02420,Noah Khan,Vancouver,BC,Mass Market,2026-04-13,51-65
+CUST02421,Kevin Patel,Toronto,ON,Mass Market,2022-11-04,26-35
+CUST02422,Aria Bouchard,North York,ON,Student / Newcomer,2021-03-14,26-35
+CUST02423,Sophia Ali,Calgary,AB,Affluent,2025-05-17,26-35
+CUST02424,Camille Lavoie,Vancouver,BC,Premier,"Jun 29, 2021",51-65
+CUST02425,Priya Lavoie,Montreal,QC,  student / newcomer ,"Jun 18, 2025",65+
+CUST02426,Daniel Wang,Vancouver,BC,Student / Newcomer,2024-06-02,26-35
+CUST02427,Aarav Nguyen,Mississauga,ON,Student / Newcomer,2021-06-26,26-35
+CUST02428,Mathieu Campbell,North York,ON,Affluent,2026-06-01,36-50
+CUST02429,Lucas Pelletier,Vancouver,BC,Mass Market,2024-10-26,18-25
+CUST02430,  daniel sharma ,MONTREAL,QC,  affluent ,2026-05-15,18-25
+CUST02431,Camille Leblanc,Calgary,AB,Mass Market,2020-05-06,26-35
+CUST02432,Camille Morin,CALGARY,AB,  mass market ,2024-06-06,51-65
+CUST02433,Ethan Singh,Toronto,ON,Premier,2025-02-08,26-35
+CUST02434,  amelia khan ,Toronto,ON,Mass Market,2022-08-31,26-35
+CUST02435,Zoe Lee,Toronto,ON,Affluent,2023-09-15,26-35
+CUST02436, Sienna Cote  ,  toronto ,ON,PREMIER,2025/01/17,36-50
+CUST02437,Jaspreet Bouchard,  montreal ,QC,Mass Market,2022-03-07,51-65
+CUST02438,Amelia Patel,  vancouver ,BC,Mass Market,2020-05-14,26-35
+CUST02439,  mathieu robinson ,Sudbury,ON,Affluent,2024-05-11,36-50
+CUST02440,Liam Bouchard,Mississauga,ON,MASS MARKET,2022-11-27,36-50
+CUST02441,Leo MacDonald,Calgary,AB,Student / Newcomer,2023-10-20,36-50
+CUST02442,Nora Singh,Montreal,QC,  student / newcomer ,17/01/2024,36-50
+CUST02443,  emily ross ,North York,ON,Student / Newcomer,2024-09-20,18-25
+CUST02444,Nathan Bouchard,Sudbury,ON,Mass Market,2022-07-23,36-50
+CUST02445,Sophie Young,North York,ON,Mass Market,2020-05-01,26-35
+CUST02446,Amelia Stewart,Montreal,QC,Mass Market,2025-02-10,65+
+CUST02447,Olivia Brown,Calgary,AB,MASS MARKET,2021-08-08,26-35
+CUST02448,Charlotte Anderson,Toronto,ON,Student / Newcomer,2022-08-28,51-65
+CUST02449,Zoe Chen,Toronto,ON,Mass Market,2023-10-10,36-50
+CUST02450,Ryan Gagnon,Vancouver,BC,Mass Market,"Apr 19, 2023",26-35
+CUST02451,Gabriel Robinson,Ottawa,ON,Affluent,2021-06-28,18-25
+CUST02452,Ella Ross,Calgary,AB,Premier,2026-02-28,51-65
+CUST02453, Mia Smith  ,Toronto,ON,Premier,2023-02-19,65+
+CUST02454,Hannah Kim,Montreal,QC,Mass Market,2020/03/09,26-35
+CUST02455,Isabelle Wilson,  toronto ,ON,Mass Market,2026-10-23,26-35
+CUST02456,LIAM THOMPSON,Ottawa,ON,MASS MARKET,2024-10-29,51-65
+CUST02457,Chloe Scott,North York,ON,Mass Market,2019-04-10,51-65
+CUST02458,Emily MacDonald, Vancouver  ,BC,Mass Market,2020-12-25,36-50
+CUST02459,AARAV ALI,Mississauga,ON,Mass Market,24/12/2021,51-65
+CUST02460,Sienna Wilson,Mississauga,ON,Student / Newcomer,2026-09-26,65+
+CUST02461,Amelia Morin,Calgary,AB,Premier,2021-09-14,51-65
+CUST02462,Marc Martin,MISSISSAUGA,ON,Affluent,2020-05-10,26-35
+CUST02463,Fatima Fraser,Toronto,ON,Mass Market,2021-06-08,26-35
+CUST02464,Kevin Robinson,Montreal,QC,Student / Newcomer,2025-06-26,65+
+CUST02465,  mia clark ,Montreal,QC,Student / Newcomer,2020-12-02,26-35
+CUST02466,Lucas Stewart,  vancouver ,BC,Affluent,2021/08/25,36-50
+CUST02467,Ryan Pelletier,Toronto,ON,Student / Newcomer,2021-09-28,26-35
+CUST02468,Kevin Lavoie,  toronto ,ON,Affluent,2024-06-26,26-35
+CUST02469,  marc murray ,Vancouver,BC,Student / Newcomer,2022-04-02,26-35
+CUST02470,Chloe Tremblay,Ottawa,ON,MASS MARKET,2024-08-02,26-35
+CUST02471,JASPREET ROY,Toronto,ON,Mass Market,2023-12-03,51-65
+CUST02472,Liam Gagnon,Ottawa,ON,Mass Market,03/09/2026,26-35
+CUST02473,Caleb Cote,Montreal,QC,Affluent,2022-08-31,26-35
+CUST02474,Sophia Robinson,Montreal,QC, Student / Newcomer  ,2025-01-29,36-50
+CUST02475,Camille Martin,Toronto,ON, Mass Market  ,2019-08-11,51-65
+CUST02476,Ryan Lee,Toronto,ON,  student / newcomer ,2024-03-22,26-35
+CUST02477,Claire Morin,Sudbury,ON,Affluent,2026-01-17,26-35
+CUST02478, Jean Morin  ,North York,ON,Mass Market,"Jun 15, 2019",36-50
+CUST02479,Priya Tremblay,North York,ON,Mass Market,2022-08-06,65+
+CUST02480,Benjamin Murray,  toronto ,ON,Premier,2026-08-08,26-35
+CUST02481,Amelia Tremblay,Vancouver,BC,Affluent,2022-11-27,26-35
+CUST02482,Jean Tremblay,Toronto,ON,MASS MARKET,2024-09-25,26-35
+CUST02483,Priya Singh,Ottawa,ON,Mass Market,2024-04-09,18-25
+CUST02484,Amelia Kim,Vancouver,BC,Mass Market,2026-02-12,36-50
+CUST02485,Emma Brown,VANCOUVER,BC,Mass Market,2024-02-29,18-25
+CUST02486,Nora Murray,Vancouver,BC,Mass Market,2020-01-01,18-25
+CUST02487,Benjamin Roy,Mississauga,ON,Mass Market,2026-09-25,65+
+CUST02488,Marc Patel,Mississauga,ON,Affluent,2023/11/28,36-50
+CUST02489,Chloe Lee,Montreal,QC,Affluent,2025-07-17,26-35
+CUST02490,Ella Sharma,North York,ON,Affluent,2022-05-19,36-50
+CUST02491,Claire Martin,Toronto,ON,Premier,2025-01-24,26-35
+CUST02492,Ryan Kaur,  ottawa ,ON,Mass Market,2025-12-01,26-35
+CUST02493,Sophia Brown,Ottawa,ON,Mass Market,"Mar 04, 2021",18-25
+CUST02494,Mathieu Khan,Montreal,QC,Mass Market,2019-01-06,26-35
+CUST02495,Rohan Clark,  ottawa ,ON,MASS MARKET,2019-03-11,36-50
+CUST02496,Lucas Campbell,Montreal,QC,Mass Market,2023-01-10,26-35
+CUST02497,  ryan white , Sudbury  ,ON,Mass Market,2025/01/28,51-65
+CUST02498,Daniel Chen,Calgary,AB, Premier  ,2019-08-09,18-25
+CUST02499,Ella Roy,MISSISSAUGA,ON,Mass Market,2019-09-05,26-35
+CUST02500,Ethan Walker,Ottawa,ON,  mass market ,2026-03-13,51-65
+CUST00629,VIKRAM MARTIN,Toronto,ON,Student / Newcomer,2024-08-23,36-50
+CUST01597,Rohan Tremblay,North York,ON, Premier  ,2019-08-22,36-50
+CUST00104,Charlotte Clark,Ottawa,ON,Mass Market,29/05/2022,18-25
+CUST02104,Sophie Cote,Calgary,AB,Mass Market,18/05/2019,36-50
+CUST00714,Jean Chen,Toronto,ON,Student / Newcomer,2025/04/20,26-35
+CUST01404,Charlotte Fraser,Calgary,AB,Student / Newcomer,"Nov 20, 2019",18-25
+CUST00744,Liam Nguyen,VANCOUVER,BC,Mass Market,2025-08-03,36-50
+CUST01701,Liam Robinson,North York,ON,Mass Market,2025-01-14,26-35
+CUST00972,Maya Stewart,VANCOUVER,BC,Mass Market,2022-01-23,51-65
+CUST01929,Camille Khan,Toronto,ON,Mass Market,2025-12-01,65+
+CUST02422,Aria Bouchard,North York,ON,Student / Newcomer,2021-03-14,26-35
+CUST01084,Lucas MacDonald,  ottawa ,ON,Student / Newcomer,2025-10-27,65+
+CUST00280,Grace Leblanc,Vancouver,BC,Affluent,2022-01-25,36-50
+CUST00580,Liam Nguyen,Mississauga,ON,Student / Newcomer,2019-07-28,18-25
+CUST02075,Marc Pelletier,  sudbury ,ON,Mass Market,"Jul 04, 2023",36-50
+CUST02143,Noah Lavoie,Vancouver,BC,Mass Market,2024-11-16,36-50
+CUST01599,ELLA CLARK, Vancouver  ,BC,Premier,"Mar 29, 2024",26-35
+CUST01758,Liam Scott,Toronto,ON,Premier,2026-04-19,36-50
+CUST02390,Jean White,Toronto,ON,Mass Market,2025-05-05,36-50
+CUST00425,Claire Taylor,Toronto,ON, Mass Market  ,2025-05-01,51-65
+CUST00363,Aria Roy,Montreal,QC,Mass Market,2026-07-18,65+
+CUST00518,Aria Taylor,Ottawa,ON,  mass market ,2026-10-12,18-25
+CUST00527,Grace Wilson,Toronto,ON,Mass Market,2025-02-16,26-35
+CUST00804,Camille Wilson,  toronto ,ON,Mass Market,2020-04-19,26-35
+CUST00681,Jaspreet Brown,  toronto ,ON,Student / Newcomer,2025-10-18,26-35

@@ -1,0 +1,9 @@
+branch_key,branch_id,branch_name,city,province,region
+1,BR001,Toronto King & Bay,Toronto,ON,GTA
+2,BR002,North York Yonge & Sheppard,North York,ON,GTA
+3,BR003,Mississauga Square One,Mississauga,ON,GTA
+4,BR004,Sudbury Downtown Elm,Sudbury,ON,Northern Ontario
+5,BR005,Ottawa Rideau Centre,Ottawa,ON,Eastern Ontario
+6,BR006,Vancouver Burrard,Vancouver,BC,Western Canada
+7,BR007,Calgary Stephen Ave,Calgary,AB,Western Canada
+8,BR008,Montreal Sainte-Catherine,Montreal,QC,Quebec

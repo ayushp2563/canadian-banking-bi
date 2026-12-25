@@ -1,0 +1,29 @@
+{
+  "raw_counts": {
+    "branches": 8,
+    "products": 6,
+    "customers": 2525,
+    "transactions": 54020
+  },
+  "customers_duplicates_dropped": 25,
+  "transactions_duplicates_dropped": 1200,
+  "transactions_invalid_amounts_dropped": 320,
+  "transactions_missing_branch_imputed": 438,
+  "loaded_counts": {
+    "dim_date": 730,
+    "dim_customer": 2500,
+    "dim_branch": 8,
+    "dim_product": 6,
+    "fact_transactions": 52500
+  },
+  "data_quality_checks": {
+    "duplicate_txn_ids": 0,
+    "orphan_date_keys": 0,
+    "orphan_customer_keys": 0,
+    "orphan_branch_keys": 0,
+    "orphan_product_keys": 0,
+    "non_positive_amounts": 0,
+    "null_channels_or_status": 0
+  },
+  "data_quality_passed": true
+}
